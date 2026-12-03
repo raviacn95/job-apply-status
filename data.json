@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T10:34:24+00:00",
+  "updated_at": "[redacted]T11:06:50+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -18,10 +18,10 @@
         "applied": 46,
         "applied_this_week": 0,
         "desk": 301,
-        "hidden_other_track": 205,
+        "hidden_other_track": 206,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T10:27:38+00:00",
+        "last_cycle_at": "[redacted]T11:02:38+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1013,
-          "started_at": "[redacted]T10:27:38+00:00",
+          "id": 1014,
+          "started_at": "[redacted]T11:02:38+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1013,
+          "started_at": "[redacted]T10:27:38+00:00",
+          "finished_at": "[redacted]T10:34:34+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 88,
+          "applied": 0,
+          "queued": 285,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 416.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 239.0,
-          "google_429": 0
-        },
-        {
-          "id": 974,
-          "started_at": "[redacted]T19:57:38+00:00",
-          "finished_at": "[redacted]T20:02:34+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 81,
-          "applied": 0,
-          "queued": 284,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 296.0,
           "google_429": 0
         }
       ],
@@ -2011,7 +2011,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T10:45:33",
-          "age_days": 18,
+          "age_days": 19,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4013,20 +4013,20 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1591,
-        "matched": 1409,
-        "applied": 182,
-        "applied_this_week": 4,
-        "desk": 1409,
+        "jobs": 1594,
+        "matched": 1411,
+        "applied": 183,
+        "applied_this_week": 5,
+        "desk": 1411,
         "hidden_other_track": 2,
-        "daily_remaining": 50,
+        "daily_remaining": 49,
         "daily_limit": 50,
         "last_cycle_at": "[redacted]T20:32:39+00:00",
-        "last_apply_at": "[redacted]T21:30:36"
+        "last_apply_at": "[redacted]T10:39:56"
       },
       "mail": {
-        "threads": 183,
-        "waiting": 11,
+        "threads": 184,
+        "waiting": 12,
         "followup_due": 158,
         "replied": 14,
         "bounced": 0
@@ -4675,6 +4675,26 @@
       ],
       "applied_jobs": [
         {
+          "id": 1655,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 28.0,
+          "company": "Unknown",
+          "title": "QA Analyst",
+          "location": "Remote, IN",
+          "source": "harvest_remote",
+          "url": "https://in.indeed.com/viewjob?jk=a7f3a96b323c3710",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T10:39:56",
+          "first_seen_at": "[redacted]T10:39:50",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1647,
           "status": "applied",
           "track": "automation",
@@ -4869,7 +4889,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:53:50",
           "first_seen_at": "[redacted]T10:53:44",
-          "age_days": 33,
+          "age_days": 34,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5649,26 +5669,6 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:26",
           "first_seen_at": "[redacted]T03:30:22",
-          "age_days": 87,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 961,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "K\u00f6rber",
-          "title": "IT Process and Test Specialist",
-          "location": "P\u00e9cs, BA, HU",
-          "source": "harvest_remote",
-          "url": "https://hu.indeed.com/viewjob?jk=6e1869681a15ff32",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T03:30:19",
-          "first_seen_at": "[redacted]T03:30:14",
           "age_days": 87,
           "ctc": "unlisted",
           "outcome": "",
@@ -6679,6 +6679,26 @@
       ],
       "jobs": [
         {
+          "id": 1655,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 28.0,
+          "company": "Unknown",
+          "title": "QA Analyst",
+          "location": "Remote, IN",
+          "source": "harvest_remote",
+          "url": "https://in.indeed.com/viewjob?jk=a7f3a96b323c3710",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T10:39:56",
+          "first_seen_at": "[redacted]T10:39:50",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1647,
           "status": "applied",
           "track": "automation",
@@ -6873,7 +6893,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:53:50",
           "first_seen_at": "[redacted]T10:53:44",
-          "age_days": 33,
+          "age_days": 34,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7653,26 +7673,6 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:26",
           "first_seen_at": "[redacted]T03:30:22",
-          "age_days": 87,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 961,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "K\u00f6rber",
-          "title": "IT Process and Test Specialist",
-          "location": "P\u00e9cs, BA, HU",
-          "source": "harvest_remote",
-          "url": "https://hu.indeed.com/viewjob?jk=6e1869681a15ff32",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T03:30:19",
-          "first_seen_at": "[redacted]T03:30:14",
           "age_days": 87,
           "ctc": "unlisted",
           "outcome": "",
