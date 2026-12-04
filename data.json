@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T07:37:29+00:00",
+  "updated_at": "[redacted]T08:56:47+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -18,10 +18,10 @@
         "applied": 46,
         "applied_this_week": 0,
         "desk": 301,
-        "hidden_other_track": 208,
+        "hidden_other_track": 210,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T07:27:39+00:00",
+        "last_cycle_at": "[redacted]T08:41:07+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1037,
-          "started_at": "[redacted]T07:27:39+00:00",
+          "id": 1039,
+          "started_at": "[redacted]T08:41:07+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,38 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1038,
+          "started_at": "[redacted]T08:02:38+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1037,
+          "started_at": "[redacted]T07:27:39+00:00",
+          "finished_at": "[redacted]T07:37:39+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 88,
+          "applied": 0,
+          "queued": 285,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 600.0,
           "google_429": 0
         },
         {
@@ -627,38 +659,6 @@
         {
           "id": 1000,
           "started_at": "[redacted]T21:37:39+00:00",
-          "finished_at": "",
-          "status": "running",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 999,
-          "started_at": "[redacted]T21:02:40+00:00",
-          "finished_at": "[redacted]T21:08:44+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 88,
-          "applied": 0,
-          "queued": 284,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 364.0,
-          "google_429": 0
-        },
-        {
-          "id": 998,
-          "started_at": "[redacted]T19:52:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -2031,7 +2031,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T08:43:52",
-          "age_days": 19,
+          "age_days": 20,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2071,7 +2071,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T08:46:52",
-          "age_days": 23,
+          "age_days": 24,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2091,7 +2091,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T08:46:52",
-          "age_days": 23,
+          "age_days": 24,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3666,7 +3666,7 @@
           "title": "Informatica Developer",
           "sent_at": "[redacted]T15:15:40",
           "last_activity": "[redacted]T07:51:33",
-          "waiting_days": 72,
+          "waiting_days": 73,
           "replies": 0,
           "followups": 2
         },
@@ -4026,8 +4026,8 @@
       },
       "mail": {
         "threads": 185,
-        "waiting": 13,
-        "followup_due": 158,
+        "waiting": 12,
+        "followup_due": 159,
         "replied": 14,
         "bounced": 0
       },
@@ -4789,7 +4789,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:36:09",
           "first_seen_at": "[redacted]T08:36:03",
-          "age_days": 2,
+          "age_days": 3,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6451,7 +6451,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T08:32:48",
-          "age_days": 12,
+          "age_days": 13,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6793,7 +6793,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:36:09",
           "first_seen_at": "[redacted]T08:36:03",
-          "age_days": 2,
+          "age_days": 3,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7682,11 +7682,21 @@
       "threads": [
         {
           "status": "follow-up-due",
+          "company": "ZeroDayGroup",
+          "title": "SAP Transport & Release Management Analyst-(Hybrid, Quezon City)",
+          "sent_at": "[redacted]T08:36:09",
+          "last_activity": "[redacted]T08:36:09",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
           "company": "BALUSEN TECHNOLOGIES",
           "title": "QA Automation Engineer",
           "sent_at": "[redacted]T07:36:59",
           "last_activity": "[redacted]T08:46:01",
-          "waiting_days": 12,
+          "waiting_days": 13,
           "replies": 0,
           "followups": 2
         },
@@ -8066,16 +8076,6 @@
           "title": "SAP ABAP Developer",
           "sent_at": "[redacted]T15:29:23",
           "last_activity": "[redacted]T15:29:23",
-          "waiting_days": 74,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Caylent",
-          "title": "Web Automation Test Engineer",
-          "sent_at": "[redacted]T15:28:59",
-          "last_activity": "[redacted]T15:28:59",
           "waiting_days": 74,
           "replies": 0,
           "followups": 0
