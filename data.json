@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T22:19:45+00:00",
+  "updated_at": "[redacted]T04:45:10+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 208,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T22:07:46+00:00",
+        "last_cycle_at": "[redacted]T04:40:40+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1030,
-          "started_at": "[redacted]T22:07:46+00:00",
+          "id": 1032,
+          "started_at": "[redacted]T04:40:40+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,38 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1031,
+          "started_at": "[redacted]T22:43:26+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1030,
+          "started_at": "[redacted]T22:07:46+00:00",
+          "finished_at": "[redacted]T22:20:40+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 88,
+          "applied": 0,
+          "queued": 285,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 774.0,
           "google_429": 0
         },
         {
@@ -639,38 +671,6 @@
           "bounces": 0,
           "duration_sec": 0.0,
           "google_429": 0
-        },
-        {
-          "id": 992,
-          "started_at": "[redacted]T14:38:47+00:00",
-          "finished_at": "",
-          "status": "running",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 991,
-          "started_at": "[redacted]T13:27:38+00:00",
-          "finished_at": "",
-          "status": "running",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -729,7 +729,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 64,
+          "age_days": 65,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1771,7 +1771,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:35:36",
-          "age_days": 0,
+          "age_days": 1,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2131,7 +2131,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:38:45",
-          "age_days": 29,
+          "age_days": 30,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2571,7 +2571,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T03:35:05",
-          "age_days": 50,
+          "age_days": 51,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2591,7 +2591,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:55:08",
-          "age_days": 50,
+          "age_days": 51,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2653,7 +2653,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 64,
+          "age_days": 65,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3846,7 +3846,7 @@
           "title": "Siddu gupta",
           "sent_at": "[redacted]T19:43:57",
           "last_activity": "[redacted]T03:26:29",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3856,7 +3856,7 @@
           "title": "Dhanshree Hiwase",
           "sent_at": "[redacted]T19:43:53",
           "last_activity": "[redacted]T03:26:26",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3866,7 +3866,7 @@
           "title": "Tamer Omar, MBA, PMP",
           "sent_at": "[redacted]T19:43:49",
           "last_activity": "[redacted]T03:26:22",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3876,7 +3876,7 @@
           "title": "experienced Teradata Administrator to join our team",
           "sent_at": "[redacted]T19:43:45",
           "last_activity": "[redacted]T03:26:19",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3886,7 +3886,7 @@
           "title": "Katari Jahnavi",
           "sent_at": "[redacted]T19:41:06",
           "last_activity": "[redacted]T03:26:16",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3896,7 +3896,7 @@
           "title": "Ukesh B",
           "sent_at": "[redacted]T19:41:01",
           "last_activity": "[redacted]T03:26:12",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3906,7 +3906,7 @@
           "title": "Sasikumar pudi",
           "sent_at": "[redacted]T19:40:50",
           "last_activity": "[redacted]T02:53:45",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3916,7 +3916,7 @@
           "title": "Sai Krishna Gvs",
           "sent_at": "[redacted]T19:40:45",
           "last_activity": "[redacted]T02:53:41",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3926,7 +3926,7 @@
           "title": "Kanha Dwivedi",
           "sent_at": "[redacted]T19:40:41",
           "last_activity": "[redacted]T02:53:38",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3936,7 +3936,7 @@
           "title": "Manjusha Noone",
           "sent_at": "[redacted]T19:40:37",
           "last_activity": "[redacted]T02:53:34",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3946,7 +3946,7 @@
           "title": "Sarthak Kahar",
           "sent_at": "[redacted]T19:40:27",
           "last_activity": "[redacted]T02:53:30",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3956,7 +3956,7 @@
           "title": "Ajay Nigam",
           "sent_at": "[redacted]T19:40:22",
           "last_activity": "[redacted]T02:53:27",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3966,7 +3966,7 @@
           "title": "Brown Henry",
           "sent_at": "[redacted]T19:40:18",
           "last_activity": "[redacted]T02:53:23",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3976,7 +3976,7 @@
           "title": "PURNA CHANDER RACHA \ud83c\uddee\ud83c\uddf3",
           "sent_at": "[redacted]T19:40:14",
           "last_activity": "[redacted]T02:53:19",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3986,7 +3986,7 @@
           "title": "Team Manager Data Warehouse",
           "sent_at": "[redacted]T22:34:59",
           "last_activity": "[redacted]T12:27:19",
-          "waiting_days": 64,
+          "waiting_days": 65,
           "replies": 1,
           "followups": 0
         },
@@ -4013,25 +4013,41 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1600,
-        "matched": 1417,
-        "applied": 183,
-        "applied_this_week": 5,
-        "desk": 1417,
+        "jobs": 1604,
+        "matched": 1420,
+        "applied": 184,
+        "applied_this_week": 6,
+        "desk": 1420,
         "hidden_other_track": 2,
-        "daily_remaining": 49,
+        "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T20:32:39+00:00",
-        "last_apply_at": "[redacted]T10:39:56"
+        "last_cycle_at": "[redacted]T23:52:41+00:00",
+        "last_apply_at": "[redacted]T23:54:46"
       },
       "mail": {
-        "threads": 184,
-        "waiting": 12,
+        "threads": 185,
+        "waiting": 13,
         "followup_due": 158,
         "replied": 14,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 67,
+          "started_at": "[redacted]T23:52:41+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 66,
           "started_at": "[redacted]T20:32:39+00:00",
@@ -4655,25 +4671,29 @@
           "bounces": 0,
           "duration_sec": 616.0,
           "google_429": 80
-        },
-        {
-          "id": 27,
-          "started_at": "[redacted]T13:19:10+00:00",
-          "finished_at": "[redacted]T13:28:42+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 32,
-          "applied": 0,
-          "queued": 40,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 572.0,
-          "google_429": 78
         }
       ],
       "applied_jobs": [
+        {
+          "id": 1663,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 44.5,
+          "company": "Veeva Systems",
+          "title": "Software Engineer in Test",
+          "location": "US Only",
+          "source": "remoteok",
+          "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T23:54:46",
+          "first_seen_at": "[redacted]T23:52:46",
+          "age_days": 0,
+          "ctc": "62.2\u2013124.5 LPA",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1655,
           "status": "applied",
@@ -4929,7 +4949,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:33",
           "first_seen_at": "[redacted]T03:30:27",
-          "age_days": 38,
+          "age_days": 39,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5409,7 +5429,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:29:23",
           "first_seen_at": "[redacted]T02:45:31",
-          "age_days": 87,
+          "age_days": 88,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5589,7 +5609,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:31:25",
           "first_seen_at": "[redacted]T22:31:20",
-          "age_days": 83,
+          "age_days": 84,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5609,7 +5629,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:26:54",
           "first_seen_at": "[redacted]T22:26:49",
-          "age_days": 84,
+          "age_days": 85,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5649,27 +5669,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T04:19:55",
           "first_seen_at": "[redacted]T04:11:04",
-          "age_days": 90,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 962,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "K\u00f6rber",
-          "title": "SAP EWM Developer / Consultant (m/f/d)",
-          "location": "Eindhoven, NB, NL",
-          "source": "harvest_remote",
-          "url": "https://nl.indeed.com/viewjob?jk=3f16ddfa34bee3f2",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T03:30:26",
-          "first_seen_at": "[redacted]T03:30:22",
-          "age_days": 87,
+          "age_days": 91,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6157,6 +6157,26 @@
           "on_track": true
         },
         {
+          "id": 1665,
+          "status": "matched",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 61.5,
+          "company": "GoFasti",
+          "title": "1207 - QA Automation",
+          "location": "LATAM",
+          "source": "jobicy",
+          "url": "https://jobicy.com/jobs/[redacted]-qa-automation",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T23:52:50",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 45,
           "status": "matched",
           "track": "automation",
@@ -6352,6 +6372,26 @@
           "applied_at": "",
           "first_seen_at": "[redacted]T13:35:32",
           "age_days": 96,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
+          "id": 1664,
+          "status": "matched",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 55.5,
+          "company": "Truelogic",
+          "title": "Senior SDET - Real Estate",
+          "location": "Brazil",
+          "source": "jobicy",
+          "url": "https://jobicy.com/jobs/166415-senior-sdet-real-estate",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T23:52:50",
+          "age_days": 0,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6635,49 +6675,29 @@
           "ctc": "66.4 LPA",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1034,
-          "status": "matched",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 44.5,
-          "company": "OLR Holdings Ltd trading as DFYNE",
-          "title": "Senior QA Automation Engineer",
-          "location": "Uddingston",
-          "source": "arbeitnow",
-          "url": "https://www.arbeitnow.co.uk/jobs/companies/olr-holdings-ltd-trading-as-dfyne/senior-qa-automation-engineer-uddingston-229952",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T21:02:53",
-          "age_days": 85,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 1019,
-          "status": "matched",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 44.5,
-          "company": "SunnyData",
-          "title": "QA Engineer",
-          "location": "",
-          "source": "remoteok",
-          "url": "https://remoteOK.com/remote-jobs/remote-qa-engineer-sunnydata-1137300",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T21:02:41",
-          "age_days": 85,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "jobs": [
+        {
+          "id": 1663,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 44.5,
+          "company": "Veeva Systems",
+          "title": "Software Engineer in Test",
+          "location": "US Only",
+          "source": "remoteok",
+          "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T23:54:46",
+          "first_seen_at": "[redacted]T23:52:46",
+          "age_days": 0,
+          "ctc": "62.2\u2013124.5 LPA",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1655,
           "status": "applied",
@@ -6933,7 +6953,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:33",
           "first_seen_at": "[redacted]T03:30:27",
-          "age_days": 38,
+          "age_days": 39,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7413,7 +7433,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:29:23",
           "first_seen_at": "[redacted]T02:45:31",
-          "age_days": 87,
+          "age_days": 88,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7593,7 +7613,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:31:25",
           "first_seen_at": "[redacted]T22:31:20",
-          "age_days": 83,
+          "age_days": 84,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7613,7 +7633,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:26:54",
           "first_seen_at": "[redacted]T22:26:49",
-          "age_days": 84,
+          "age_days": 85,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7653,27 +7673,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T04:19:55",
           "first_seen_at": "[redacted]T04:11:04",
-          "age_days": 90,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 962,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "K\u00f6rber",
-          "title": "SAP EWM Developer / Consultant (m/f/d)",
-          "location": "Eindhoven, NB, NL",
-          "source": "harvest_remote",
-          "url": "https://nl.indeed.com/viewjob?jk=3f16ddfa34bee3f2",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T03:30:26",
-          "first_seen_at": "[redacted]T03:30:22",
-          "age_days": 87,
+          "age_days": 91,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
