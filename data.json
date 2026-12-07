@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T06:43:40+00:00",
+  "updated_at": "[redacted]T07:31:25+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 218,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T06:37:47+00:00",
+        "last_cycle_at": "[redacted]T07:12:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1076,
-          "started_at": "[redacted]T06:37:47+00:00",
+          "id": 1077,
+          "started_at": "[redacted]T07:12:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1076,
+          "started_at": "[redacted]T06:37:47+00:00",
+          "finished_at": "[redacted]T06:43:54+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 88,
+          "applied": 0,
+          "queued": 285,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 367.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 1037,
-          "started_at": "[redacted]T07:27:39+00:00",
-          "finished_at": "[redacted]T07:37:39+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 88,
-          "applied": 0,
-          "queued": 285,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 600.0,
           "google_429": 0
         }
       ],
@@ -4013,20 +4013,20 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1610,
-        "matched": 1426,
-        "applied": 184,
-        "applied_this_week": 6,
-        "desk": 1426,
+        "jobs": 1613,
+        "matched": 1428,
+        "applied": 185,
+        "applied_this_week": 7,
+        "desk": 1428,
         "hidden_other_track": 2,
-        "daily_remaining": 50,
+        "daily_remaining": 49,
         "daily_limit": 50,
         "last_cycle_at": "[redacted]T23:52:41+00:00",
-        "last_apply_at": "[redacted]T23:54:46"
+        "last_apply_at": "[redacted]T07:27:00"
       },
       "mail": {
-        "threads": 185,
-        "waiting": 0,
+        "threads": 186,
+        "waiting": 1,
         "followup_due": 171,
         "replied": 14,
         "bounced": 0
@@ -4674,6 +4674,26 @@
         }
       ],
       "applied_jobs": [
+        {
+          "id": 1673,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 28.0,
+          "company": "Intellypod",
+          "title": "Automation Test Engineer \u2013 Playwright",
+          "location": "Remote, IN",
+          "source": "harvest_remote",
+          "url": "https://in.indeed.com/viewjob?jk=681b8634b14b67ab",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T07:27:00",
+          "first_seen_at": "[redacted]T07:26:52",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1663,
           "status": "applied",
@@ -5650,26 +5670,6 @@
           "applied_at": "[redacted]T09:32:28",
           "first_seen_at": "[redacted]T09:32:23",
           "age_days": 89,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 158,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "Bristol Myers Squibb",
-          "title": "Manager I - Senior Software Engineer, SAP Quality Management",
-          "location": "TS, IN",
-          "source": "harvest_remote",
-          "url": "https://in.indeed.com/viewjob?jk=195092f3b778bfd1",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T04:19:55",
-          "first_seen_at": "[redacted]T04:11:04",
-          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6679,6 +6679,26 @@
       ],
       "jobs": [
         {
+          "id": 1673,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 28.0,
+          "company": "Intellypod",
+          "title": "Automation Test Engineer \u2013 Playwright",
+          "location": "Remote, IN",
+          "source": "harvest_remote",
+          "url": "https://in.indeed.com/viewjob?jk=681b8634b14b67ab",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T07:27:00",
+          "first_seen_at": "[redacted]T07:26:52",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1663,
           "status": "applied",
           "track": "automation",
@@ -7654,26 +7674,6 @@
           "applied_at": "[redacted]T09:32:28",
           "first_seen_at": "[redacted]T09:32:23",
           "age_days": 89,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 158,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "Bristol Myers Squibb",
-          "title": "Manager I - Senior Software Engineer, SAP Quality Management",
-          "location": "TS, IN",
-          "source": "harvest_remote",
-          "url": "https://in.indeed.com/viewjob?jk=195092f3b778bfd1",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T04:19:55",
-          "first_seen_at": "[redacted]T04:11:04",
-          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
