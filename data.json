@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:25:59+00:00",
+  "updated_at": "[redacted]T16:08:48+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 223,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:17:38+00:00",
+        "last_cycle_at": "[redacted]T15:52:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1102,
-          "started_at": "[redacted]T15:17:38+00:00",
+          "id": 1103,
+          "started_at": "[redacted]T15:52:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1102,
+          "started_at": "[redacted]T15:17:38+00:00",
+          "finished_at": "[redacted]T15:26:25+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 1,
+          "scanned": 97,
+          "applied": 0,
+          "queued": 285,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 527.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 526.0,
-          "google_429": 0
-        },
-        {
-          "id": 1063,
-          "started_at": "[redacted]T14:52:42+00:00",
-          "finished_at": "[redacted]T15:00:29+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 88,
-          "applied": 0,
-          "queued": 285,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 467.0,
           "google_429": 0
         }
       ],
@@ -3696,7 +3696,7 @@
           "title": "UK - London - ADS - Cloud DBA & Solution Architect, PowerBI",
           "sent_at": "[redacted]T08:38:45",
           "last_activity": "[redacted]T15:30:58",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -4909,7 +4909,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:34:13",
           "first_seen_at": "[redacted]T15:27:50",
-          "age_days": 78,
+          "age_days": 79,
           "ctc": "33.2 LPA",
           "outcome": "",
           "on_track": true
@@ -5489,7 +5489,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:30:59",
           "first_seen_at": "[redacted]T15:27:59",
-          "age_days": 78,
+          "age_days": 79,
           "ctc": "149.4\u2013178.4 LPA",
           "outcome": "",
           "on_track": true
@@ -5751,7 +5751,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:53:21",
-          "age_days": 107,
+          "age_days": 108,
           "ctc": "42 LPA",
           "outcome": "",
           "on_track": true
@@ -6011,7 +6011,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:27:58",
-          "age_days": 78,
+          "age_days": 79,
           "ctc": "34.9 LPA",
           "outcome": "",
           "on_track": true
@@ -6551,7 +6551,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:28:15",
-          "age_days": 78,
+          "age_days": 79,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6913,7 +6913,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:34:13",
           "first_seen_at": "[redacted]T15:27:50",
-          "age_days": 78,
+          "age_days": 79,
           "ctc": "33.2 LPA",
           "outcome": "",
           "on_track": true
@@ -7493,7 +7493,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:30:59",
           "first_seen_at": "[redacted]T15:27:59",
-          "age_days": 78,
+          "age_days": 79,
           "ctc": "149.4\u2013178.4 LPA",
           "outcome": "",
           "on_track": true
@@ -8066,7 +8066,7 @@
           "title": "SAP-Modul- und Prozessberater (m/w/d)",
           "sent_at": "[redacted]T05:29:06",
           "last_activity": "[redacted]T15:35:17",
-          "waiting_days": 78,
+          "waiting_days": 79,
           "replies": 0,
           "followups": 2
         },
@@ -8076,7 +8076,7 @@
           "title": "SAP FICO with BCM consultant",
           "sent_at": "[redacted]T05:28:59",
           "last_activity": "[redacted]T15:35:12",
-          "waiting_days": 78,
+          "waiting_days": 79,
           "replies": 0,
           "followups": 2
         }
