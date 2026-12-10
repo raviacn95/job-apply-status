@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T22:18:09+00:00",
+  "updated_at": "[redacted]T22:59:42+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1175,
           "started_at": "[redacted]T22:07:37+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T22:19:30+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 104,
           "applied": 0,
-          "queued": 0,
+          "queued": 286,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 713.0,
           "google_429": 0
         },
         {
@@ -729,7 +729,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 71,
+          "age_days": 72,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1811,7 +1811,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:35:36",
-          "age_days": 7,
+          "age_days": 8,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2171,7 +2171,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:38:45",
-          "age_days": 36,
+          "age_days": 37,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2653,7 +2653,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 71,
+          "age_days": 72,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3986,7 +3986,7 @@
           "title": "Team Manager Data Warehouse",
           "sent_at": "[redacted]T22:34:59",
           "last_activity": "[redacted]T12:27:19",
-          "waiting_days": 71,
+          "waiting_days": 72,
           "replies": 1,
           "followups": 0
         },
@@ -4013,25 +4013,41 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1651,
-        "matched": 1462,
-        "applied": 189,
-        "applied_this_week": 6,
-        "desk": 1462,
+        "jobs": 1654,
+        "matched": 1464,
+        "applied": 190,
+        "applied_this_week": 7,
+        "desk": 1464,
         "hidden_other_track": 2,
-        "daily_remaining": 50,
+        "daily_remaining": 49,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:47:39+00:00",
-        "last_apply_at": "[redacted]T15:50:28"
+        "last_cycle_at": "[redacted]T22:42:39+00:00",
+        "last_apply_at": "[redacted]T22:45:27"
       },
       "mail": {
-        "threads": 190,
-        "waiting": 10,
-        "followup_due": 164,
+        "threads": 191,
+        "waiting": 19,
+        "followup_due": 156,
         "replied": 16,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 70,
+          "started_at": "[redacted]T22:42:39+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 69,
           "started_at": "[redacted]T15:47:39+00:00",
@@ -4655,25 +4671,29 @@
           "bounces": 0,
           "duration_sec": 575.0,
           "google_429": 79
-        },
-        {
-          "id": 30,
-          "started_at": "[redacted]T15:04:10+00:00",
-          "finished_at": "[redacted]T15:13:07+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 32,
-          "applied": 0,
-          "queued": 41,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 537.0,
-          "google_429": 79
         }
       ],
       "applied_jobs": [
+        {
+          "id": 1721,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 49.5,
+          "company": "Zeal Network",
+          "title": "(Senior) Quality Assurance Engineer (f/m/d)",
+          "location": "Hamburg",
+          "source": "arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-90767",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T22:45:27",
+          "first_seen_at": "[redacted]T22:42:51",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1711,
           "status": "applied",
@@ -5649,26 +5669,6 @@
           "applied_via": "email",
           "applied_at": "[redacted]T17:30:05",
           "first_seen_at": "[redacted]T17:30:00",
-          "age_days": 90,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 1093,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "WHALEXY",
-          "title": "Digital Marketing Executive (Remote) \u2013 SaaS / WhatsApp Automation",
-          "location": "Remote, IN",
-          "source": "harvest_remote",
-          "url": "https://in.indeed.com/viewjob?jk=86c84892e81f5da3",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T17:29:57",
-          "first_seen_at": "[redacted]T17:29:52",
           "age_days": 90,
           "ctc": "unlisted",
           "outcome": "",
@@ -6257,6 +6257,26 @@
           "on_track": true
         },
         {
+          "id": 1722,
+          "status": "matched",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 63.5,
+          "company": "Quantificare - Quartier Latin",
+          "title": "Ing\u00e9nieur Support Technique & QA",
+          "location": "Biot",
+          "source": "arbeitnow",
+          "url": "https://www.arbeitnow.fr/jobs/companies/quantificare-quartier-latin/ingenieur-support-technique-qa-biot-225844",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T22:42:52",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1697,
           "status": "matched",
           "track": "automation",
@@ -6655,29 +6675,29 @@
           "ctc": "90.7 LPA",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1023,
-          "status": "matched",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 54.0,
-          "company": "Upgrade",
-          "title": "Senior QA Automation Engineer (Platform)",
-          "location": "USA",
-          "source": "jobicy",
-          "url": "https://jobicy.com/jobs/152407-senior-qa-automation-engineer-platform",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 92,
-          "ctc": "34.9 LPA",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "jobs": [
+        {
+          "id": 1721,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 49.5,
+          "company": "Zeal Network",
+          "title": "(Senior) Quality Assurance Engineer (f/m/d)",
+          "location": "Hamburg",
+          "source": "arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-90767",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T22:45:27",
+          "first_seen_at": "[redacted]T22:42:51",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1711,
           "status": "applied",
@@ -7657,26 +7677,6 @@
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1093,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "WHALEXY",
-          "title": "Digital Marketing Executive (Remote) \u2013 SaaS / WhatsApp Automation",
-          "location": "Remote, IN",
-          "source": "harvest_remote",
-          "url": "https://in.indeed.com/viewjob?jk=86c84892e81f5da3",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T17:29:57",
-          "first_seen_at": "[redacted]T17:29:52",
-          "age_days": 90,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "threads": [
@@ -7712,26 +7712,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "ZeroDayGroup",
-          "title": "SAP Transport & Release Management Analyst-(Hybrid, Quezon City)",
-          "sent_at": "[redacted]T08:36:09",
-          "last_activity": "[redacted]T18:05:43",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Veracyte",
-          "title": "Manager Software Test Automation",
-          "sent_at": "[redacted]T20:33:55",
-          "last_activity": "[redacted]T18:05:05",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "Sanctuary Computer",
           "title": "Senior Shopify Developer",
           "sent_at": "[redacted]T08:34:12",
@@ -7739,46 +7719,6 @@
           "waiting_days": 3,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "World Wide Technology",
-          "title": "Senior QA Engineer - Automation",
-          "sent_at": "[redacted]T21:30:36",
-          "last_activity": "[redacted]T18:04:54",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Unknown",
-          "title": "QA Analyst",
-          "sent_at": "[redacted]T10:39:56",
-          "last_activity": "[redacted]T18:04:47",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Zone &#038; Co",
-          "title": "Senior Full-Stack Engineer",
-          "sent_at": "[redacted]T17:57:25",
-          "last_activity": "[redacted]T17:57:25",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Intellypod",
-          "title": "Automation Test Engineer \u2013 Playwright",
-          "sent_at": "[redacted]T07:27:00",
-          "last_activity": "[redacted]T07:27:00",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 0
         },
         {
           "status": "follow-up-due",
@@ -7859,26 +7799,6 @@
           "waiting_days": 19,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Acmedian Technologies",
-          "title": "Senior QA Automation Engineer",
-          "sent_at": "[redacted]T09:26:46",
-          "last_activity": "[redacted]T09:26:46",
-          "waiting_days": 72,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Core Travel Technologies",
-          "title": "Senior Compleat Developer",
-          "sent_at": "[redacted]T13:35:01",
-          "last_activity": "[redacted]T13:35:01",
-          "waiting_days": 73,
-          "replies": 0,
-          "followups": 0
         },
         {
           "status": "follow-up-due",
@@ -8079,6 +7999,86 @@
           "waiting_days": 81,
           "replies": 0,
           "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "ACONEXT Stuttgart GmbH",
+          "title": "SAP-Modul- und Prozessberater (m/w/d)",
+          "sent_at": "[redacted]T05:29:06",
+          "last_activity": "[redacted]T15:35:17",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Intellias",
+          "title": "SAP FICO with BCM consultant",
+          "sent_at": "[redacted]T05:28:59",
+          "last_activity": "[redacted]T15:35:12",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Mactores",
+          "title": "Full Stack Product Engineer Intern, Agent Native",
+          "sent_at": "[redacted]T15:31:10",
+          "last_activity": "[redacted]T15:31:10",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Grove Collaborative",
+          "title": "Senior Software Engineer, Front End / Full Stack",
+          "sent_at": "[redacted]T15:30:59",
+          "last_activity": "[redacted]T15:30:59",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
+          "company": "KION Group",
+          "title": "SAP ABAP Developer",
+          "sent_at": "[redacted]T15:29:23",
+          "last_activity": "[redacted]T15:29:23",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Caylent",
+          "title": "Web Automation Test Engineer",
+          "sent_at": "[redacted]T15:28:59",
+          "last_activity": "[redacted]T15:28:59",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
+          "company": "US IT Jobs & C2C/W2/Full-Time/IT Client/Vendor Empanelment/ Staffing Vendor Oppo",
+          "title": "IntegrationArchitect #SolutionArchitect #ApplicationIntegration #EnterpriseArchitecture",
+          "sent_at": "[redacted]T15:28:49",
+          "last_activity": "[redacted]T15:28:49",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
+          "company": "LinkedIn post",
+          "title": "SAP Security Lead Consultant",
+          "sent_at": "[redacted]T15:28:43",
+          "last_activity": "[redacted]T15:28:43",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
         }
       ]
     }
