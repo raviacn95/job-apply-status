@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T22:59:42+00:00",
+  "updated_at": "[redacted]T06:06:52+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 230,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T22:07:37+00:00",
+        "last_cycle_at": "[redacted]T23:36:24+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -32,6 +32,22 @@
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 1176,
+          "started_at": "[redacted]T23:36:24+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 1175,
           "started_at": "[redacted]T22:07:37+00:00",
@@ -655,22 +671,6 @@
           "bounces": 0,
           "duration_sec": 0.0,
           "google_429": 0
-        },
-        {
-          "id": 1136,
-          "started_at": "[redacted]T12:52:39+00:00",
-          "finished_at": "[redacted]T12:57:19+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 96,
-          "applied": 0,
-          "queued": 285,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 280.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -829,7 +829,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:29",
           "first_seen_at": "[redacted]T05:23:25",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -849,7 +849,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:22",
           "first_seen_at": "[redacted]T05:23:18",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2753,7 +2753,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:29",
           "first_seen_at": "[redacted]T05:23:25",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2773,7 +2773,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:22",
           "first_seen_at": "[redacted]T05:23:18",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3846,7 +3846,7 @@
           "title": "Siddu gupta",
           "sent_at": "[redacted]T19:43:57",
           "last_activity": "[redacted]T03:26:29",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3856,7 +3856,7 @@
           "title": "Dhanshree Hiwase",
           "sent_at": "[redacted]T19:43:53",
           "last_activity": "[redacted]T03:26:26",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3866,7 +3866,7 @@
           "title": "Tamer Omar, MBA, PMP",
           "sent_at": "[redacted]T19:43:49",
           "last_activity": "[redacted]T03:26:22",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3876,7 +3876,7 @@
           "title": "experienced Teradata Administrator to join our team",
           "sent_at": "[redacted]T19:43:45",
           "last_activity": "[redacted]T03:26:19",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3886,7 +3886,7 @@
           "title": "Katari Jahnavi",
           "sent_at": "[redacted]T19:41:06",
           "last_activity": "[redacted]T03:26:16",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3896,7 +3896,7 @@
           "title": "Ukesh B",
           "sent_at": "[redacted]T19:41:01",
           "last_activity": "[redacted]T03:26:12",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3906,7 +3906,7 @@
           "title": "Sasikumar pudi",
           "sent_at": "[redacted]T19:40:50",
           "last_activity": "[redacted]T02:53:45",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3916,7 +3916,7 @@
           "title": "Sai Krishna Gvs",
           "sent_at": "[redacted]T19:40:45",
           "last_activity": "[redacted]T02:53:41",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3926,7 +3926,7 @@
           "title": "Kanha Dwivedi",
           "sent_at": "[redacted]T19:40:41",
           "last_activity": "[redacted]T02:53:38",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3936,7 +3936,7 @@
           "title": "Manjusha Noone",
           "sent_at": "[redacted]T19:40:37",
           "last_activity": "[redacted]T02:53:34",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3946,7 +3946,7 @@
           "title": "Sarthak Kahar",
           "sent_at": "[redacted]T19:40:27",
           "last_activity": "[redacted]T02:53:30",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3956,7 +3956,7 @@
           "title": "Ajay Nigam",
           "sent_at": "[redacted]T19:40:22",
           "last_activity": "[redacted]T02:53:27",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3966,7 +3966,7 @@
           "title": "Brown Henry",
           "sent_at": "[redacted]T19:40:18",
           "last_activity": "[redacted]T02:53:23",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3976,7 +3976,7 @@
           "title": "PURNA CHANDER RACHA \ud83c\uddee\ud83c\uddf3",
           "sent_at": "[redacted]T19:40:14",
           "last_activity": "[redacted]T02:53:19",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -4016,10 +4016,10 @@
         "jobs": 1654,
         "matched": 1464,
         "applied": 190,
-        "applied_this_week": 7,
+        "applied_this_week": 6,
         "desk": 1464,
         "hidden_other_track": 2,
-        "daily_remaining": 49,
+        "daily_remaining": 50,
         "daily_limit": 50,
         "last_cycle_at": "[redacted]T22:42:39+00:00",
         "last_apply_at": "[redacted]T22:45:27"
@@ -4035,17 +4035,17 @@
         {
           "id": 70,
           "started_at": "[redacted]T22:42:39+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T23:00:05+00:00",
+          "status": "ok",
           "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
+          "ingested": 2,
+          "scanned": 47,
+          "applied": 1,
+          "queued": 1336,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 1046.0,
           "google_429": 0
         },
         {
@@ -4809,7 +4809,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T23:54:46",
           "first_seen_at": "[redacted]T23:52:46",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "62.2\u2013124.5 LPA",
           "outcome": "",
           "on_track": true
@@ -5069,7 +5069,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:33",
           "first_seen_at": "[redacted]T03:30:27",
-          "age_days": 45,
+          "age_days": 46,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5549,7 +5549,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:29:23",
           "first_seen_at": "[redacted]T02:45:31",
-          "age_days": 94,
+          "age_days": 95,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6331,7 +6331,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:52:50",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6511,7 +6511,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T04:53:10",
-          "age_days": 102,
+          "age_days": 103,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6551,7 +6551,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:52:50",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6813,7 +6813,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T23:54:46",
           "first_seen_at": "[redacted]T23:52:46",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "62.2\u2013124.5 LPA",
           "outcome": "",
           "on_track": true
@@ -7073,7 +7073,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:33",
           "first_seen_at": "[redacted]T03:30:27",
-          "age_days": 45,
+          "age_days": 46,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7553,7 +7553,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:29:23",
           "first_seen_at": "[redacted]T02:45:31",
-          "age_days": 94,
+          "age_days": 95,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
