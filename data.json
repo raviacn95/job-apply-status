@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T10:02:06+00:00",
+  "updated_at": "[redacted]T10:43:15+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1183,
           "started_at": "[redacted]T09:47:38+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T10:02:51+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 91,
           "applied": 0,
-          "queued": 0,
+          "queued": 286,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 913.0,
           "google_429": 0
         },
         {
@@ -4013,25 +4013,41 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1655,
-        "matched": 1465,
-        "applied": 190,
-        "applied_this_week": 6,
-        "desk": 1465,
+        "jobs": 1659,
+        "matched": 1468,
+        "applied": 191,
+        "applied_this_week": 7,
+        "desk": 1468,
         "hidden_other_track": 2,
-        "daily_remaining": 50,
+        "daily_remaining": 49,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T22:42:39+00:00",
-        "last_apply_at": "[redacted]T22:45:27"
+        "last_cycle_at": "[redacted]T10:22:41+00:00",
+        "last_apply_at": "[redacted]T10:23:42"
       },
       "mail": {
-        "threads": 191,
-        "waiting": 18,
-        "followup_due": 157,
+        "threads": 192,
+        "waiting": 27,
+        "followup_due": 149,
         "replied": 16,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 71,
+          "started_at": "[redacted]T10:22:41+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 70,
           "started_at": "[redacted]T22:42:39+00:00",
@@ -4655,25 +4671,29 @@
           "bounces": 0,
           "duration_sec": 621.0,
           "google_429": 78
-        },
-        {
-          "id": 31,
-          "started_at": "[redacted]T15:39:11+00:00",
-          "finished_at": "[redacted]T15:48:46+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 32,
-          "applied": 0,
-          "queued": 41,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 575.0,
-          "google_429": 79
         }
       ],
       "applied_jobs": [
+        {
+          "id": 1728,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 47.0,
+          "company": "MaintainX",
+          "title": "Senior Platform Engineer, Quality Platform",
+          "location": "Canada",
+          "source": "jobicy",
+          "url": "https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T10:23:42",
+          "first_seen_at": "[redacted]T10:23:13",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1721,
           "status": "applied",
@@ -4829,7 +4849,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:39:56",
           "first_seen_at": "[redacted]T10:39:50",
-          "age_days": 7,
+          "age_days": 8,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5649,26 +5669,6 @@
           "applied_via": "email",
           "applied_at": "[redacted]T19:33:50",
           "first_seen_at": "[redacted]T19:33:32",
-          "age_days": 90,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 1094,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "PPG",
-          "title": "SAP CoE O2C Business Analysis Specialist II, Senior",
-          "location": "Shah Alam, M10, MY",
-          "source": "harvest_remote",
-          "url": "https://malaysia.indeed.com/viewjob?jk=2172fba7d6ab2516",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T17:30:05",
-          "first_seen_at": "[redacted]T17:30:00",
           "age_days": 90,
           "ctc": "unlisted",
           "outcome": "",
@@ -6237,6 +6237,26 @@
           "on_track": true
         },
         {
+          "id": 1726,
+          "status": "matched",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 66.0,
+          "company": "Neuroscale AI",
+          "title": "QA Engineer",
+          "location": "USA",
+          "source": "jobicy",
+          "url": "https://jobicy.com/jobs/161171-qa-engineer-6",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T10:23:13",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1687,
           "status": "matched",
           "track": "automation",
@@ -6655,29 +6675,29 @@
           "ctc": "34.9 LPA",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1026,
-          "status": "matched",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 54.0,
-          "company": "Pinterest",
-          "title": "SDET II, tvScientific",
-          "location": "USA",
-          "source": "jobicy",
-          "url": "https://jobicy.com/jobs/152404-sdet-ii-tvscientific",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 92,
-          "ctc": "90.7 LPA",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "jobs": [
+        {
+          "id": 1728,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 47.0,
+          "company": "MaintainX",
+          "title": "Senior Platform Engineer, Quality Platform",
+          "location": "Canada",
+          "source": "jobicy",
+          "url": "https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T10:23:42",
+          "first_seen_at": "[redacted]T10:23:13",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1721,
           "status": "applied",
@@ -6833,7 +6853,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:39:56",
           "first_seen_at": "[redacted]T10:39:50",
-          "age_days": 7,
+          "age_days": 8,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7657,39 +7677,9 @@
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1094,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "PPG",
-          "title": "SAP CoE O2C Business Analysis Specialist II, Senior",
-          "location": "Shah Alam, M10, MY",
-          "source": "harvest_remote",
-          "url": "https://malaysia.indeed.com/viewjob?jk=2172fba7d6ab2516",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T17:30:05",
-          "first_seen_at": "[redacted]T17:30:00",
-          "age_days": 90,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "threads": [
-        {
-          "status": "follow-up-due",
-          "company": "3Pillar Global",
-          "title": "Senior QA Automation Engineer (Playwright, Typescript, Selenium) REQ_189",
-          "sent_at": "[redacted]T09:18:17",
-          "last_activity": "[redacted]T09:18:17",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 0
-        },
         {
           "status": "follow-up-due",
           "company": "Calfus",
@@ -7872,16 +7862,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Parity Cube Private Limited",
-          "title": "QA Automation Engineer",
-          "sent_at": "[redacted]T16:32:07",
-          "last_activity": "[redacted]T21:33:01",
-          "waiting_days": 74,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "Avery Dennison",
           "title": "Payroll coordinator",
           "sent_at": "[redacted]T09:32:28",
@@ -7942,56 +7922,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Webs Optimization Software Solution",
-          "title": "| QA Automation Selenium/Playwright | Fresher/Intern | Ahmedabad (Work from Office).",
-          "sent_at": "[redacted]T06:21:07",
-          "last_activity": "[redacted]T20:48:17",
-          "waiting_days": 74,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Unknown",
-          "title": "SAP QA Tester",
-          "sent_at": "[redacted]T12:30:06",
-          "last_activity": "[redacted]T20:48:14",
-          "waiting_days": 74,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Iba-Group",
-          "title": "Automation QA Engineer (AQA)",
-          "sent_at": "[redacted]T19:40:11",
-          "last_activity": "[redacted]T20:48:10",
-          "waiting_days": 74,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "0G",
-          "title": "Product Engineer",
-          "sent_at": "[redacted]T20:43:41",
-          "last_activity": "[redacted]T20:43:41",
-          "waiting_days": 74,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Capital on Tap",
-          "title": "Lead Automation Engineer",
-          "sent_at": "[redacted]T20:43:22",
-          "last_activity": "[redacted]T20:43:22",
-          "waiting_days": 74,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
           "company": "Gokul Nath",
           "title": "Playwright Automation",
           "sent_at": "[redacted]T19:58:05",
@@ -8032,16 +7962,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Mactores",
-          "title": "Full Stack Product Engineer Intern, Agent Native",
-          "sent_at": "[redacted]T15:31:10",
-          "last_activity": "[redacted]T15:31:10",
-          "waiting_days": 81,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
           "company": "Grove Collaborative",
           "title": "Senior Software Engineer, Front End / Full Stack",
           "sent_at": "[redacted]T15:30:59",
@@ -8077,6 +7997,86 @@
           "sent_at": "[redacted]T15:28:49",
           "last_activity": "[redacted]T15:28:49",
           "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
+          "company": "LinkedIn post",
+          "title": "SAP Security Lead Consultant",
+          "sent_at": "[redacted]T15:28:43",
+          "last_activity": "[redacted]T15:28:43",
+          "waiting_days": 81,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Sarayu Varma",
+          "title": "Java Full Stack Developer",
+          "sent_at": "[redacted]T19:57:48",
+          "last_activity": "[redacted]T21:06:36",
+          "waiting_days": 92,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "IT/NON IT - C2C and W2 positions - Direct clients - Implementation Partners - US",
+          "title": "Playwright / Test Automation",
+          "sent_at": "[redacted]T19:57:42",
+          "last_activity": "[redacted]T21:06:32",
+          "waiting_days": 92,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "C2C Group By -corp-2-corp.com",
+          "title": "\u2705 API Testing & Automation Frameworks",
+          "sent_at": "[redacted]T19:57:35",
+          "last_activity": "[redacted]T21:06:28",
+          "waiting_days": 92,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Direct State client Requirements-C2C/W2",
+          "title": "\u2705 UI Automation \u2013 Selenium, Cypress, Playwright",
+          "sent_at": "[redacted]T19:57:31",
+          "last_activity": "[redacted]T21:06:24",
+          "waiting_days": 92,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Pavithra M",
+          "title": "Pavithra M",
+          "sent_at": "[redacted]T19:46:45",
+          "last_activity": "[redacted]T21:06:20",
+          "waiting_days": 92,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Bench Sales and US IT Recruiter (staffing)",
+          "title": "Bench Sales and US IT Recruiter (staffing)",
+          "sent_at": "[redacted]T19:46:40",
+          "last_activity": "[redacted]T21:06:16",
+          "waiting_days": 92,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "teamative",
+          "title": "Senior Consultant ServiceNow ITOM / CMDB",
+          "sent_at": "[redacted]T04:18:35",
+          "last_activity": "[redacted]T04:18:35",
+          "waiting_days": 98,
           "replies": 0,
           "followups": 0
         }
