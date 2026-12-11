@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T06:06:52+00:00",
+  "updated_at": "[redacted]T06:20:12+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 230,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T23:36:24+00:00",
+        "last_cycle_at": "[redacted]T06:09:30+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1176,
-          "started_at": "[redacted]T23:36:24+00:00",
+          "id": 1177,
+          "started_at": "[redacted]T06:09:30+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1176,
+          "started_at": "[redacted]T23:36:24+00:00",
+          "finished_at": "[redacted]T06:07:04+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 13,
+          "applied": 0,
+          "queued": 286,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 23440.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 317.0,
-          "google_429": 0
-        },
-        {
-          "id": 1137,
-          "started_at": "[redacted]T13:27:39+00:00",
-          "finished_at": "",
-          "status": "running",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
           "google_429": 0
         }
       ],
@@ -3646,7 +3646,7 @@
           "title": "Senior Informatica Developer",
           "sent_at": "[redacted]T20:01:38",
           "last_activity": "[redacted]T06:12:46",
-          "waiting_days": 74,
+          "waiting_days": 75,
           "replies": 0,
           "followups": 2
         },
