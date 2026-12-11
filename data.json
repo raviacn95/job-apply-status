@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T17:48:40+00:00",
+  "updated_at": "[redacted]T18:20:31+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -18,10 +18,10 @@
         "applied": 46,
         "applied_this_week": 0,
         "desk": 303,
-        "hidden_other_track": 233,
+        "hidden_other_track": 234,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T16:51:48+00:00",
+        "last_cycle_at": "[redacted]T17:52:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1187,
-          "started_at": "[redacted]T16:51:48+00:00",
+          "id": 1188,
+          "started_at": "[redacted]T17:52:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1187,
+          "started_at": "[redacted]T16:51:48+00:00",
+          "finished_at": "[redacted]T17:48:51+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 3,
+          "scanned": 16,
+          "applied": 0,
+          "queued": 286,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 3423.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 394.0,
-          "google_429": 0
-        },
-        {
-          "id": 1148,
-          "started_at": "[redacted]T03:59:33+00:00",
-          "finished_at": "[redacted]T04:19:38+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 24,
-          "applied": 0,
-          "queued": 285,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 1205.0,
           "google_429": 0
         }
       ],
@@ -1891,7 +1891,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:02:13",
-          "age_days": 17,
+          "age_days": 18,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7686,7 +7686,7 @@
           "title": "SAP S/4Hana Accounts Payable Specialist",
           "sent_at": "[redacted]T11:25:57",
           "last_activity": "[redacted]T18:06:29",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7696,7 +7696,7 @@
           "title": "TOSCA Automation Testing Trainer",
           "sent_at": "[redacted]T09:25:36",
           "last_activity": "[redacted]T18:05:59",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7706,7 +7706,7 @@
           "title": "ServiceNow Developer (Functional & Technical)",
           "sent_at": "[redacted]T09:25:28",
           "last_activity": "[redacted]T18:05:48",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7716,7 +7716,7 @@
           "title": "Senior Shopify Developer",
           "sent_at": "[redacted]T08:34:12",
           "last_activity": "[redacted]T18:04:58",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
