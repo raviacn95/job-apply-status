@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T17:56:23+00:00",
+  "updated_at": "[redacted]T18:50:46+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1257,
           "started_at": "[redacted]T17:37:39+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T18:00:36+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 98,
           "applied": 0,
-          "queued": 0,
+          "queued": 287,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 1377.0,
           "google_429": 0
         },
         {
@@ -689,7 +689,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:30:14",
           "first_seen_at": "[redacted]T18:30:08",
-          "age_days": 59,
+          "age_days": 60,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -909,7 +909,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:28:56",
           "first_seen_at": "[redacted]T18:28:51",
-          "age_days": 95,
+          "age_days": 96,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1911,7 +1911,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:02:13",
-          "age_days": 21,
+          "age_days": 22,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2051,7 +2051,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:37:24",
-          "age_days": 28,
+          "age_days": 29,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2211,7 +2211,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:38:54",
-          "age_days": 41,
+          "age_days": 42,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2231,7 +2231,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:38:53",
-          "age_days": 41,
+          "age_days": 42,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2551,7 +2551,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:30:17",
-          "age_days": 59,
+          "age_days": 60,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2591,7 +2591,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:30:47",
-          "age_days": 60,
+          "age_days": 61,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2613,7 +2613,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:30:14",
           "first_seen_at": "[redacted]T18:30:08",
-          "age_days": 59,
+          "age_days": 60,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2833,7 +2833,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:28:56",
           "first_seen_at": "[redacted]T18:28:51",
-          "age_days": 95,
+          "age_days": 96,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3616,7 +3616,7 @@
           "title": "Data Warehouse Analyst",
           "sent_at": "[redacted]T21:25:30",
           "last_activity": "[redacted]T18:29:17",
-          "waiting_days": 60,
+          "waiting_days": 61,
           "replies": 0,
           "followups": 2
         },
@@ -4021,17 +4021,33 @@
         "hidden_other_track": 2,
         "daily_remaining": 49,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T23:48:07+00:00",
+        "last_cycle_at": "[redacted]T18:12:41+00:00",
         "last_apply_at": "[redacted]T00:02:18"
       },
       "mail": {
         "threads": 193,
-        "waiting": 1,
-        "followup_due": 176,
+        "waiting": 9,
+        "followup_due": 168,
         "replied": 16,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 74,
+          "started_at": "[redacted]T18:12:41+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 73,
           "started_at": "[redacted]T23:48:07+00:00",
@@ -4655,22 +4671,6 @@
           "bounces": 0,
           "duration_sec": 420.0,
           "google_429": 90
-        },
-        {
-          "id": 34,
-          "started_at": "[redacted]T17:24:10+00:00",
-          "finished_at": "[redacted]T17:30:40+00:00",
-          "status": "ok",
-          "live": false,
-          "ingested": 0,
-          "scanned": 32,
-          "applied": 0,
-          "queued": 41,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 390.0,
-          "google_429": 91
         }
       ],
       "applied_jobs": [
@@ -5129,7 +5129,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:38:43",
           "first_seen_at": "[redacted]T18:38:36",
-          "age_days": 52,
+          "age_days": 53,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7133,7 +7133,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:38:43",
           "first_seen_at": "[redacted]T18:38:36",
-          "age_days": 52,
+          "age_days": 53,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7682,36 +7682,6 @@
       "threads": [
         {
           "status": "follow-up-due",
-          "company": "Mactores",
-          "title": "Full Stack Product Engineer Intern, Agent Native",
-          "sent_at": "[redacted]T15:31:10",
-          "last_activity": "[redacted]T10:42:41",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Capital on Tap",
-          "title": "Lead Automation Engineer",
-          "sent_at": "[redacted]T20:43:22",
-          "last_activity": "[redacted]T10:42:37",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "0G",
-          "title": "Product Engineer",
-          "sent_at": "[redacted]T20:43:41",
-          "last_activity": "[redacted]T10:42:31",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "Iba-Group",
           "title": "Automation QA Engineer (AQA)",
           "sent_at": "[redacted]T19:40:11",
@@ -7749,56 +7719,6 @@
           "waiting_days": 4,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "3Pillar Global",
-          "title": "Senior QA Automation Engineer (Playwright, Typescript, Selenium) REQ_189",
-          "sent_at": "[redacted]T09:18:17",
-          "last_activity": "[redacted]T10:42:11",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "MaintainX",
-          "title": "Senior Platform Engineer, Quality Platform",
-          "sent_at": "[redacted]T10:23:42",
-          "last_activity": "[redacted]T10:23:42",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Core Travel Technologies",
-          "title": "Senior Compleat Developer",
-          "sent_at": "[redacted]T13:35:01",
-          "last_activity": "[redacted]T22:59:21",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Acmedian Technologies",
-          "title": "Senior QA Automation Engineer",
-          "sent_at": "[redacted]T09:26:46",
-          "last_activity": "[redacted]T22:59:17",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Intellypod",
-          "title": "Automation Test Engineer \u2013 Playwright",
-          "sent_at": "[redacted]T07:27:00",
-          "last_activity": "[redacted]T22:59:14",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
         },
         {
           "status": "follow-up-due",
@@ -7956,7 +7876,7 @@
           "title": "SAP S/4Hana Accounts Payable Specialist",
           "sent_at": "[redacted]T11:25:57",
           "last_activity": "[redacted]T18:06:29",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7966,7 +7886,7 @@
           "title": "TOSCA Automation Testing Trainer",
           "sent_at": "[redacted]T09:25:36",
           "last_activity": "[redacted]T18:05:59",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7976,7 +7896,7 @@
           "title": "ServiceNow Developer (Functional & Technical)",
           "sent_at": "[redacted]T09:25:28",
           "last_activity": "[redacted]T18:05:48",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7986,7 +7906,7 @@
           "title": "Senior Shopify Developer",
           "sent_at": "[redacted]T08:34:12",
           "last_activity": "[redacted]T18:04:58",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -8076,6 +7996,86 @@
           "title": "Architect/Consultant SAP Business Technology Platform (BTP) (m/f/d)",
           "sent_at": "[redacted]T12:19:45",
           "last_activity": "[redacted]T21:33:25",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "QESTIT",
+          "title": "Senior Consultant SAP Test Management",
+          "sent_at": "[redacted]T19:33:50",
+          "last_activity": "[redacted]T21:33:21",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "PPG",
+          "title": "SAP CoE O2C Business Analysis Specialist II, Senior",
+          "sent_at": "[redacted]T17:30:05",
+          "last_activity": "[redacted]T21:33:17",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "WHALEXY",
+          "title": "Digital Marketing Executive (Remote) \u2013 SaaS / WhatsApp Automation",
+          "sent_at": "[redacted]T17:29:57",
+          "last_activity": "[redacted]T21:33:13",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Scout Motors",
+          "title": "Specialist, SAP Plant Maintenance",
+          "sent_at": "[redacted]T16:27:39",
+          "last_activity": "[redacted]T21:33:09",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Qellus, LLC",
+          "title": "OpenText xECM for SAP Solutions Architect",
+          "sent_at": "[redacted]T22:31:25",
+          "last_activity": "[redacted]T21:33:05",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Avery Dennison",
+          "title": "Payroll coordinator",
+          "sent_at": "[redacted]T09:32:28",
+          "last_activity": "[redacted]T21:32:57",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "ghc solutions GmbH",
+          "title": "Tosca Specialist (m/w/d) ghc solutions GmbH",
+          "sent_at": "[redacted]T04:20:09",
+          "last_activity": "[redacted]T20:48:36",
+          "waiting_days": 78,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Thought Frameworks",
+          "title": "Tricentis NeoLoad Performance Test Engineer",
+          "sent_at": "[redacted]T04:20:02",
+          "last_activity": "[redacted]T20:48:32",
           "waiting_days": 78,
           "replies": 0,
           "followups": 2
