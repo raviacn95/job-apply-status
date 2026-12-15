@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:39:54+00:00",
+  "updated_at": "[redacted]T15:59:01+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 242,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:22:02+00:00",
+        "last_cycle_at": "[redacted]T15:52:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1253,
-          "started_at": "[redacted]T15:22:02+00:00",
+          "id": 1254,
+          "started_at": "[redacted]T15:52:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1253,
+          "started_at": "[redacted]T15:22:02+00:00",
+          "finished_at": "[redacted]T15:43:59+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 28,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 1317.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 344.0,
-          "google_429": 0
-        },
-        {
-          "id": 1214,
-          "started_at": "[redacted]T09:37:39+00:00",
-          "finished_at": "[redacted]T09:47:13+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 104,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 574.0,
           "google_429": 0
         }
       ],
@@ -4749,7 +4749,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 5,
+          "age_days": 6,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5751,7 +5751,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:53:21",
-          "age_days": 114,
+          "age_days": 115,
           "ctc": "42 LPA",
           "outcome": "",
           "on_track": true
@@ -6131,7 +6131,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:47:49",
-          "age_days": 5,
+          "age_days": 6,
           "ctc": "86.3 LPA",
           "outcome": "",
           "on_track": true
@@ -6753,7 +6753,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 5,
+          "age_days": 6,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7946,7 +7946,7 @@
           "title": "D\u00e9veloppeur web junior (Cloud & Data) H/F",
           "sent_at": "[redacted]T15:50:28",
           "last_activity": "[redacted]T15:50:28",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 0
         },
