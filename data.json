@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:59:01+00:00",
+  "updated_at": "[redacted]T16:32:27+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 242,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:52:39+00:00",
+        "last_cycle_at": "[redacted]T16:27:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1254,
-          "started_at": "[redacted]T15:52:39+00:00",
+          "id": 1255,
+          "started_at": "[redacted]T16:27:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1254,
+          "started_at": "[redacted]T15:52:39+00:00",
+          "finished_at": "[redacted]T15:59:11+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 392.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 703.0,
-          "google_429": 0
-        },
-        {
-          "id": 1215,
-          "started_at": "[redacted]T10:13:49+00:00",
-          "finished_at": "[redacted]T10:19:33+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 104,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 344.0,
           "google_429": 0
         }
       ],
@@ -5009,7 +5009,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:25:16",
           "first_seen_at": "[redacted]T16:25:09",
-          "age_days": 32,
+          "age_days": 33,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5529,7 +5529,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:32:07",
           "first_seen_at": "[redacted]T16:32:02",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7013,7 +7013,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:25:16",
           "first_seen_at": "[redacted]T16:25:09",
-          "age_days": 32,
+          "age_days": 33,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7533,7 +7533,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:32:07",
           "first_seen_at": "[redacted]T16:32:02",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7866,7 +7866,7 @@
           "title": "Playwright Automation Test Lead",
           "sent_at": "[redacted]T19:23:23",
           "last_activity": "[redacted]T16:05:23",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 1
         },
@@ -7876,7 +7876,7 @@
           "title": "Senior Front End Consultant (React)",
           "sent_at": "[redacted]T19:09:16",
           "last_activity": "[redacted]T16:05:20",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 1
         },
@@ -7886,7 +7886,7 @@
           "title": "Senior Software Engineer, Platform",
           "sent_at": "[redacted]T19:09:22",
           "last_activity": "[redacted]T16:05:16",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 1
         },
@@ -7896,7 +7896,7 @@
           "title": "Senior Software Development Engineer in Test (SDET)",
           "sent_at": "[redacted]T19:09:28",
           "last_activity": "[redacted]T16:05:12",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 1
         },
@@ -7906,7 +7906,7 @@
           "title": "SDE II - QA, (Fixed term Contract)",
           "sent_at": "[redacted]T21:45:50",
           "last_activity": "[redacted]T16:05:08",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 2
         },
@@ -7916,7 +7916,7 @@
           "title": "QA Lead Engineer",
           "sent_at": "[redacted]T21:28:58",
           "last_activity": "[redacted]T16:05:03",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 2
         },
@@ -7926,7 +7926,7 @@
           "title": "QA Engineer (Playwright /JavaScript) \u2013 Permanent | Remote |",
           "sent_at": "[redacted]T20:54:30",
           "last_activity": "[redacted]T16:04:59",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 2
         },
@@ -7936,7 +7936,7 @@
           "title": "Software Tester (QA)- (AUTOMATION)",
           "sent_at": "[redacted]T20:32:51",
           "last_activity": "[redacted]T16:04:55",
-          "waiting_days": 5,
+          "waiting_days": 6,
           "replies": 0,
           "followups": 2
         },
