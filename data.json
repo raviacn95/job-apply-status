@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:20:12+00:00",
+  "updated_at": "[redacted]T16:20:51+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 247,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:13:40+00:00",
+        "last_cycle_at": "[redacted]T15:50:51+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1273,
-          "started_at": "[redacted]T15:13:40+00:00",
+          "id": 1274,
+          "started_at": "[redacted]T15:50:51+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1273,
+          "started_at": "[redacted]T15:13:40+00:00",
+          "finished_at": "[redacted]T15:20:28+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 408.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 378.0,
-          "google_429": 0
-        },
-        {
-          "id": 1234,
-          "started_at": "[redacted]T03:02:40+00:00",
-          "finished_at": "[redacted]T03:27:57+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 112,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 1517.0,
           "google_429": 0
         }
       ],
@@ -3696,7 +3696,7 @@
           "title": "UK - London - ADS - Cloud DBA & Solution Architect, PowerBI",
           "sent_at": "[redacted]T08:38:45",
           "last_activity": "[redacted]T15:30:58",
-          "waiting_days": 95,
+          "waiting_days": 96,
           "replies": 0,
           "followups": 2
         },
@@ -4016,7 +4016,7 @@
         "jobs": 1681,
         "matched": 1488,
         "applied": 193,
-        "applied_this_week": 5,
+        "applied_this_week": 4,
         "desk": 1488,
         "hidden_other_track": 2,
         "daily_remaining": 49,
@@ -4769,7 +4769,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5009,7 +5009,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:34:13",
           "first_seen_at": "[redacted]T15:27:50",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "33.2 LPA",
           "outcome": "",
           "on_track": true
@@ -5589,7 +5589,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:30:59",
           "first_seen_at": "[redacted]T15:27:59",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "149.4\u2013178.4 LPA",
           "outcome": "",
           "on_track": true
@@ -5751,7 +5751,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:53:21",
-          "age_days": 115,
+          "age_days": 116,
           "ctc": "42 LPA",
           "outcome": "",
           "on_track": true
@@ -6031,7 +6031,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:27:58",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "34.9 LPA",
           "outcome": "",
           "on_track": true
@@ -6131,7 +6131,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:47:49",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "86.3 LPA",
           "outcome": "",
           "on_track": true
@@ -6631,7 +6631,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:28:15",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6773,7 +6773,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7013,7 +7013,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:34:13",
           "first_seen_at": "[redacted]T15:27:50",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "33.2 LPA",
           "outcome": "",
           "on_track": true
@@ -7593,7 +7593,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:30:59",
           "first_seen_at": "[redacted]T15:27:59",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "149.4\u2013178.4 LPA",
           "outcome": "",
           "on_track": true
@@ -7766,7 +7766,7 @@
           "title": "SDE II - QA, (Fixed term Contract)",
           "sent_at": "[redacted]T21:45:50",
           "last_activity": "[redacted]T16:05:08",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7776,7 +7776,7 @@
           "title": "QA Lead Engineer",
           "sent_at": "[redacted]T21:28:58",
           "last_activity": "[redacted]T16:05:03",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7786,7 +7786,7 @@
           "title": "QA Engineer (Playwright /JavaScript) \u2013 Permanent | Remote |",
           "sent_at": "[redacted]T20:54:30",
           "last_activity": "[redacted]T16:04:59",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7796,7 +7796,7 @@
           "title": "Software Tester (QA)- (AUTOMATION)",
           "sent_at": "[redacted]T20:32:51",
           "last_activity": "[redacted]T16:04:55",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -8066,7 +8066,7 @@
           "title": "SAP-Modul- und Prozessberater (m/w/d)",
           "sent_at": "[redacted]T05:29:06",
           "last_activity": "[redacted]T15:35:17",
-          "waiting_days": 86,
+          "waiting_days": 87,
           "replies": 0,
           "followups": 2
         },
@@ -8076,7 +8076,7 @@
           "title": "SAP FICO with BCM consultant",
           "sent_at": "[redacted]T05:28:59",
           "last_activity": "[redacted]T15:35:12",
-          "waiting_days": 86,
+          "waiting_days": 87,
           "replies": 0,
           "followups": 2
         }
