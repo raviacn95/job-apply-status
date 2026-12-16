@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T06:33:41+00:00",
+  "updated_at": "[redacted]T07:22:22+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -13,11 +13,11 @@
         "Teradata DBA"
       ],
       "stats": {
-        "jobs": 350,
-        "matched": 304,
+        "jobs": 351,
+        "matched": 305,
         "applied": 46,
         "applied_this_week": 0,
-        "desk": 304,
+        "desk": 305,
         "hidden_other_track": 243,
         "daily_remaining": 50,
         "daily_limit": 50,
@@ -35,17 +35,17 @@
         {
           "id": 1259,
           "started_at": "[redacted]T06:27:44+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T06:33:50+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 112,
           "applied": 0,
-          "queued": 0,
+          "queued": 287,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 366.0,
           "google_429": 0
         },
         {
@@ -1777,6 +1777,26 @@
           "on_track": true
         },
         {
+          "id": 775,
+          "status": "matched",
+          "track": "teradata_dba",
+          "track_label": "Teradata DBA",
+          "score": 28.0,
+          "company": "Concept Plus",
+          "title": "ETL / Oracle Developer",
+          "location": "Remote, US",
+          "source": "harvest_teradata",
+          "url": "https://www.indeed.com/viewjob?jk=c703aa6fccf16169",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T07:04:29",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 756,
           "status": "matched",
           "track": "teradata_dba",
@@ -2571,26 +2591,6 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T21:36:31",
-          "age_days": 61,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 519,
-          "status": "matched",
-          "track": "teradata_dba",
-          "track_label": "Teradata DBA",
-          "score": 28.0,
-          "company": "RCR Technology",
-          "title": "MDM ETL Expert / Technical Lead",
-          "location": "Remote, US",
-          "source": "harvest_teradata",
-          "url": "https://www.indeed.com/viewjob?jk=a9420cbb263d1444",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T18:30:47",
           "age_days": 61,
           "ctc": "unlisted",
           "outcome": "",
@@ -4013,25 +4013,41 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1680,
+        "jobs": 1681,
         "matched": 1488,
-        "applied": 192,
-        "applied_this_week": 4,
+        "applied": 193,
+        "applied_this_week": 5,
         "desk": 1488,
         "hidden_other_track": 2,
-        "daily_remaining": 50,
+        "daily_remaining": 49,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T18:12:41+00:00",
-        "last_apply_at": "[redacted]T00:02:18"
+        "last_cycle_at": "[redacted]T07:02:46+00:00",
+        "last_apply_at": "[redacted]T07:07:25"
       },
       "mail": {
-        "threads": 193,
-        "waiting": 9,
-        "followup_due": 168,
+        "threads": 194,
+        "waiting": 18,
+        "followup_due": 160,
         "replied": 16,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 75,
+          "started_at": "[redacted]T07:02:46+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 74,
           "started_at": "[redacted]T18:12:41+00:00",
@@ -4655,25 +4671,29 @@
           "bounces": 0,
           "duration_sec": 440.0,
           "google_429": 80
-        },
-        {
-          "id": 35,
-          "started_at": "[redacted]T17:59:10+00:00",
-          "finished_at": "[redacted]T18:06:10+00:00",
-          "status": "ok",
-          "live": false,
-          "ingested": 0,
-          "scanned": 32,
-          "applied": 0,
-          "queued": 41,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 420.0,
-          "google_429": 90
         }
       ],
       "applied_jobs": [
+        {
+          "id": 1760,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 39.5,
+          "company": "Conxillium Group",
+          "title": "Software Engineer PHP - React (v/m/x)",
+          "location": "Capelle aan den IJssel, Zuid-Holland, Nederland",
+          "source": "arbeitnow",
+          "url": "https://www.arbeitnow.nl/jobs/companies/conxillium-group/software-engineer-php-react-capelle-aan-den-ijssel-492502",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T07:07:25",
+          "first_seen_at": "[redacted]T07:03:43",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1751,
           "status": "applied",
@@ -5653,26 +5673,6 @@
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1110,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "x1F GmbH",
-          "title": "Architect/Consultant SAP Business Technology Platform (BTP) (m/f/d)",
-          "location": "Budapest, PE, HU",
-          "source": "harvest_remote",
-          "url": "https://hu.indeed.com/viewjob?jk=4a24af786ef8b702",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T12:19:45",
-          "first_seen_at": "[redacted]T12:19:40",
-          "age_days": 94,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "desk_jobs": [
@@ -5831,7 +5831,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T06:34:46",
-          "age_days": 107,
+          "age_days": 108,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6251,7 +6251,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T06:34:44",
-          "age_days": 107,
+          "age_days": 108,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6679,6 +6679,26 @@
       ],
       "jobs": [
         {
+          "id": 1760,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 39.5,
+          "company": "Conxillium Group",
+          "title": "Software Engineer PHP - React (v/m/x)",
+          "location": "Capelle aan den IJssel, Zuid-Holland, Nederland",
+          "source": "arbeitnow",
+          "url": "https://www.arbeitnow.nl/jobs/companies/conxillium-group/software-engineer-php-react-capelle-aan-den-ijssel-492502",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T07:07:25",
+          "first_seen_at": "[redacted]T07:03:43",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1751,
           "status": "applied",
           "track": "automation",
@@ -7657,26 +7677,6 @@
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1110,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 28.0,
-          "company": "x1F GmbH",
-          "title": "Architect/Consultant SAP Business Technology Platform (BTP) (m/f/d)",
-          "location": "Budapest, PE, HU",
-          "source": "harvest_remote",
-          "url": "https://hu.indeed.com/viewjob?jk=4a24af786ef8b702",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T12:19:45",
-          "first_seen_at": "[redacted]T12:19:40",
-          "age_days": 94,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "threads": [
@@ -7722,16 +7722,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Zone &#038; Co",
-          "title": "Senior Full-Stack Engineer",
-          "sent_at": "[redacted]T17:57:25",
-          "last_activity": "[redacted]T22:59:10",
-          "waiting_days": 5,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "Unknown",
           "title": "QA Analyst",
           "sent_at": "[redacted]T10:39:56",
@@ -7772,56 +7762,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Zeal Network",
-          "title": "(Senior) Quality Assurance Engineer (f/m/d)",
-          "sent_at": "[redacted]T22:45:27",
-          "last_activity": "[redacted]T22:45:27",
-          "waiting_days": 5,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
-          "company": "TriDevSofts",
-          "title": "Playwright Automation Test Lead",
-          "sent_at": "[redacted]T19:23:23",
-          "last_activity": "[redacted]T16:05:23",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Conflux",
-          "title": "Senior Front End Consultant (React)",
-          "sent_at": "[redacted]T19:09:16",
-          "last_activity": "[redacted]T16:05:20",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Astronomer",
-          "title": "Senior Software Engineer, Platform",
-          "sent_at": "[redacted]T19:09:22",
-          "last_activity": "[redacted]T16:05:16",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Flex",
-          "title": "Senior Software Development Engineer in Test (SDET)",
-          "sent_at": "[redacted]T19:09:28",
-          "last_activity": "[redacted]T16:05:12",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "Jumio",
           "title": "SDE II - QA, (Fixed term Contract)",
           "sent_at": "[redacted]T21:45:50",
@@ -7859,16 +7799,6 @@
           "waiting_days": 6,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Quantificare - Quartier Latin",
-          "title": "D\u00e9veloppeur web junior (Cloud & Data) H/F",
-          "sent_at": "[redacted]T15:50:28",
-          "last_activity": "[redacted]T15:50:28",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 0
         },
         {
           "status": "follow-up-due",
@@ -8077,6 +8007,76 @@
           "sent_at": "[redacted]T04:20:02",
           "last_activity": "[redacted]T20:48:32",
           "waiting_days": 79,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "ANAXON TECHNOLOGIES PVT LTD",
+          "title": "QA Automation Engineer (Tosca + Salesforce) | C2C| Max $55/Hr",
+          "sent_at": "[redacted]T04:19:56",
+          "last_activity": "[redacted]T20:48:29",
+          "waiting_days": 79,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "TestDel UK Ltd.",
+          "title": "SAP SuccessFactors Tosca Automation Test Analyst",
+          "sent_at": "[redacted]T04:19:49",
+          "last_activity": "[redacted]T20:48:25",
+          "waiting_days": 79,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Percipere",
+          "title": "Product Marketing and Community Manager",
+          "sent_at": "[redacted]T04:18:42",
+          "last_activity": "[redacted]T20:48:21",
+          "waiting_days": 79,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Gokul Nath",
+          "title": "Playwright Automation",
+          "sent_at": "[redacted]T19:58:05",
+          "last_activity": "[redacted]T17:29:11",
+          "waiting_days": 86,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Opt H1B H4EAD GC CITIZEN CPT L2EAD JOBS",
+          "title": "SDET / Individual Contributor experience",
+          "sent_at": "[redacted]T19:58:00",
+          "last_activity": "[redacted]T17:29:05",
+          "waiting_days": 86,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "ACONEXT Stuttgart GmbH",
+          "title": "SAP-Modul- und Prozessberater (m/w/d)",
+          "sent_at": "[redacted]T05:29:06",
+          "last_activity": "[redacted]T15:35:17",
+          "waiting_days": 86,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Intellias",
+          "title": "SAP FICO with BCM consultant",
+          "sent_at": "[redacted]T05:28:59",
+          "last_activity": "[redacted]T15:35:12",
+          "waiting_days": 86,
           "replies": 0,
           "followups": 2
         }
