@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T01:57:16+00:00",
+  "updated_at": "[redacted]T02:31:07+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1289,
           "started_at": "[redacted]T01:43:17+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T01:57:28+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 112,
           "applied": 0,
-          "queued": 0,
+          "queued": 287,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 851.0,
           "google_429": 0
         },
         {
@@ -4013,25 +4013,41 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1685,
-        "matched": 1492,
+        "jobs": 1690,
+        "matched": 1497,
         "applied": 193,
         "applied_this_week": 4,
-        "desk": 1492,
+        "desk": 1497,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T07:02:46+00:00",
+        "last_cycle_at": "[redacted]T02:11:50+00:00",
         "last_apply_at": "[redacted]T07:07:25"
       },
       "mail": {
         "threads": 194,
-        "waiting": 18,
-        "followup_due": 160,
+        "waiting": 26,
+        "followup_due": 152,
         "replied": 16,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 76,
+          "started_at": "[redacted]T02:11:50+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 75,
           "started_at": "[redacted]T07:02:46+00:00",
@@ -4655,22 +4671,6 @@
           "bounces": 0,
           "duration_sec": 421.0,
           "google_429": 79
-        },
-        {
-          "id": 36,
-          "started_at": "[redacted]T18:34:10+00:00",
-          "finished_at": "[redacted]T18:41:30+00:00",
-          "status": "ok",
-          "live": false,
-          "ingested": 0,
-          "scanned": 32,
-          "applied": 0,
-          "queued": 41,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 440.0,
-          "google_429": 80
         }
       ],
       "applied_jobs": [
@@ -6257,6 +6257,26 @@
           "on_track": true
         },
         {
+          "id": 1769,
+          "status": "matched",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 66.0,
+          "company": "Odaseva",
+          "title": "Lead Automation Engineer",
+          "location": "Paris",
+          "source": "arbeitnow",
+          "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/lead-automation-engineer-paris-67593",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T02:12:05",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1726,
           "status": "matched",
           "track": "automation",
@@ -6652,26 +6672,6 @@
           "applied_at": "",
           "first_seen_at": "[redacted]T17:43:14",
           "age_days": 9,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 1595,
-          "status": "matched",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 54.0,
-          "company": "TTC Global",
-          "title": "Account Director",
-          "location": "USA",
-          "source": "jobicy",
-          "url": "https://jobicy.com/jobs/162130-account-director-5",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T08:32:48",
-          "age_days": 25,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
