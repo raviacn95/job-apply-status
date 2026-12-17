@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:57:28+00:00",
+  "updated_at": "[redacted]T16:30:22+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 255,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:43:15+00:00",
+        "last_cycle_at": "[redacted]T16:17:47+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1307,
-          "started_at": "[redacted]T15:43:15+00:00",
+          "id": 1308,
+          "started_at": "[redacted]T16:17:47+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1307,
+          "started_at": "[redacted]T15:43:15+00:00",
+          "finished_at": "[redacted]T15:58:14+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 899.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 299.0,
-          "google_429": 0
-        },
-        {
-          "id": 1268,
-          "started_at": "[redacted]T12:17:39+00:00",
-          "finished_at": "[redacted]T12:24:01+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 113,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 382.0,
           "google_429": 0
         }
       ],
@@ -5049,7 +5049,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:25:16",
           "first_seen_at": "[redacted]T16:25:09",
-          "age_days": 34,
+          "age_days": 35,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7053,7 +7053,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:25:16",
           "first_seen_at": "[redacted]T16:25:09",
-          "age_days": 34,
+          "age_days": 35,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7766,7 +7766,7 @@
           "title": "SDE II - QA, (Fixed term Contract)",
           "sent_at": "[redacted]T21:45:50",
           "last_activity": "[redacted]T16:05:08",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7776,7 +7776,7 @@
           "title": "QA Lead Engineer",
           "sent_at": "[redacted]T21:28:58",
           "last_activity": "[redacted]T16:05:03",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7786,7 +7786,7 @@
           "title": "QA Engineer (Playwright /JavaScript) \u2013 Permanent | Remote |",
           "sent_at": "[redacted]T20:54:30",
           "last_activity": "[redacted]T16:04:59",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7796,7 +7796,7 @@
           "title": "Software Tester (QA)- (AUTOMATION)",
           "sent_at": "[redacted]T20:32:51",
           "last_activity": "[redacted]T16:04:55",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
