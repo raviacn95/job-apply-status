@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T06:29:04+00:00",
+  "updated_at": "[redacted]T07:04:13+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 254,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T06:22:39+00:00",
+        "last_cycle_at": "[redacted]T06:57:42+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1296,
-          "started_at": "[redacted]T06:22:39+00:00",
+          "id": 1297,
+          "started_at": "[redacted]T06:57:42+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1296,
+          "started_at": "[redacted]T06:22:39+00:00",
+          "finished_at": "[redacted]T06:29:15+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 396.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 1257,
-          "started_at": "[redacted]T17:37:39+00:00",
-          "finished_at": "[redacted]T18:00:36+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 98,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 1377.0,
           "google_429": 0
         }
       ],
@@ -2471,7 +2471,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T06:30:24",
-          "age_days": 56,
+          "age_days": 57,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4709,7 +4709,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T07:07:25",
           "first_seen_at": "[redacted]T07:03:43",
-          "age_days": 0,
+          "age_days": 1,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5831,7 +5831,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T06:34:46",
-          "age_days": 108,
+          "age_days": 109,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6251,7 +6251,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T06:34:44",
-          "age_days": 108,
+          "age_days": 109,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6713,7 +6713,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T07:07:25",
           "first_seen_at": "[redacted]T07:03:43",
-          "age_days": 0,
+          "age_days": 1,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
