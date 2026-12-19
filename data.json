@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:56:25+00:00",
+  "updated_at": "[redacted]T16:12:34+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 258,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:38:17+00:00",
+        "last_cycle_at": "[redacted]T16:07:40+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1362,
-          "started_at": "[redacted]T15:38:17+00:00",
+          "id": 1363,
+          "started_at": "[redacted]T16:07:40+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1362,
+          "started_at": "[redacted]T15:38:17+00:00",
+          "finished_at": "[redacted]T15:59:26+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 56,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 1269.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 298.0,
-          "google_429": 0
-        },
-        {
-          "id": 1323,
-          "started_at": "[redacted]T02:12:41+00:00",
-          "finished_at": "[redacted]T02:17:52+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 113,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 311.0,
           "google_429": 0
         }
       ],
@@ -7946,7 +7946,7 @@
           "title": "SDE II - QA, (Fixed term Contract)",
           "sent_at": "[redacted]T21:45:50",
           "last_activity": "[redacted]T16:05:08",
-          "waiting_days": 9,
+          "waiting_days": 10,
           "replies": 0,
           "followups": 2
         },
@@ -7956,7 +7956,7 @@
           "title": "QA Lead Engineer",
           "sent_at": "[redacted]T21:28:58",
           "last_activity": "[redacted]T16:05:03",
-          "waiting_days": 9,
+          "waiting_days": 10,
           "replies": 0,
           "followups": 2
         },
@@ -7966,7 +7966,7 @@
           "title": "QA Engineer (Playwright /JavaScript) \u2013 Permanent | Remote |",
           "sent_at": "[redacted]T20:54:30",
           "last_activity": "[redacted]T16:04:59",
-          "waiting_days": 9,
+          "waiting_days": 10,
           "replies": 0,
           "followups": 2
         },
@@ -7976,7 +7976,7 @@
           "title": "Software Tester (QA)- (AUTOMATION)",
           "sent_at": "[redacted]T20:32:51",
           "last_activity": "[redacted]T16:04:55",
-          "waiting_days": 9,
+          "waiting_days": 10,
           "replies": 0,
           "followups": 2
         },
