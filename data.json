@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T11:54:38+00:00",
+  "updated_at": "[redacted]T12:18:30+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -3626,7 +3626,7 @@
           "title": "Teradata Database Administrator (DBA)",
           "sent_at": "[redacted]T11:30:49",
           "last_activity": "[redacted]T11:57:24",
-          "waiting_days": 82,
+          "waiting_days": 83,
           "replies": 0,
           "followups": 2
         },
@@ -4021,17 +4021,33 @@
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T11:45:59+00:00",
+        "last_cycle_at": "[redacted]T11:57:45+00:00",
         "last_apply_at": "[redacted]T15:58:53"
       },
       "mail": {
         "threads": 196,
-        "waiting": 8,
-        "followup_due": 172,
-        "replied": 16,
+        "waiting": 15,
+        "followup_due": 164,
+        "replied": 17,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 80,
+          "started_at": "[redacted]T11:57:45+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 79,
           "started_at": "[redacted]T11:45:59+00:00",
@@ -4643,22 +4659,6 @@
         {
           "id": 41,
           "started_at": "[redacted]T05:56:59+00:00",
-          "finished_at": "[redacted]T21:31:06+00:00",
-          "status": "error",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 40,
-          "started_at": "[redacted]T21:55:33+00:00",
           "finished_at": "[redacted]T21:31:06+00:00",
           "status": "error",
           "live": true,
@@ -7692,36 +7692,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "KION Group",
-          "title": "SAP ABAP Developer",
-          "sent_at": "[redacted]T15:29:23",
-          "last_activity": "[redacted]T02:28:48",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Grove Collaborative",
-          "title": "Senior Software Engineer, Front End / Full Stack",
-          "sent_at": "[redacted]T15:30:59",
-          "last_activity": "[redacted]T07:22:11",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Quantificare - Quartier Latin",
-          "title": "D\u00e9veloppeur web junior (Cloud & Data) H/F",
-          "sent_at": "[redacted]T15:50:28",
-          "last_activity": "[redacted]T07:22:07",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "Flex",
           "title": "Senior Software Development Engineer in Test (SDET)",
           "sent_at": "[redacted]T19:09:28",
@@ -7762,16 +7732,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Zeal Network",
-          "title": "(Senior) Quality Assurance Engineer (f/m/d)",
-          "sent_at": "[redacted]T22:45:27",
-          "last_activity": "[redacted]T07:21:49",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "Zone &#038; Co",
           "title": "Senior Full-Stack Engineer",
           "sent_at": "[redacted]T17:57:25",
@@ -7779,16 +7739,6 @@
           "waiting_days": 4,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Conxillium Group",
-          "title": "Software Engineer PHP - React (v/m/x)",
-          "sent_at": "[redacted]T07:07:25",
-          "last_activity": "[redacted]T07:07:25",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 0
         },
         {
           "status": "follow-up-due",
@@ -7819,16 +7769,6 @@
           "waiting_days": 4,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "MaintainX",
-          "title": "Senior Platform Engineer, Quality Platform",
-          "sent_at": "[redacted]T10:23:42",
-          "last_activity": "[redacted]T18:43:58",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
         },
         {
           "status": "follow-up-due",
@@ -7869,16 +7809,6 @@
           "waiting_days": 4,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Wayflyer",
-          "title": "Full Stack Software Engineer",
-          "sent_at": "[redacted]T00:02:18",
-          "last_activity": "[redacted]T00:02:18",
-          "waiting_days": 5,
-          "replies": 0,
-          "followups": 0
         },
         {
           "status": "follow-up-due",
@@ -8077,6 +8007,76 @@
           "sent_at": "[redacted]T10:53:50",
           "last_activity": "[redacted]T20:36:55",
           "waiting_days": 18,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Unknown",
+          "title": "Senior QA Automation Engineer / AccelQ",
+          "sent_at": "[redacted]T11:42:30",
+          "last_activity": "[redacted]T20:36:51",
+          "waiting_days": 18,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Guidehouse",
+          "title": "QA Automation Engineer",
+          "sent_at": "[redacted]T03:30:33",
+          "last_activity": "[redacted]T20:36:47",
+          "waiting_days": 18,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "CareerBoard",
+          "title": "QA Lead Engineer",
+          "sent_at": "[redacted]T18:38:43",
+          "last_activity": "[redacted]T20:36:43",
+          "waiting_days": 18,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "BALUSEN TECHNOLOGIES",
+          "title": "QA Automation Engineer",
+          "sent_at": "[redacted]T07:36:59",
+          "last_activity": "[redacted]T08:46:01",
+          "waiting_days": 29,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "x1F GmbH",
+          "title": "Architect/Consultant SAP Business Technology Platform (BTP) (m/f/d)",
+          "sent_at": "[redacted]T12:19:45",
+          "last_activity": "[redacted]T21:33:25",
+          "waiting_days": 83,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "QESTIT",
+          "title": "Senior Consultant SAP Test Management",
+          "sent_at": "[redacted]T19:33:50",
+          "last_activity": "[redacted]T21:33:21",
+          "waiting_days": 83,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "PPG",
+          "title": "SAP CoE O2C Business Analysis Specialist II, Senior",
+          "sent_at": "[redacted]T17:30:05",
+          "last_activity": "[redacted]T21:33:17",
+          "waiting_days": 83,
           "replies": 0,
           "followups": 2
         }
