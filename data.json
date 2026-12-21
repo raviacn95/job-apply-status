@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T22:04:23+00:00",
+  "updated_at": "[redacted]T22:43:08+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1424,
           "started_at": "[redacted]T21:48:37+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T22:04:42+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 56,
           "applied": 0,
-          "queued": 0,
+          "queued": 287,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 965.0,
           "google_429": 0
         },
         {
@@ -729,7 +729,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1851,7 +1851,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:35:36",
-          "age_days": 18,
+          "age_days": 19,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2211,7 +2211,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:38:45",
-          "age_days": 47,
+          "age_days": 48,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2653,7 +2653,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3986,7 +3986,7 @@
           "title": "Team Manager Data Warehouse",
           "sent_at": "[redacted]T22:34:59",
           "last_activity": "[redacted]T12:27:19",
-          "waiting_days": 82,
+          "waiting_days": 83,
           "replies": 1,
           "followups": 0
         },
@@ -4013,25 +4013,41 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1710,
-        "matched": 1515,
+        "jobs": 1711,
+        "matched": 1516,
         "applied": 195,
         "applied_this_week": 4,
-        "desk": 1515,
+        "desk": 1516,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T11:52:50+00:00",
+        "last_cycle_at": "[redacted]T22:25:43+00:00",
         "last_apply_at": "[redacted]T15:58:53"
       },
       "mail": {
         "threads": 196,
-        "waiting": 22,
-        "followup_due": 157,
+        "waiting": 30,
+        "followup_due": 149,
         "replied": 17,
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 82,
+          "started_at": "[redacted]T22:25:43+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 81,
           "started_at": "[redacted]T11:52:50+00:00",
@@ -4655,22 +4671,6 @@
           "bounces": 0,
           "duration_sec": 578.0,
           "google_429": 80
-        },
-        {
-          "id": 42,
-          "started_at": "[redacted]T13:34:29+00:00",
-          "finished_at": "[redacted]T13:42:51+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 4,
-          "scanned": 43,
-          "applied": 1,
-          "queued": 44,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 502.0,
-          "google_429": 40
         }
       ],
       "applied_jobs": [
@@ -4789,7 +4789,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:45:27",
           "first_seen_at": "[redacted]T22:42:51",
-          "age_days": 10,
+          "age_days": 11,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5737,6 +5737,26 @@
           "on_track": true
         },
         {
+          "id": 1794,
+          "status": "matched",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 111.0,
+          "company": "Discord",
+          "title": "QA Automation Engineer, Oracle ERP",
+          "location": "USA",
+          "source": "jobicy",
+          "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T22:25:52",
+          "age_days": 0,
+          "ctc": "129.5 LPA",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 2,
           "status": "packet_ready",
           "track": "automation",
@@ -6331,7 +6351,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:42:52",
-          "age_days": 10,
+          "age_days": 11,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6655,26 +6675,6 @@
           "ctc": "67.1\u201391.5 LPA",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1199,
-          "status": "matched",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 55.5,
-          "company": "Helpware",
-          "title": "Senior Automation QA Engineer \u2014 AI Products & Customer Implementations",
-          "location": "",
-          "source": "himalayas",
-          "url": "https://himalayas.app/companies/helpware/jobs/senior-automation-qa-engineer-ai-products-customer-implementations",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T15:28:15",
-          "age_days": 92,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "jobs": [
@@ -6793,7 +6793,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:45:27",
           "first_seen_at": "[redacted]T22:42:51",
-          "age_days": 10,
+          "age_days": 11,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7692,16 +7692,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Logz.io",
-          "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
-          "sent_at": "[redacted]T15:58:52",
-          "last_activity": "[redacted]T15:58:52",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 0
-        },
-        {
-          "status": "follow-up-due",
           "company": "Flex",
           "title": "Senior Software Development Engineer in Test (SDET)",
           "sent_at": "[redacted]T19:09:28",
@@ -8076,6 +8066,16 @@
           "title": "Senior Consultant SAP Test Management",
           "sent_at": "[redacted]T19:33:50",
           "last_activity": "[redacted]T21:33:21",
+          "waiting_days": 85,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "PPG",
+          "title": "SAP CoE O2C Business Analysis Specialist II, Senior",
+          "sent_at": "[redacted]T17:30:05",
+          "last_activity": "[redacted]T21:33:17",
           "waiting_days": 85,
           "replies": 0,
           "followups": 2
