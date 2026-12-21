@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T22:43:08+00:00",
+  "updated_at": "[redacted]T23:02:50+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 263,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T21:48:37+00:00",
+        "last_cycle_at": "[redacted]T22:57:45+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -32,6 +32,22 @@
         "bounced": 0
       },
       "runs": [
+        {
+          "id": 1425,
+          "started_at": "[redacted]T22:57:45+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 1424,
           "started_at": "[redacted]T21:48:37+00:00",
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 289.0,
-          "google_429": 0
-        },
-        {
-          "id": 1385,
-          "started_at": "[redacted]T21:17:42+00:00",
-          "finished_at": "[redacted]T21:22:27+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 112,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 285.0,
           "google_429": 0
         }
       ],
@@ -4035,17 +4035,17 @@
         {
           "id": 82,
           "started_at": "[redacted]T22:25:43+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T22:43:19+00:00",
+          "status": "ok",
           "live": true,
-          "ingested": 0,
-          "scanned": 0,
+          "ingested": 1,
+          "scanned": 61,
           "applied": 0,
-          "queued": 0,
+          "queued": 1449,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 1056.0,
           "google_429": 0
         },
         {
@@ -7856,7 +7856,7 @@
           "title": "QA Analyst",
           "sent_at": "[redacted]T10:39:56",
           "last_activity": "[redacted]T22:59:07",
-          "waiting_days": 10,
+          "waiting_days": 11,
           "replies": 0,
           "followups": 2
         },
@@ -7866,7 +7866,7 @@
           "title": "Senior QA Engineer - Automation",
           "sent_at": "[redacted]T21:30:36",
           "last_activity": "[redacted]T22:59:03",
-          "waiting_days": 10,
+          "waiting_days": 11,
           "replies": 0,
           "followups": 2
         },
@@ -7876,7 +7876,7 @@
           "title": "Manager Software Test Automation",
           "sent_at": "[redacted]T20:33:55",
           "last_activity": "[redacted]T22:59:00",
-          "waiting_days": 10,
+          "waiting_days": 11,
           "replies": 0,
           "followups": 2
         },
@@ -7886,7 +7886,7 @@
           "title": "SAP Transport & Release Management Analyst-(Hybrid, Quezon City)",
           "sent_at": "[redacted]T08:36:09",
           "last_activity": "[redacted]T22:58:56",
-          "waiting_days": 10,
+          "waiting_days": 11,
           "replies": 0,
           "followups": 2
         },
