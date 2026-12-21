@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:29:46+00:00",
+  "updated_at": "[redacted]T16:19:36+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 262,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:22:50+00:00",
+        "last_cycle_at": "[redacted]T16:03:23+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1413,
-          "started_at": "[redacted]T15:22:50+00:00",
+          "id": 1414,
+          "started_at": "[redacted]T16:03:23+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1413,
+          "started_at": "[redacted]T15:22:50+00:00",
+          "finished_at": "[redacted]T15:30:11+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 441.0,
           "google_429": 0
         },
         {
@@ -643,22 +659,6 @@
         {
           "id": 1375,
           "started_at": "[redacted]T09:09:03+00:00",
-          "finished_at": "",
-          "status": "running",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 1374,
-          "started_at": "[redacted]T08:34:36+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -3696,7 +3696,7 @@
           "title": "UK - London - ADS - Cloud DBA & Solution Architect, PowerBI",
           "sent_at": "[redacted]T08:38:45",
           "last_activity": "[redacted]T15:30:58",
-          "waiting_days": 100,
+          "waiting_days": 101,
           "replies": 0,
           "followups": 2
         },
@@ -4026,8 +4026,8 @@
       },
       "mail": {
         "threads": 196,
-        "waiting": 23,
-        "followup_due": 156,
+        "waiting": 22,
+        "followup_due": 157,
         "replied": 17,
         "bounced": 0
       },
@@ -4689,7 +4689,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:58:53",
           "first_seen_at": "[redacted]T15:39:39",
-          "age_days": 2,
+          "age_days": 3,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4809,7 +4809,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 11,
+          "age_days": 12,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5751,7 +5751,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:53:21",
-          "age_days": 120,
+          "age_days": 121,
           "ctc": "42 LPA",
           "outcome": "",
           "on_track": true
@@ -6131,7 +6131,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:47:49",
-          "age_days": 11,
+          "age_days": 12,
           "ctc": "86.3 LPA",
           "outcome": "",
           "on_track": true
@@ -6411,7 +6411,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:39:40",
-          "age_days": 2,
+          "age_days": 3,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6693,7 +6693,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:58:53",
           "first_seen_at": "[redacted]T15:39:39",
-          "age_days": 2,
+          "age_days": 3,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6813,7 +6813,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 11,
+          "age_days": 12,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7692,6 +7692,16 @@
         },
         {
           "status": "follow-up-due",
+          "company": "Logz.io",
+          "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
+          "sent_at": "[redacted]T15:58:52",
+          "last_activity": "[redacted]T15:58:52",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 0
+        },
+        {
+          "status": "follow-up-due",
           "company": "Flex",
           "title": "Senior Software Development Engineer in Test (SDET)",
           "sent_at": "[redacted]T19:09:28",
@@ -7896,7 +7906,7 @@
           "title": "SDE II - QA, (Fixed term Contract)",
           "sent_at": "[redacted]T21:45:50",
           "last_activity": "[redacted]T16:05:08",
-          "waiting_days": 11,
+          "waiting_days": 12,
           "replies": 0,
           "followups": 2
         },
@@ -7906,7 +7916,7 @@
           "title": "QA Lead Engineer",
           "sent_at": "[redacted]T21:28:58",
           "last_activity": "[redacted]T16:05:03",
-          "waiting_days": 11,
+          "waiting_days": 12,
           "replies": 0,
           "followups": 2
         },
@@ -7916,7 +7926,7 @@
           "title": "QA Engineer (Playwright /JavaScript) \u2013 Permanent | Remote |",
           "sent_at": "[redacted]T20:54:30",
           "last_activity": "[redacted]T16:04:59",
-          "waiting_days": 11,
+          "waiting_days": 12,
           "replies": 0,
           "followups": 2
         },
@@ -7926,7 +7936,7 @@
           "title": "Software Tester (QA)- (AUTOMATION)",
           "sent_at": "[redacted]T20:32:51",
           "last_activity": "[redacted]T16:04:55",
-          "waiting_days": 11,
+          "waiting_days": 12,
           "replies": 0,
           "followups": 2
         },
@@ -8066,16 +8076,6 @@
           "title": "Senior Consultant SAP Test Management",
           "sent_at": "[redacted]T19:33:50",
           "last_activity": "[redacted]T21:33:21",
-          "waiting_days": 84,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "PPG",
-          "title": "SAP CoE O2C Business Analysis Specialist II, Senior",
-          "sent_at": "[redacted]T17:30:05",
-          "last_activity": "[redacted]T21:33:17",
           "waiting_days": 84,
           "replies": 0,
           "followups": 2
