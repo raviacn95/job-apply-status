@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T13:37:58+00:00",
+  "updated_at": "[redacted]T14:13:38+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -18,10 +18,10 @@
         "applied": 46,
         "applied_this_week": 0,
         "desk": 305,
-        "hidden_other_track": 264,
+        "hidden_other_track": 265,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T13:32:38+00:00",
+        "last_cycle_at": "[redacted]T14:07:38+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1448,
-          "started_at": "[redacted]T13:32:38+00:00",
+          "id": 1449,
+          "started_at": "[redacted]T14:07:38+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1448,
+          "started_at": "[redacted]T13:32:38+00:00",
+          "finished_at": "[redacted]T13:38:06+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 328.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 1409,
-          "started_at": "[redacted]T12:27:40+00:00",
-          "finished_at": "[redacted]T12:37:40+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 113,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 600.0,
           "google_429": 0
         }
       ],
@@ -1911,7 +1911,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:44:34",
-          "age_days": 21,
+          "age_days": 22,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4013,11 +4013,11 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1713,
-        "matched": 1518,
+        "jobs": 1714,
+        "matched": 1519,
         "applied": 195,
         "applied_this_week": 3,
-        "desk": 1518,
+        "desk": 1519,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
