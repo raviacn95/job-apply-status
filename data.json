@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T04:23:19+00:00",
+  "updated_at": "[redacted]T04:52:53+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -18,10 +18,10 @@
         "applied": 46,
         "applied_this_week": 0,
         "desk": 305,
-        "hidden_other_track": 263,
+        "hidden_other_track": 264,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T04:17:13+00:00",
+        "last_cycle_at": "[redacted]T04:47:38+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1433,
-          "started_at": "[redacted]T04:17:13+00:00",
+          "id": 1434,
+          "started_at": "[redacted]T04:47:38+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1433,
+          "started_at": "[redacted]T04:17:13+00:00",
+          "finished_at": "[redacted]T04:23:28+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 375.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 420.0,
-          "google_429": 0
-        },
-        {
-          "id": 1394,
-          "started_at": "[redacted]T02:32:39+00:00",
-          "finished_at": "[redacted]T02:38:02+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 112,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 323.0,
           "google_429": 0
         }
       ],
