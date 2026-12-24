@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T23:22:01+00:00",
+  "updated_at": "[redacted]T23:56:50+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 273,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T23:17:39+00:00",
+        "last_cycle_at": "[redacted]T23:52:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1513,
-          "started_at": "[redacted]T23:17:39+00:00",
+          "id": 1514,
+          "started_at": "[redacted]T23:52:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1513,
+          "started_at": "[redacted]T23:17:39+00:00",
+          "finished_at": "[redacted]T23:22:11+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 1,
+          "scanned": 121,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 272.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 323.0,
-          "google_429": 0
-        },
-        {
-          "id": 1474,
-          "started_at": "[redacted]T14:03:47+00:00",
-          "finished_at": "[redacted]T14:16:18+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 112,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 751.0,
           "google_429": 0
         }
       ],
@@ -4013,11 +4013,11 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1726,
-        "matched": 1531,
+        "jobs": 1727,
+        "matched": 1532,
         "applied": 195,
         "applied_this_week": 1,
-        "desk": 1531,
+        "desk": 1532,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
@@ -4749,7 +4749,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:02:18",
           "first_seen_at": "[redacted]T23:48:33",
-          "age_days": 9,
+          "age_days": 10,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4909,7 +4909,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T23:54:46",
           "first_seen_at": "[redacted]T23:52:46",
-          "age_days": 20,
+          "age_days": 21,
           "ctc": "62.2\u2013124.5 LPA",
           "outcome": "",
           "on_track": true
@@ -5891,7 +5891,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:49:37",
-          "age_days": 9,
+          "age_days": 10,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6411,7 +6411,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:52:50",
-          "age_days": 20,
+          "age_days": 21,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6651,7 +6651,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:52:50",
-          "age_days": 20,
+          "age_days": 21,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6753,7 +6753,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:02:18",
           "first_seen_at": "[redacted]T23:48:33",
-          "age_days": 9,
+          "age_days": 10,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6913,7 +6913,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T23:54:46",
           "first_seen_at": "[redacted]T23:52:46",
-          "age_days": 20,
+          "age_days": 21,
           "ctc": "62.2\u2013124.5 LPA",
           "outcome": "",
           "on_track": true
