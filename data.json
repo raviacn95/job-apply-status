@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T03:33:21+00:00",
+  "updated_at": "[redacted]T04:08:00+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 269,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T03:27:39+00:00",
+        "last_cycle_at": "[redacted]T04:02:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1497,
-          "started_at": "[redacted]T03:27:39+00:00",
+          "id": 1498,
+          "started_at": "[redacted]T04:02:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1497,
+          "started_at": "[redacted]T03:27:39+00:00",
+          "finished_at": "[redacted]T03:33:32+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 112,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 353.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 1458,
-          "started_at": "[redacted]T21:07:40+00:00",
-          "finished_at": "[redacted]T21:11:52+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 113,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 252.0,
           "google_429": 0
         }
       ],
