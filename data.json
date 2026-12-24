@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T19:53:18+00:00",
+  "updated_at": "[redacted]T20:33:13+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,20 +21,20 @@
         "hidden_other_track": 272,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T19:48:07+00:00",
+        "last_cycle_at": "[redacted]T20:22:40+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
         "threads": 46,
         "waiting": 0,
-        "followup_due": 38,
+        "followup_due": 37,
         "replied": 8,
-        "bounced": 0
+        "bounced": 1
       },
       "runs": [
         {
-          "id": 1508,
-          "started_at": "[redacted]T19:48:07+00:00",
+          "id": 1509,
+          "started_at": "[redacted]T20:22:40+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1508,
+          "started_at": "[redacted]T19:48:07+00:00",
+          "finished_at": "[redacted]T19:53:29+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 120,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 322.0,
           "google_429": 0
         },
         {
@@ -655,22 +671,6 @@
           "bounces": 0,
           "duration_sec": 1357.0,
           "google_429": 0
-        },
-        {
-          "id": 1469,
-          "started_at": "[redacted]T10:42:06+00:00",
-          "finished_at": "[redacted]T10:55:32+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 112,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 806.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -789,7 +789,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:08:37",
           "first_seen_at": "[redacted]T20:01:41",
-          "age_days": 94,
+          "age_days": 95,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -809,7 +809,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:01:38",
           "first_seen_at": "[redacted]T20:01:33",
-          "age_days": 94,
+          "age_days": 95,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1971,7 +1971,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:59:32",
-          "age_days": 34,
+          "age_days": 35,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2713,7 +2713,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:08:37",
           "first_seen_at": "[redacted]T20:01:41",
-          "age_days": 94,
+          "age_days": 95,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2733,7 +2733,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:01:38",
           "first_seen_at": "[redacted]T20:01:33",
-          "age_days": 94,
+          "age_days": 95,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3692,16 +3692,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Jobposts",
-          "title": "UK - London - ADS - Cloud DBA & Solution Architect, PowerBI",
-          "sent_at": "[redacted]T08:38:45",
-          "last_activity": "[redacted]T15:30:58",
-          "waiting_days": 104,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
           "company": "pinterest",
           "title": "Staff Software Engineer, Data Warehouse Foundation",
           "sent_at": "[redacted]T16:47:03",
@@ -3766,7 +3756,7 @@
           "title": "Remote BI ETL Consultant",
           "sent_at": "[redacted]T16:41:26",
           "last_activity": "[redacted]T20:29:09",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3776,7 +3766,7 @@
           "title": "Informatica Engineer",
           "sent_at": "[redacted]T16:38:28",
           "last_activity": "[redacted]T20:29:05",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3786,7 +3776,7 @@
           "title": "BigData/Hadoop Administrator",
           "sent_at": "[redacted]T16:38:22",
           "last_activity": "[redacted]T20:29:02",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3796,7 +3786,7 @@
           "title": "Lead/Sr. ETL Engineer",
           "sent_at": "[redacted]T16:38:14",
           "last_activity": "[redacted]T20:28:58",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3806,7 +3796,7 @@
           "title": "Informatica Developer",
           "sent_at": "[redacted]T16:38:08",
           "last_activity": "[redacted]T20:28:55",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3816,7 +3806,7 @@
           "title": "Hadoop Administrator / Big Data Platform Engineer",
           "sent_at": "[redacted]T16:38:01",
           "last_activity": "[redacted]T20:28:50",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3826,7 +3816,7 @@
           "title": "Integration Developer - SAP & Informatica MDM | Remote(India) | Contract",
           "sent_at": "[redacted]T16:37:41",
           "last_activity": "[redacted]T20:28:47",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3836,7 +3826,7 @@
           "title": "Teradata DBA",
           "sent_at": "[redacted]T16:37:34",
           "last_activity": "[redacted]T20:28:43",
-          "waiting_days": 104,
+          "waiting_days": 105,
           "replies": 0,
           "followups": 2
         },
@@ -3996,9 +3986,19 @@
           "title": "Senior Informatica MDM Cloud Developer - India Remote",
           "sent_at": "[redacted]T14:31:09",
           "last_activity": "[redacted]T15:13:38",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 1,
           "followups": 2
+        },
+        {
+          "status": "replied",
+          "company": "Gartner",
+          "title": "Sr Test Engineer -ETL",
+          "sent_at": "[redacted]T20:08:37",
+          "last_activity": "[redacted]T20:12:04",
+          "waiting_days": 95,
+          "replies": 1,
+          "followups": 0
         }
       ]
     },
@@ -4969,7 +4969,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:34:13",
           "first_seen_at": "[redacted]T20:32:49",
-          "age_days": 22,
+          "age_days": 23,
           "ctc": "166 LPA",
           "outcome": "",
           "on_track": true
@@ -4989,7 +4989,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:33:55",
           "first_seen_at": "[redacted]T20:32:46",
-          "age_days": 22,
+          "age_days": 23,
           "ctc": "122 LPA",
           "outcome": "",
           "on_track": true
@@ -5349,7 +5349,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:32:51",
           "first_seen_at": "[redacted]T20:32:45",
-          "age_days": 76,
+          "age_days": 77,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5971,7 +5971,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:55:51",
-          "age_days": 114,
+          "age_days": 115,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6973,7 +6973,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:34:13",
           "first_seen_at": "[redacted]T20:32:49",
-          "age_days": 22,
+          "age_days": 23,
           "ctc": "166 LPA",
           "outcome": "",
           "on_track": true
@@ -6993,7 +6993,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:33:55",
           "first_seen_at": "[redacted]T20:32:46",
-          "age_days": 22,
+          "age_days": 23,
           "ctc": "122 LPA",
           "outcome": "",
           "on_track": true
@@ -7353,7 +7353,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:32:51",
           "first_seen_at": "[redacted]T20:32:45",
-          "age_days": 76,
+          "age_days": 77,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
