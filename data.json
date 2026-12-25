@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T02:17:21+00:00",
+  "updated_at": "[redacted]T02:52:25+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 273,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T02:12:39+00:00",
+        "last_cycle_at": "[redacted]T02:47:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1518,
-          "started_at": "[redacted]T02:12:39+00:00",
+          "id": 1519,
+          "started_at": "[redacted]T02:47:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1518,
+          "started_at": "[redacted]T02:12:39+00:00",
+          "finished_at": "[redacted]T02:17:30+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 120,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 291.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 330.0,
-          "google_429": 0
-        },
-        {
-          "id": 1479,
-          "started_at": "[redacted]T16:57:39+00:00",
-          "finished_at": "[redacted]T17:02:20+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 113,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 281.0,
           "google_429": 0
         }
       ],
@@ -5649,7 +5649,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:29:23",
           "first_seen_at": "[redacted]T02:45:31",
-          "age_days": 108,
+          "age_days": 109,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7653,7 +7653,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:29:23",
           "first_seen_at": "[redacted]T02:45:31",
-          "age_days": 108,
+          "age_days": 109,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7936,7 +7936,7 @@
           "title": "IntegrationArchitect #SolutionArchitect #ApplicationIntegration #EnterpriseArchitecture",
           "sent_at": "[redacted]T15:28:49",
           "last_activity": "[redacted]T11:52:22",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
