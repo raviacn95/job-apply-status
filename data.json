@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T10:33:30+00:00",
+  "updated_at": "[redacted]T11:21:28+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1530,
           "started_at": "[redacted]T10:22:41+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T10:34:52+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 120,
           "applied": 0,
-          "queued": 0,
+          "queued": 287,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 731.0,
           "google_429": 0
         },
         {
@@ -2091,7 +2091,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T10:45:33",
-          "age_days": 40,
+          "age_days": 41,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4013,25 +4013,41 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1729,
-        "matched": 1534,
+        "jobs": 1732,
+        "matched": 1537,
         "applied": 195,
         "applied_this_week": 1,
-        "desk": 1534,
+        "desk": 1537,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T22:25:43+00:00",
+        "last_cycle_at": "[redacted]T10:57:40+00:00",
         "last_apply_at": "[redacted]T15:58:53"
       },
       "mail": {
         "threads": 196,
-        "waiting": 0,
-        "followup_due": 179,
+        "waiting": 8,
+        "followup_due": 161,
         "replied": 17,
-        "bounced": 0
+        "bounced": 10
       },
       "runs": [
+        {
+          "id": 83,
+          "started_at": "[redacted]T10:57:40+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 82,
           "started_at": "[redacted]T22:25:43+00:00",
@@ -4655,22 +4671,6 @@
           "bounces": 0,
           "duration_sec": 587.0,
           "google_429": 76
-        },
-        {
-          "id": 43,
-          "started_at": "[redacted]T13:49:10+00:00",
-          "finished_at": "[redacted]T13:58:48+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 40,
-          "applied": 0,
-          "queued": 44,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 578.0,
-          "google_429": 80
         }
       ],
       "applied_jobs": [
@@ -4929,7 +4929,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:39:56",
           "first_seen_at": "[redacted]T10:39:50",
-          "age_days": 21,
+          "age_days": 22,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5129,7 +5129,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:53:50",
           "first_seen_at": "[redacted]T10:53:44",
-          "age_days": 55,
+          "age_days": 56,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6277,6 +6277,26 @@
           "on_track": true
         },
         {
+          "id": 1818,
+          "status": "matched",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 66.0,
+          "company": "Zencastr",
+          "title": "QA Engineer",
+          "location": "USA",
+          "source": "jobicy",
+          "url": "https://jobicy.com/jobs/170967-qa-engineer-8",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T10:57:49",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1769,
           "status": "matched",
           "track": "automation",
@@ -6655,26 +6675,6 @@
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1298,
-          "status": "matched",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 55.5,
-          "company": "Humana",
-          "title": "Automation Engineer",
-          "location": "",
-          "source": "himalayas",
-          "url": "https://himalayas.app/companies/humana/jobs/automation-engineer-[redacted]",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T20:43:02",
-          "age_days": 88,
-          "ctc": "67.1\u201391.5 LPA",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "jobs": [
@@ -6933,7 +6933,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:39:56",
           "first_seen_at": "[redacted]T10:39:50",
-          "age_days": 21,
+          "age_days": 22,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7133,7 +7133,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:53:50",
           "first_seen_at": "[redacted]T10:53:44",
-          "age_days": 55,
+          "age_days": 56,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7682,86 +7682,6 @@
       "threads": [
         {
           "status": "follow-up-due",
-          "company": "hsag Heidelberger Services AG",
-          "title": "(Junior / Senior) SAP IS-U Berater / Consultant (w/m/d) Energiewirtschaft \u2013 Remote / Deutschland / Neuseeland",
-          "sent_at": "[redacted]T04:15:45",
-          "last_activity": "[redacted]T22:42:59",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "mindsquare AG",
-          "title": "Senior SAP FI Consultant (m/w/d) - S/4HANA Transformation",
-          "sent_at": "[redacted]T04:15:52",
-          "last_activity": "[redacted]T22:42:55",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "CloudLabs Inc",
-          "title": "Senior Senior SAP FICO Consultant",
-          "sent_at": "[redacted]T04:15:59",
-          "last_activity": "[redacted]T22:42:51",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "IT Resonance Private Limited",
-          "title": "SAP BW on HANA developer with hands-on AMDP",
-          "sent_at": "[redacted]T04:16:06",
-          "last_activity": "[redacted]T22:42:47",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Unknown",
-          "title": "Sustainability Consultant (SAP, OCDEA) - Remote",
-          "sent_at": "[redacted]T04:16:12",
-          "last_activity": "[redacted]T22:42:43",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "BV Teck",
-          "title": "Senior SAP Technical Developer",
-          "sent_at": "[redacted]T04:16:26",
-          "last_activity": "[redacted]T22:42:38",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "BeOne",
-          "title": "SAP Consultant \u2013 Solution Manager (m/f/d)",
-          "sent_at": "[redacted]T04:16:40",
-          "last_activity": "[redacted]T22:42:34",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Logz.io",
-          "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
-          "sent_at": "[redacted]T15:58:52",
-          "last_activity": "[redacted]T22:42:30",
-          "waiting_days": 3,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "CONCETO Business Integration GmbH",
           "title": "Senior Consultant / Architect \u2013 SAP Integration (m/w/d)",
           "sent_at": "[redacted]T04:16:47",
@@ -7852,16 +7772,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Wayflyer",
-          "title": "Full Stack Software Engineer",
-          "sent_at": "[redacted]T00:02:18",
-          "last_activity": "[redacted]T12:18:15",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "MaintainX",
           "title": "Senior Platform Engineer, Quality Platform",
           "sent_at": "[redacted]T10:23:42",
@@ -7879,26 +7789,6 @@
           "waiting_days": 4,
           "replies": 0,
           "followups": 1
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Zeal Network",
-          "title": "(Senior) Quality Assurance Engineer (f/m/d)",
-          "sent_at": "[redacted]T22:45:27",
-          "last_activity": "[redacted]T12:18:03",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Quantificare - Quartier Latin",
-          "title": "D\u00e9veloppeur web junior (Cloud & Data) H/F",
-          "sent_at": "[redacted]T15:50:28",
-          "last_activity": "[redacted]T12:17:59",
-          "waiting_days": 4,
-          "replies": 0,
-          "followups": 2
         },
         {
           "status": "follow-up-due",
@@ -8012,16 +7902,6 @@
         },
         {
           "status": "follow-up-due",
-          "company": "Conflux",
-          "title": "Senior Front End Consultant (React)",
-          "sent_at": "[redacted]T19:09:16",
-          "last_activity": "[redacted]T07:21:56",
-          "waiting_days": 9,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
           "company": "TriDevSofts",
           "title": "Playwright Automation Test Lead",
           "sent_at": "[redacted]T19:23:23",
@@ -8077,6 +7957,126 @@
           "sent_at": "[redacted]T09:18:17",
           "last_activity": "[redacted]T18:43:34",
           "waiting_days": 9,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Capital on Tap",
+          "title": "Lead Automation Engineer",
+          "sent_at": "[redacted]T20:43:22",
+          "last_activity": "[redacted]T18:42:48",
+          "waiting_days": 9,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Iba-Group",
+          "title": "Automation QA Engineer (AQA)",
+          "sent_at": "[redacted]T19:40:11",
+          "last_activity": "[redacted]T10:42:27",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Unknown",
+          "title": "SAP QA Tester",
+          "sent_at": "[redacted]T12:30:06",
+          "last_activity": "[redacted]T10:42:21",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Webs Optimization Software Solution",
+          "title": "| QA Automation Selenium/Playwright | Fresher/Intern | Ahmedabad (Work from Office).",
+          "sent_at": "[redacted]T06:21:07",
+          "last_activity": "[redacted]T10:42:18",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Parity Cube Private Limited",
+          "title": "QA Automation Engineer",
+          "sent_at": "[redacted]T16:32:07",
+          "last_activity": "[redacted]T10:42:14",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Unknown",
+          "title": "QA Analyst",
+          "sent_at": "[redacted]T10:39:56",
+          "last_activity": "[redacted]T22:59:07",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "World Wide Technology",
+          "title": "Senior QA Engineer - Automation",
+          "sent_at": "[redacted]T21:30:36",
+          "last_activity": "[redacted]T22:59:03",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Veracyte",
+          "title": "Manager Software Test Automation",
+          "sent_at": "[redacted]T20:33:55",
+          "last_activity": "[redacted]T22:59:00",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "ZeroDayGroup",
+          "title": "SAP Transport & Release Management Analyst-(Hybrid, Quezon City)",
+          "sent_at": "[redacted]T08:36:09",
+          "last_activity": "[redacted]T22:58:56",
+          "waiting_days": 14,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Jumio",
+          "title": "SDE II - QA, (Fixed term Contract)",
+          "sent_at": "[redacted]T21:45:50",
+          "last_activity": "[redacted]T16:05:08",
+          "waiting_days": 15,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Leading IT Firm in Kochi",
+          "title": "QA Lead Engineer",
+          "sent_at": "[redacted]T21:28:58",
+          "last_activity": "[redacted]T16:05:03",
+          "waiting_days": 15,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "VENPA GLOBAL TECHNOLOGIES",
+          "title": "QA Engineer (Playwright /JavaScript) \u2013 Permanent | Remote |",
+          "sent_at": "[redacted]T20:54:30",
+          "last_activity": "[redacted]T16:04:59",
+          "waiting_days": 15,
           "replies": 0,
           "followups": 2
         }
