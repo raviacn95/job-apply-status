@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T11:21:28+00:00",
+  "updated_at": "[redacted]T12:12:35+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 273,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T10:22:41+00:00",
+        "last_cycle_at": "[redacted]T11:32:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -32,6 +32,22 @@
         "bounced": 1
       },
       "runs": [
+        {
+          "id": 1531,
+          "started_at": "[redacted]T11:32:39+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 1530,
           "started_at": "[redacted]T10:22:41+00:00",
@@ -655,22 +671,6 @@
           "bounces": 0,
           "duration_sec": 245.0,
           "google_429": 0
-        },
-        {
-          "id": 1491,
-          "started_at": "[redacted]T23:57:40+00:00",
-          "finished_at": "[redacted]T00:01:40+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 112,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 240.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -749,7 +749,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:30:49",
           "first_seen_at": "[redacted]T11:30:43",
-          "age_days": 93,
+          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2673,7 +2673,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:30:49",
           "first_seen_at": "[redacted]T11:30:43",
-          "age_days": 93,
+          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3626,7 +3626,7 @@
           "title": "Teradata Database Administrator (DBA)",
           "sent_at": "[redacted]T11:30:49",
           "last_activity": "[redacted]T11:57:24",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -3636,7 +3636,7 @@
           "title": "Senior Informatica PowerCenter Migration Engineer",
           "sent_at": "[redacted]T06:21:23",
           "last_activity": "[redacted]T11:23:56",
-          "waiting_days": 87,
+          "waiting_days": 88,
           "replies": 0,
           "followups": 2
         },
@@ -4035,17 +4035,17 @@
         {
           "id": 83,
           "started_at": "[redacted]T10:57:40+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T11:22:18+00:00",
+          "status": "ok",
           "live": true,
-          "ingested": 0,
-          "scanned": 0,
+          "ingested": 8,
+          "scanned": 28,
           "applied": 0,
-          "queued": 0,
+          "queued": 1469,
           "errors": 0,
           "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
+          "bounces": 28,
+          "duration_sec": 1478.0,
           "google_429": 0
         },
         {
@@ -5149,7 +5149,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:42:30",
           "first_seen_at": "[redacted]T11:42:24",
-          "age_days": 59,
+          "age_days": 60,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5369,7 +5369,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:25:57",
           "first_seen_at": "[redacted]T11:25:50",
-          "age_days": 83,
+          "age_days": 84,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7153,7 +7153,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:42:30",
           "first_seen_at": "[redacted]T11:42:24",
-          "age_days": 59,
+          "age_days": 60,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7373,7 +7373,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:25:57",
           "first_seen_at": "[redacted]T11:25:50",
-          "age_days": 83,
+          "age_days": 84,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7686,7 +7686,7 @@
           "title": "Senior Consultant / Architect \u2013 SAP Integration (m/w/d)",
           "sent_at": "[redacted]T04:16:47",
           "last_activity": "[redacted]T12:12:19",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7696,7 +7696,7 @@
           "title": "Einstieg als Junior/Professional - SAP Beratung (m/w/d)",
           "sent_at": "[redacted]T04:17:08",
           "last_activity": "[redacted]T12:12:15",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7706,7 +7706,7 @@
           "title": "EV232 - Inhouse Consultant SAP HCM PA/PY Betrieb (w/m/d)",
           "sent_at": "[redacted]T04:17:15",
           "last_activity": "[redacted]T12:12:11",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7716,7 +7716,7 @@
           "title": "SAP Senior HCM Entwickler/Berater (w/m/d) ohne Reiset\u00e4tigkeiten",
           "sent_at": "[redacted]T04:17:28",
           "last_activity": "[redacted]T12:12:07",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7726,7 +7726,7 @@
           "title": "Lead Business Consultant \u2013 SAP IBP Response & Supply (all genders)",
           "sent_at": "[redacted]T04:17:35",
           "last_activity": "[redacted]T12:12:01",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7736,7 +7736,7 @@
           "title": "SAP CPI - Software Engineer",
           "sent_at": "[redacted]T04:17:41",
           "last_activity": "[redacted]T12:11:55",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7746,7 +7746,7 @@
           "title": "SAP Tosca test automation application.",
           "sent_at": "[redacted]T04:17:48",
           "last_activity": "[redacted]T12:11:50",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7756,7 +7756,7 @@
           "title": "Finance Systems Integration Manager (SAP B1), any UK",
           "sent_at": "[redacted]T04:17:55",
           "last_activity": "[redacted]T12:11:46",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7816,7 +7816,7 @@
           "title": "Web Automation Test Engineer",
           "sent_at": "[redacted]T15:28:59",
           "last_activity": "[redacted]T11:52:33",
-          "waiting_days": 4,
+          "waiting_days": 5,
           "replies": 0,
           "followups": 2
         },
@@ -7836,7 +7836,7 @@
           "title": "SAP Security Lead Consultant",
           "sent_at": "[redacted]T15:28:43",
           "last_activity": "[redacted]T11:52:15",
-          "waiting_days": 4,
+          "waiting_days": 5,
           "replies": 0,
           "followups": 2
         },
@@ -7846,7 +7846,7 @@
           "title": "Senior Consultant ServiceNow ITOM / CMDB",
           "sent_at": "[redacted]T04:18:35",
           "last_activity": "[redacted]T11:52:09",
-          "waiting_days": 4,
+          "waiting_days": 5,
           "replies": 0,
           "followups": 2
         },
@@ -7856,7 +7856,7 @@
           "title": "Call Center Agent (m/w/d) Vodafone Glasfaser Onboarding",
           "sent_at": "[redacted]T04:18:28",
           "last_activity": "[redacted]T11:52:03",
-          "waiting_days": 4,
+          "waiting_days": 5,
           "replies": 0,
           "followups": 2
         },
@@ -7866,7 +7866,7 @@
           "title": "Lead Consultant in Data Privacy",
           "sent_at": "[redacted]T04:18:21",
           "last_activity": "[redacted]T11:51:57",
-          "waiting_days": 4,
+          "waiting_days": 5,
           "replies": 0,
           "followups": 2
         },
@@ -7876,7 +7876,7 @@
           "title": "Lead SDET",
           "sent_at": "[redacted]T06:12:18",
           "last_activity": "[redacted]T11:51:44",
-          "waiting_days": 4,
+          "waiting_days": 5,
           "replies": 0,
           "followups": 1
         },
