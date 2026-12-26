@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T05:21:12+00:00",
+  "updated_at": "[redacted]T05:59:22+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -18,10 +18,10 @@
         "applied": 46,
         "applied_this_week": 0,
         "desk": 305,
-        "hidden_other_track": 275,
+        "hidden_other_track": 277,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T22:02:39+00:00",
+        "last_cycle_at": "[redacted]T05:37:42+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1547,
-          "started_at": "[redacted]T22:02:39+00:00",
+          "id": 1548,
+          "started_at": "[redacted]T05:37:42+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1547,
+          "started_at": "[redacted]T22:02:39+00:00",
+          "finished_at": "[redacted]T05:22:13+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 15,
+          "applied": 0,
+          "queued": 287,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 26374.0,
           "google_429": 0
         },
         {
@@ -655,22 +671,6 @@
           "bounces": 7,
           "duration_sec": 662.0,
           "google_429": 0
-        },
-        {
-          "id": 1508,
-          "started_at": "[redacted]T19:48:07+00:00",
-          "finished_at": "[redacted]T19:53:29+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 120,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 322.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -829,7 +829,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:29",
           "first_seen_at": "[redacted]T05:23:25",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -849,7 +849,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:22",
           "first_seen_at": "[redacted]T05:23:18",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2753,7 +2753,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:29",
           "first_seen_at": "[redacted]T05:23:25",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2773,7 +2773,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:22",
           "first_seen_at": "[redacted]T05:23:18",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
