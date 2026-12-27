@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T04:29:41+00:00",
+  "updated_at": "[redacted]T05:16:41+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1585,
           "started_at": "[redacted]T04:22:39+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T04:29:54+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 120,
           "applied": 0,
-          "queued": 0,
+          "queued": 287,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 435.0,
           "google_429": 0
         },
         {
@@ -4021,17 +4021,33 @@
         "hidden_other_track": 2,
         "daily_remaining": 48,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T00:17:40+00:00",
+        "last_cycle_at": "[redacted]T04:57:43+00:00",
         "last_apply_at": "[redacted]T00:21:28"
       },
       "mail": {
         "threads": 198,
-        "waiting": 16,
-        "followup_due": 153,
-        "replied": 18,
+        "waiting": 23,
+        "followup_due": 145,
+        "replied": 19,
         "bounced": 11
       },
       "runs": [
+        {
+          "id": 85,
+          "started_at": "[redacted]T04:57:43+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 84,
           "started_at": "[redacted]T00:17:40+00:00",
@@ -4655,22 +4671,6 @@
           "bounces": 0,
           "duration_sec": 73.0,
           "google_429": 10
-        },
-        {
-          "id": 45,
-          "started_at": "[redacted]T14:59:11+00:00",
-          "finished_at": "[redacted]T21:31:06+00:00",
-          "status": "error",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -6631,7 +6631,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T04:53:10",
-          "age_days": 118,
+          "age_days": 119,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7682,16 +7682,6 @@
       "threads": [
         {
           "status": "follow-up-due",
-          "company": "CohnReznick",
-          "title": "SAP Engineer III",
-          "sent_at": "[redacted]T04:18:02",
-          "last_activity": "[redacted]T12:18:19",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 1
-        },
-        {
-          "status": "follow-up-due",
           "company": "MaintainX",
           "title": "Senior Platform Engineer, Quality Platform",
           "sent_at": "[redacted]T10:23:42",
@@ -7699,16 +7689,6 @@
           "waiting_days": 6,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Conxillium Group",
-          "title": "Software Engineer PHP - React (v/m/x)",
-          "sent_at": "[redacted]T07:07:25",
-          "last_activity": "[redacted]T12:18:07",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 1
         },
         {
           "status": "follow-up-due",
@@ -7789,16 +7769,6 @@
           "waiting_days": 6,
           "replies": 0,
           "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Concentrix",
-          "title": "Lead SDET",
-          "sent_at": "[redacted]T06:12:18",
-          "last_activity": "[redacted]T11:51:44",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 1
         },
         {
           "status": "follow-up-due",
@@ -8076,6 +8046,36 @@
           "title": "QA Engineer (k/m/n)",
           "sent_at": "[redacted]T10:53:50",
           "last_activity": "[redacted]T20:36:55",
+          "waiting_days": 25,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Unknown",
+          "title": "Senior QA Automation Engineer / AccelQ",
+          "sent_at": "[redacted]T11:42:30",
+          "last_activity": "[redacted]T20:36:51",
+          "waiting_days": 25,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Guidehouse",
+          "title": "QA Automation Engineer",
+          "sent_at": "[redacted]T03:30:33",
+          "last_activity": "[redacted]T20:36:47",
+          "waiting_days": 25,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "CareerBoard",
+          "title": "QA Lead Engineer",
+          "sent_at": "[redacted]T18:38:43",
+          "last_activity": "[redacted]T20:36:43",
           "waiting_days": 25,
           "replies": 0,
           "followups": 2
