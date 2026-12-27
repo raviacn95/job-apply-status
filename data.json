@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T09:52:33+00:00",
+  "updated_at": "[redacted]T11:42:12+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1593,
           "started_at": "[redacted]T09:37:40+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T09:53:35+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 90,
           "applied": 0,
-          "queued": 0,
+          "queued": 287,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 955.0,
           "google_429": 0
         },
         {
@@ -749,7 +749,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:30:49",
           "first_seen_at": "[redacted]T11:30:43",
-          "age_days": 95,
+          "age_days": 96,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2091,7 +2091,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T10:45:33",
-          "age_days": 42,
+          "age_days": 43,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2673,7 +2673,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:30:49",
           "first_seen_at": "[redacted]T11:30:43",
-          "age_days": 95,
+          "age_days": 96,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3636,7 +3636,7 @@
           "title": "Senior Informatica PowerCenter Migration Engineer",
           "sent_at": "[redacted]T06:21:23",
           "last_activity": "[redacted]T11:23:56",
-          "waiting_days": 89,
+          "waiting_days": 90,
           "replies": 0,
           "followups": 2
         },
@@ -4021,17 +4021,49 @@
         "hidden_other_track": 2,
         "daily_remaining": 48,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T04:57:43+00:00",
+        "last_cycle_at": "[redacted]T11:23:37+00:00",
         "last_apply_at": "[redacted]T00:21:28"
       },
       "mail": {
         "threads": 198,
-        "waiting": 23,
-        "followup_due": 145,
+        "waiting": 31,
+        "followup_due": 138,
         "replied": 19,
-        "bounced": 11
+        "bounced": 10
       },
       "runs": [
+        {
+          "id": 87,
+          "started_at": "[redacted]T11:23:37+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 86,
+          "started_at": "[redacted]T10:18:04+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 85,
           "started_at": "[redacted]T04:57:43+00:00",
@@ -4639,38 +4671,6 @@
           "bounces": 0,
           "duration_sec": 57.0,
           "google_429": 0
-        },
-        {
-          "id": 47,
-          "started_at": "[redacted]T20:49:11+00:00",
-          "finished_at": "[redacted]T20:50:09+00:00",
-          "status": "ok",
-          "live": false,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 39,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 58.0,
-          "google_429": 0
-        },
-        {
-          "id": 46,
-          "started_at": "[redacted]T19:39:11+00:00",
-          "finished_at": "[redacted]T19:40:24+00:00",
-          "status": "ok",
-          "live": false,
-          "ingested": 0,
-          "scanned": 47,
-          "applied": 0,
-          "queued": 39,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 73.0,
-          "google_429": 10
         }
       ],
       "applied_jobs": [
@@ -4809,7 +4809,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:23:42",
           "first_seen_at": "[redacted]T10:23:13",
-          "age_days": 15,
+          "age_days": 16,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4969,7 +4969,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:39:56",
           "first_seen_at": "[redacted]T10:39:50",
-          "age_days": 23,
+          "age_days": 24,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5169,7 +5169,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:53:50",
           "first_seen_at": "[redacted]T10:53:44",
-          "age_days": 57,
+          "age_days": 58,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5409,7 +5409,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:25:57",
           "first_seen_at": "[redacted]T11:25:50",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6291,7 +6291,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T10:57:49",
-          "age_days": 1,
+          "age_days": 2,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6331,7 +6331,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T10:23:13",
-          "age_days": 15,
+          "age_days": 16,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6813,7 +6813,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:23:42",
           "first_seen_at": "[redacted]T10:23:13",
-          "age_days": 15,
+          "age_days": 16,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6973,7 +6973,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:39:56",
           "first_seen_at": "[redacted]T10:39:50",
-          "age_days": 23,
+          "age_days": 24,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7173,7 +7173,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T10:53:50",
           "first_seen_at": "[redacted]T10:53:44",
-          "age_days": 57,
+          "age_days": 58,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7413,7 +7413,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:25:57",
           "first_seen_at": "[redacted]T11:25:50",
-          "age_days": 85,
+          "age_days": 86,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7682,16 +7682,6 @@
       "threads": [
         {
           "status": "follow-up-due",
-          "company": "MaintainX",
-          "title": "Senior Platform Engineer, Quality Platform",
-          "sent_at": "[redacted]T10:23:42",
-          "last_activity": "[redacted]T12:18:11",
-          "waiting_days": 6,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
           "company": "Grove Collaborative",
           "title": "Senior Software Engineer, Front End / Full Stack",
           "sent_at": "[redacted]T15:30:59",
@@ -7866,7 +7856,7 @@
           "title": "Automation QA Engineer (AQA)",
           "sent_at": "[redacted]T19:40:11",
           "last_activity": "[redacted]T10:42:27",
-          "waiting_days": 15,
+          "waiting_days": 16,
           "replies": 0,
           "followups": 2
         },
@@ -7876,7 +7866,7 @@
           "title": "SAP QA Tester",
           "sent_at": "[redacted]T12:30:06",
           "last_activity": "[redacted]T10:42:21",
-          "waiting_days": 15,
+          "waiting_days": 16,
           "replies": 0,
           "followups": 2
         },
@@ -7886,7 +7876,7 @@
           "title": "| QA Automation Selenium/Playwright | Fresher/Intern | Ahmedabad (Work from Office).",
           "sent_at": "[redacted]T06:21:07",
           "last_activity": "[redacted]T10:42:18",
-          "waiting_days": 15,
+          "waiting_days": 16,
           "replies": 0,
           "followups": 2
         },
@@ -7896,7 +7886,7 @@
           "title": "QA Automation Engineer",
           "sent_at": "[redacted]T16:32:07",
           "last_activity": "[redacted]T10:42:14",
-          "waiting_days": 15,
+          "waiting_days": 16,
           "replies": 0,
           "followups": 2
         },
@@ -8077,6 +8067,16 @@
           "sent_at": "[redacted]T18:38:43",
           "last_activity": "[redacted]T20:36:43",
           "waiting_days": 25,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "BALUSEN TECHNOLOGIES",
+          "title": "QA Automation Engineer",
+          "sent_at": "[redacted]T07:36:59",
+          "last_activity": "[redacted]T08:46:01",
+          "waiting_days": 36,
           "replies": 0,
           "followups": 2
         }
