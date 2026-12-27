@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T11:42:12+00:00",
+  "updated_at": "[redacted]T12:05:27+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 280,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T09:37:40+00:00",
+        "last_cycle_at": "[redacted]T11:57:40+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -32,6 +32,22 @@
         "bounced": 1
       },
       "runs": [
+        {
+          "id": 1594,
+          "started_at": "[redacted]T11:57:40+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 1593,
           "started_at": "[redacted]T09:37:40+00:00",
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 287.0,
-          "google_429": 0
-        },
-        {
-          "id": 1554,
-          "started_at": "[redacted]T09:07:38+00:00",
-          "finished_at": "[redacted]T09:12:33+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 120,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 295.0,
           "google_429": 0
         }
       ],
@@ -3626,7 +3626,7 @@
           "title": "Teradata Database Administrator (DBA)",
           "sent_at": "[redacted]T11:30:49",
           "last_activity": "[redacted]T11:57:24",
-          "waiting_days": 89,
+          "waiting_days": 90,
           "replies": 0,
           "followups": 2
         },
@@ -4035,17 +4035,17 @@
         {
           "id": 87,
           "started_at": "[redacted]T11:23:37+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T11:42:21+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 50,
           "applied": 0,
-          "queued": 0,
+          "queued": 1394,
           "errors": 0,
           "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
+          "bounces": 3,
+          "duration_sec": 1124.0,
           "google_429": 0
         },
         {
@@ -5189,7 +5189,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:42:30",
           "first_seen_at": "[redacted]T11:42:24",
-          "age_days": 61,
+          "age_days": 62,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7193,7 +7193,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:42:30",
           "first_seen_at": "[redacted]T11:42:24",
-          "age_days": 61,
+          "age_days": 62,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7706,7 +7706,7 @@
           "title": "Web Automation Test Engineer",
           "sent_at": "[redacted]T15:28:59",
           "last_activity": "[redacted]T11:52:33",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7726,7 +7726,7 @@
           "title": "SAP Security Lead Consultant",
           "sent_at": "[redacted]T15:28:43",
           "last_activity": "[redacted]T11:52:15",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7736,7 +7736,7 @@
           "title": "Senior Consultant ServiceNow ITOM / CMDB",
           "sent_at": "[redacted]T04:18:35",
           "last_activity": "[redacted]T11:52:09",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7746,7 +7746,7 @@
           "title": "Call Center Agent (m/w/d) Vodafone Glasfaser Onboarding",
           "sent_at": "[redacted]T04:18:28",
           "last_activity": "[redacted]T11:52:03",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7756,7 +7756,7 @@
           "title": "Lead Consultant in Data Privacy",
           "sent_at": "[redacted]T04:18:21",
           "last_activity": "[redacted]T11:51:57",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
