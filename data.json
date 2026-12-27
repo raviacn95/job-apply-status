@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T15:32:30+00:00",
+  "updated_at": "[redacted]T16:31:43+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1599,
           "started_at": "[redacted]T15:27:39+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T15:32:40+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 120,
           "applied": 0,
-          "queued": 0,
+          "queued": 288,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 301.0,
           "google_429": 0
         },
         {
@@ -4021,17 +4021,33 @@
         "hidden_other_track": 2,
         "daily_remaining": 48,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T11:23:37+00:00",
+        "last_cycle_at": "[redacted]T16:02:47+00:00",
         "last_apply_at": "[redacted]T00:21:28"
       },
       "mail": {
         "threads": 198,
-        "waiting": 31,
-        "followup_due": 138,
-        "replied": 19,
+        "waiting": 37,
+        "followup_due": 130,
+        "replied": 21,
         "bounced": 10
       },
       "runs": [
+        {
+          "id": 88,
+          "started_at": "[redacted]T16:02:47+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 87,
           "started_at": "[redacted]T11:23:37+00:00",
@@ -4655,22 +4671,6 @@
           "bounces": 0,
           "duration_sec": 65.0,
           "google_429": 0
-        },
-        {
-          "id": 48,
-          "started_at": "[redacted]T21:24:11+00:00",
-          "finished_at": "[redacted]T21:25:08+00:00",
-          "status": "ok",
-          "live": false,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 39,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 57.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -4729,7 +4729,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:58:53",
           "first_seen_at": "[redacted]T15:39:39",
-          "age_days": 8,
+          "age_days": 9,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4849,7 +4849,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 17,
+          "age_days": 18,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5109,7 +5109,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:25:16",
           "first_seen_at": "[redacted]T16:25:09",
-          "age_days": 44,
+          "age_days": 45,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5771,7 +5771,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:53:21",
-          "age_days": 126,
+          "age_days": 127,
           "ctc": "42 LPA",
           "outcome": "",
           "on_track": true
@@ -6151,7 +6151,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:47:49",
-          "age_days": 17,
+          "age_days": 18,
           "ctc": "86.3 LPA",
           "outcome": "",
           "on_track": true
@@ -6451,7 +6451,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T15:39:40",
-          "age_days": 8,
+          "age_days": 9,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6733,7 +6733,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:58:53",
           "first_seen_at": "[redacted]T15:39:39",
-          "age_days": 8,
+          "age_days": 9,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6853,7 +6853,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:50:28",
           "first_seen_at": "[redacted]T15:47:54",
-          "age_days": 17,
+          "age_days": 18,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7113,7 +7113,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:25:16",
           "first_seen_at": "[redacted]T16:25:09",
-          "age_days": 44,
+          "age_days": 45,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7936,7 +7936,7 @@
           "title": "SDE II - QA, (Fixed term Contract)",
           "sent_at": "[redacted]T21:45:50",
           "last_activity": "[redacted]T16:05:08",
-          "waiting_days": 17,
+          "waiting_days": 18,
           "replies": 0,
           "followups": 2
         },
@@ -7946,7 +7946,7 @@
           "title": "QA Lead Engineer",
           "sent_at": "[redacted]T21:28:58",
           "last_activity": "[redacted]T16:05:03",
-          "waiting_days": 17,
+          "waiting_days": 18,
           "replies": 0,
           "followups": 2
         },
@@ -7956,7 +7956,7 @@
           "title": "QA Engineer (Playwright /JavaScript) \u2013 Permanent | Remote |",
           "sent_at": "[redacted]T20:54:30",
           "last_activity": "[redacted]T16:04:59",
-          "waiting_days": 17,
+          "waiting_days": 18,
           "replies": 0,
           "followups": 2
         },
@@ -7966,7 +7966,7 @@
           "title": "Software Tester (QA)- (AUTOMATION)",
           "sent_at": "[redacted]T20:32:51",
           "last_activity": "[redacted]T16:04:55",
-          "waiting_days": 17,
+          "waiting_days": 18,
           "replies": 0,
           "followups": 2
         },
