@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T00:28:34+00:00",
+  "updated_at": "[redacted]T00:56:50+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -18,10 +18,10 @@
         "applied": 46,
         "applied_this_week": 0,
         "desk": 305,
-        "hidden_other_track": 279,
+        "hidden_other_track": 280,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T23:42:54+00:00",
+        "last_cycle_at": "[redacted]T00:52:40+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -32,6 +32,22 @@
         "bounced": 1
       },
       "runs": [
+        {
+          "id": 1579,
+          "started_at": "[redacted]T00:52:40+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 1578,
           "started_at": "[redacted]T23:42:54+00:00",
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 337.0,
-          "google_429": 0
-        },
-        {
-          "id": 1539,
-          "started_at": "[redacted]T17:22:38+00:00",
-          "finished_at": "[redacted]T17:30:50+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 121,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 492.0,
           "google_429": 0
         }
       ],
@@ -4035,17 +4035,17 @@
         {
           "id": 84,
           "started_at": "[redacted]T00:17:40+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T00:29:50+00:00",
+          "status": "ok",
           "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
+          "ingested": 6,
+          "scanned": 16,
+          "applied": 2,
+          "queued": 1393,
           "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
+          "replies": 1,
+          "bounces": 1,
+          "duration_sec": 730.0,
           "google_429": 0
         },
         {
