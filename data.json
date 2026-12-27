@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T12:05:27+00:00",
+  "updated_at": "[redacted]T12:40:08+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 280,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T11:57:40+00:00",
+        "last_cycle_at": "[redacted]T12:32:40+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1594,
-          "started_at": "[redacted]T11:57:40+00:00",
+          "id": 1595,
+          "started_at": "[redacted]T12:32:40+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1594,
+          "started_at": "[redacted]T11:57:40+00:00",
+          "finished_at": "[redacted]T12:05:46+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 1,
+          "scanned": 121,
+          "applied": 0,
+          "queued": 288,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 486.0,
           "google_429": 0
         },
         {
@@ -655,22 +671,6 @@
           "bounces": 0,
           "duration_sec": 331.0,
           "google_429": 0
-        },
-        {
-          "id": 1555,
-          "started_at": "[redacted]T09:42:38+00:00",
-          "finished_at": "[redacted]T09:47:25+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 121,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 287.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -929,7 +929,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T12:28:03",
           "first_seen_at": "[redacted]T12:27:58",
-          "age_days": 107,
+          "age_days": 108,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2853,7 +2853,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T12:28:03",
           "first_seen_at": "[redacted]T12:27:58",
-          "age_days": 107,
+          "age_days": 108,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5589,7 +5589,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T12:30:06",
           "first_seen_at": "[redacted]T12:30:00",
-          "age_days": 95,
+          "age_days": 96,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6471,7 +6471,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:28:47",
-          "age_days": 119,
+          "age_days": 120,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7593,7 +7593,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T12:30:06",
           "first_seen_at": "[redacted]T12:30:00",
-          "age_days": 95,
+          "age_days": 96,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7686,7 +7686,7 @@
           "title": "Senior Software Engineer, Front End / Full Stack",
           "sent_at": "[redacted]T15:30:59",
           "last_activity": "[redacted]T12:17:55",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
@@ -7696,7 +7696,7 @@
           "title": "SAP ABAP Developer",
           "sent_at": "[redacted]T15:29:23",
           "last_activity": "[redacted]T12:17:51",
-          "waiting_days": 6,
+          "waiting_days": 7,
           "replies": 0,
           "followups": 2
         },
