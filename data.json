@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T11:15:14+00:00",
+  "updated_at": "[redacted]T11:36:56+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 281,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T10:51:14+00:00",
+        "last_cycle_at": "[redacted]T11:17:56+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1616,
-          "started_at": "[redacted]T10:51:14+00:00",
+          "id": 1617,
+          "started_at": "[redacted]T11:17:56+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1616,
+          "started_at": "[redacted]T10:51:14+00:00",
+          "finished_at": "[redacted]T11:17:18+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 30,
+          "applied": 0,
+          "queued": 288,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 1564.0,
           "google_429": 0
         },
         {
@@ -655,22 +671,6 @@
           "bounces": 0,
           "duration_sec": 875.0,
           "google_429": 0
-        },
-        {
-          "id": 1577,
-          "started_at": "[redacted]T23:07:45+00:00",
-          "finished_at": "[redacted]T23:17:36+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 120,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 591.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -749,7 +749,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:30:49",
           "first_seen_at": "[redacted]T11:30:43",
-          "age_days": 96,
+          "age_days": 97,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2673,7 +2673,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:30:49",
           "first_seen_at": "[redacted]T11:30:43",
-          "age_days": 96,
+          "age_days": 97,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3636,7 +3636,7 @@
           "title": "Senior Informatica PowerCenter Migration Engineer",
           "sent_at": "[redacted]T06:21:23",
           "last_activity": "[redacted]T11:23:56",
-          "waiting_days": 90,
+          "waiting_days": 91,
           "replies": 0,
           "followups": 2
         },
@@ -4026,8 +4026,8 @@
       },
       "mail": {
         "threads": 198,
-        "waiting": 37,
-        "followup_due": 130,
+        "waiting": 30,
+        "followup_due": 137,
         "replied": 21,
         "bounced": 10
       },
@@ -5409,7 +5409,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:25:57",
           "first_seen_at": "[redacted]T11:25:50",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7413,7 +7413,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:25:57",
           "first_seen_at": "[redacted]T11:25:50",
-          "age_days": 86,
+          "age_days": 87,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7680,6 +7680,76 @@
         }
       ],
       "threads": [
+        {
+          "status": "follow-up-due",
+          "company": "Logz.io",
+          "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
+          "sent_at": "[redacted]T15:58:52",
+          "last_activity": "[redacted]T11:20:45",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "BeOne",
+          "title": "SAP Consultant \u2013 Solution Manager (m/f/d)",
+          "sent_at": "[redacted]T04:16:40",
+          "last_activity": "[redacted]T11:20:41",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "BV Teck",
+          "title": "Senior SAP Technical Developer",
+          "sent_at": "[redacted]T04:16:26",
+          "last_activity": "[redacted]T11:20:37",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Unknown",
+          "title": "Sustainability Consultant (SAP, OCDEA) - Remote",
+          "sent_at": "[redacted]T04:16:12",
+          "last_activity": "[redacted]T11:20:33",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "IT Resonance Private Limited",
+          "title": "SAP BW on HANA developer with hands-on AMDP",
+          "sent_at": "[redacted]T04:16:06",
+          "last_activity": "[redacted]T11:20:30",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "CloudLabs Inc",
+          "title": "Senior Senior SAP FICO Consultant",
+          "sent_at": "[redacted]T04:15:59",
+          "last_activity": "[redacted]T11:20:26",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 2
+        },
+        {
+          "status": "follow-up-due",
+          "company": "hsag Heidelberger Services AG",
+          "title": "(Junior / Senior) SAP IS-U Berater / Consultant (w/m/d) Energiewirtschaft \u2013 Remote / Deutschland / Neuseeland",
+          "sent_at": "[redacted]T04:15:45",
+          "last_activity": "[redacted]T11:20:19",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 2
+        },
         {
           "status": "follow-up-due",
           "company": "Grove Collaborative",
@@ -8007,76 +8077,6 @@
           "sent_at": "[redacted]T16:25:16",
           "last_activity": "[redacted]T20:37:06",
           "waiting_days": 26,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Unknown",
-          "title": "QA Engineer",
-          "sent_at": "[redacted]T14:42:18",
-          "last_activity": "[redacted]T20:37:02",
-          "waiting_days": 26,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Magnet",
-          "title": "Commercial/ Sourcing SAP Sourcing Architect",
-          "sent_at": "[redacted]T14:18:00",
-          "last_activity": "[redacted]T20:36:58",
-          "waiting_days": 26,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "HICRON",
-          "title": "QA Engineer (k/m/n)",
-          "sent_at": "[redacted]T10:53:50",
-          "last_activity": "[redacted]T20:36:55",
-          "waiting_days": 26,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Unknown",
-          "title": "Senior QA Automation Engineer / AccelQ",
-          "sent_at": "[redacted]T11:42:30",
-          "last_activity": "[redacted]T20:36:51",
-          "waiting_days": 26,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Guidehouse",
-          "title": "QA Automation Engineer",
-          "sent_at": "[redacted]T03:30:33",
-          "last_activity": "[redacted]T20:36:47",
-          "waiting_days": 26,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "CareerBoard",
-          "title": "QA Lead Engineer",
-          "sent_at": "[redacted]T18:38:43",
-          "last_activity": "[redacted]T20:36:43",
-          "waiting_days": 26,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "BALUSEN TECHNOLOGIES",
-          "title": "QA Automation Engineer",
-          "sent_at": "[redacted]T07:36:59",
-          "last_activity": "[redacted]T08:46:01",
-          "waiting_days": 37,
           "replies": 0,
           "followups": 2
         }
