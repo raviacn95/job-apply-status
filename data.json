@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T13:12:08+00:00",
+  "updated_at": "[redacted]T13:46:35+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 281,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T13:02:41+00:00",
+        "last_cycle_at": "[redacted]T13:37:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1620,
-          "started_at": "[redacted]T13:02:41+00:00",
+          "id": 1621,
+          "started_at": "[redacted]T13:37:39+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1620,
+          "started_at": "[redacted]T13:02:41+00:00",
+          "finished_at": "[redacted]T13:12:35+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 120,
+          "applied": 0,
+          "queued": 288,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 594.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 269.0,
-          "google_429": 0
-        },
-        {
-          "id": 1581,
-          "started_at": "[redacted]T02:02:39+00:00",
-          "finished_at": "[redacted]T02:08:02+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 120,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 323.0,
           "google_429": 0
         }
       ],
@@ -1911,7 +1911,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:44:34",
-          "age_days": 27,
+          "age_days": 28,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2331,7 +2331,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:37:22",
-          "age_days": 62,
+          "age_days": 63,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4013,20 +4013,20 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1740,
+        "jobs": 1741,
         "matched": 1543,
-        "applied": 197,
-        "applied_this_week": 2,
+        "applied": 198,
+        "applied_this_week": 3,
         "desk": 1543,
         "hidden_other_track": 2,
-        "daily_remaining": 50,
+        "daily_remaining": 49,
         "daily_limit": 50,
         "last_cycle_at": "[redacted]T20:11:34+00:00",
-        "last_apply_at": "[redacted]T00:21:28"
+        "last_apply_at": "[redacted]T13:42:05"
       },
       "mail": {
-        "threads": 198,
-        "waiting": 30,
+        "threads": 199,
+        "waiting": 31,
         "followup_due": 137,
         "replied": 21,
         "bounced": 10
@@ -4675,6 +4675,26 @@
       ],
       "applied_jobs": [
         {
+          "id": 1832,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 28.0,
+          "company": "AgileLancer Infotech",
+          "title": "Playwright QA Automation Engineer",
+          "location": "PB, IN",
+          "source": "harvest_remote",
+          "url": "https://in.indeed.com/viewjob?jk=090a22779a046496",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T13:42:05",
+          "first_seen_at": "[redacted]T13:41:58",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 1827,
           "status": "applied",
           "track": "automation",
@@ -5509,7 +5529,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T13:35:01",
           "first_seen_at": "[redacted]T13:34:45",
-          "age_days": 90,
+          "age_days": 91,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5653,26 +5673,6 @@
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 1195,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 39.5,
-          "company": "Grove Collaborative",
-          "title": "Senior Software Engineer, Front End / Full Stack",
-          "location": "USA",
-          "source": "jobicy",
-          "url": "https://jobicy.com/jobs/153047-senior-software-engineer-front-end-full-stack",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T15:30:59",
-          "first_seen_at": "[redacted]T15:27:59",
-          "age_days": 98,
-          "ctc": "149.4\u2013178.4 LPA",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "desk_jobs": [
@@ -5691,7 +5691,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:35:12",
-          "age_days": 118,
+          "age_days": 119,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5711,7 +5711,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:34:19",
-          "age_days": 120,
+          "age_days": 121,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5791,7 +5791,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:35:20",
-          "age_days": 118,
+          "age_days": 119,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5811,7 +5811,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:35:13",
-          "age_days": 118,
+          "age_days": 119,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6231,7 +6231,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:34:39",
-          "age_days": 120,
+          "age_days": 121,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6591,7 +6591,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:34:37",
-          "age_days": 120,
+          "age_days": 121,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6651,7 +6651,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T13:35:32",
-          "age_days": 120,
+          "age_days": 121,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6678,6 +6678,26 @@
         }
       ],
       "jobs": [
+        {
+          "id": 1832,
+          "status": "applied",
+          "track": "automation",
+          "track_label": "Tosca / SAP / Playwright Automation",
+          "score": 28.0,
+          "company": "AgileLancer Infotech",
+          "title": "Playwright QA Automation Engineer",
+          "location": "PB, IN",
+          "source": "harvest_remote",
+          "url": "https://in.indeed.com/viewjob?jk=090a22779a046496",
+          "channel": "email",
+          "applied_via": "email",
+          "applied_at": "[redacted]T13:42:05",
+          "first_seen_at": "[redacted]T13:41:58",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
         {
           "id": 1827,
           "status": "applied",
@@ -7513,7 +7533,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T13:35:01",
           "first_seen_at": "[redacted]T13:34:45",
-          "age_days": 90,
+          "age_days": 91,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7655,26 +7675,6 @@
           "first_seen_at": "[redacted]T21:02:44",
           "age_days": 109,
           "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
-        },
-        {
-          "id": 1195,
-          "status": "applied",
-          "track": "automation",
-          "track_label": "Tosca / SAP / Playwright Automation",
-          "score": 39.5,
-          "company": "Grove Collaborative",
-          "title": "Senior Software Engineer, Front End / Full Stack",
-          "location": "USA",
-          "source": "jobicy",
-          "url": "https://jobicy.com/jobs/153047-senior-software-engineer-front-end-full-stack",
-          "channel": "email",
-          "applied_via": "email",
-          "applied_at": "[redacted]T15:30:59",
-          "first_seen_at": "[redacted]T15:27:59",
-          "age_days": 98,
-          "ctc": "149.4\u2013178.4 LPA",
           "outcome": "",
           "on_track": true
         }
