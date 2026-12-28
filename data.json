@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T11:36:56+00:00",
+  "updated_at": "[redacted]T12:15:03+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 281,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T11:17:56+00:00",
+        "last_cycle_at": "[redacted]T11:54:19+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1617,
-          "started_at": "[redacted]T11:17:56+00:00",
+          "id": 1618,
+          "started_at": "[redacted]T11:54:19+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1617,
+          "started_at": "[redacted]T11:17:56+00:00",
+          "finished_at": "[redacted]T11:37:53+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 75,
+          "applied": 0,
+          "queued": 288,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 1197.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 259.0,
-          "google_429": 0
-        },
-        {
-          "id": 1578,
-          "started_at": "[redacted]T23:42:54+00:00",
-          "finished_at": "[redacted]T23:57:29+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 120,
-          "applied": 0,
-          "queued": 287,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 875.0,
           "google_429": 0
         }
       ],
@@ -3626,7 +3626,7 @@
           "title": "Teradata Database Administrator (DBA)",
           "sent_at": "[redacted]T11:30:49",
           "last_activity": "[redacted]T11:57:24",
-          "waiting_days": 90,
+          "waiting_days": 91,
           "replies": 0,
           "followups": 2
         },
@@ -5189,7 +5189,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:42:30",
           "first_seen_at": "[redacted]T11:42:24",
-          "age_days": 62,
+          "age_days": 63,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7193,7 +7193,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T11:42:30",
           "first_seen_at": "[redacted]T11:42:24",
-          "age_days": 62,
+          "age_days": 63,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7776,7 +7776,7 @@
           "title": "Web Automation Test Engineer",
           "sent_at": "[redacted]T15:28:59",
           "last_activity": "[redacted]T11:52:33",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7796,7 +7796,7 @@
           "title": "SAP Security Lead Consultant",
           "sent_at": "[redacted]T15:28:43",
           "last_activity": "[redacted]T11:52:15",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7806,7 +7806,7 @@
           "title": "Senior Consultant ServiceNow ITOM / CMDB",
           "sent_at": "[redacted]T04:18:35",
           "last_activity": "[redacted]T11:52:09",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7816,7 +7816,7 @@
           "title": "Call Center Agent (m/w/d) Vodafone Glasfaser Onboarding",
           "sent_at": "[redacted]T04:18:28",
           "last_activity": "[redacted]T11:52:03",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
@@ -7826,7 +7826,7 @@
           "title": "Lead Consultant in Data Privacy",
           "sent_at": "[redacted]T04:18:21",
           "last_activity": "[redacted]T11:51:57",
-          "waiting_days": 7,
+          "waiting_days": 8,
           "replies": 0,
           "followups": 2
         },
