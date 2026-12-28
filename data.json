@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T21:47:25+00:00",
+  "updated_at": "[redacted]T22:37:59+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -13,11 +13,11 @@
         "Teradata DBA"
       ],
       "stats": {
-        "jobs": 351,
-        "matched": 305,
+        "jobs": 352,
+        "matched": 306,
         "applied": 46,
         "applied_this_week": 0,
-        "desk": 305,
+        "desk": 306,
         "hidden_other_track": 282,
         "daily_remaining": 50,
         "daily_limit": 50,
@@ -35,17 +35,17 @@
         {
           "id": 1632,
           "started_at": "[redacted]T21:24:07+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T21:49:21+00:00",
+          "status": "ok",
           "live": true,
-          "ingested": 0,
-          "scanned": 0,
+          "ingested": 1,
+          "scanned": 17,
           "applied": 0,
-          "queued": 0,
+          "queued": 288,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 1514.0,
           "google_429": 0
         },
         {
@@ -729,7 +729,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 89,
+          "age_days": 90,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1777,6 +1777,26 @@
           "on_track": true
         },
         {
+          "id": 833,
+          "status": "matched",
+          "track": "teradata_dba",
+          "track_label": "Teradata DBA",
+          "score": 28.0,
+          "company": "SAIC",
+          "title": "Spatial ETL and Database Developer",
+          "location": "TN, US",
+          "source": "harvest_teradata",
+          "url": "https://www.indeed.com/viewjob?jk=b057d3e78dadd861",
+          "channel": "apply desk",
+          "applied_via": "",
+          "applied_at": "",
+          "first_seen_at": "[redacted]T22:23:29",
+          "age_days": 0,
+          "ctc": "unlisted",
+          "outcome": "",
+          "on_track": true
+        },
+        {
           "id": 775,
           "status": "matched",
           "track": "teradata_dba",
@@ -1851,7 +1871,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:35:36",
-          "age_days": 25,
+          "age_days": 26,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2575,26 +2595,6 @@
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
-        },
-        {
-          "id": 521,
-          "status": "matched",
-          "track": "teradata_dba",
-          "track_label": "Teradata DBA",
-          "score": 28.0,
-          "company": "The Argyle Network",
-          "title": "ETL Data Test Analyst - Banking",
-          "location": "Sydney, NSW, AU",
-          "source": "harvest_teradata",
-          "url": "https://au.indeed.com/viewjob?jk=1f6c0d1a18e1eec6",
-          "channel": "apply desk",
-          "applied_via": "",
-          "applied_at": "",
-          "first_seen_at": "[redacted]T21:36:31",
-          "age_days": 74,
-          "ctc": "unlisted",
-          "outcome": "",
-          "on_track": true
         }
       ],
       "jobs": [
@@ -2653,7 +2653,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 89,
+          "age_days": 90,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3976,7 +3976,7 @@
           "title": "Team Manager Data Warehouse",
           "sent_at": "[redacted]T22:34:59",
           "last_activity": "[redacted]T12:27:19",
-          "waiting_days": 89,
+          "waiting_days": 90,
           "replies": 1,
           "followups": 0
         },
@@ -4013,15 +4013,15 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1742,
-        "matched": 1544,
+        "jobs": 1745,
+        "matched": 1547,
         "applied": 198,
         "applied_this_week": 3,
-        "desk": 1544,
+        "desk": 1547,
         "hidden_other_track": 2,
         "daily_remaining": 49,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T20:11:34+00:00",
+        "last_cycle_at": "[redacted]T22:22:41+00:00",
         "last_apply_at": "[redacted]T13:42:05"
       },
       "mail": {
@@ -4032,6 +4032,22 @@
         "bounced": 10
       },
       "runs": [
+        {
+          "id": 90,
+          "started_at": "[redacted]T22:22:41+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 89,
           "started_at": "[redacted]T20:11:34+00:00",
@@ -4643,22 +4659,6 @@
         {
           "id": 51,
           "started_at": "[redacted]T10:49:11+00:00",
-          "finished_at": "[redacted]T20:29:55+00:00",
-          "status": "error",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 50,
-          "started_at": "[redacted]T10:42:27+00:00",
           "finished_at": "[redacted]T20:29:55+00:00",
           "status": "error",
           "live": true,
@@ -5751,7 +5751,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:25:52",
-          "age_days": 6,
+          "age_days": 7,
           "ctc": "129.5 LPA",
           "outcome": "",
           "on_track": true
