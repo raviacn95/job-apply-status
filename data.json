@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T16:27:12+00:00",
+  "updated_at": "[redacted]T17:01:44+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 284,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T16:22:40+00:00",
+        "last_cycle_at": "[redacted]T16:57:38+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1668,
-          "started_at": "[redacted]T16:22:40+00:00",
+          "id": 1669,
+          "started_at": "[redacted]T16:57:38+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1668,
+          "started_at": "[redacted]T16:22:40+00:00",
+          "finished_at": "[redacted]T16:27:21+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 128,
+          "applied": 0,
+          "queued": 291,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 281.0,
           "google_429": 0
         },
         {
@@ -655,22 +671,6 @@
           "bounces": 0,
           "duration_sec": 457.0,
           "google_429": 0
-        },
-        {
-          "id": 1629,
-          "started_at": "[redacted]T19:34:00+00:00",
-          "finished_at": "[redacted]T19:57:10+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 31,
-          "applied": 0,
-          "queued": 288,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 1390.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -949,7 +949,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:38:45",
           "first_seen_at": "[redacted]T16:41:45",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -969,7 +969,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:47:03",
           "first_seen_at": "[redacted]T16:41:35",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -989,7 +989,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:45",
           "first_seen_at": "[redacted]T16:37:51",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1009,7 +1009,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:39",
           "first_seen_at": "[redacted]T16:37:51",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1029,7 +1029,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:32",
           "first_seen_at": "[redacted]T16:37:44",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1049,7 +1049,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:26",
           "first_seen_at": "[redacted]T16:37:44",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1069,7 +1069,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:41:39",
           "first_seen_at": "[redacted]T16:41:35",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1089,7 +1089,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:41:32",
           "first_seen_at": "[redacted]T16:41:29",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1109,7 +1109,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:41:26",
           "first_seen_at": "[redacted]T16:41:22",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1129,7 +1129,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:35",
           "first_seen_at": "[redacted]T16:38:31",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1149,7 +1149,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:28",
           "first_seen_at": "[redacted]T16:38:25",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1169,7 +1169,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:22",
           "first_seen_at": "[redacted]T16:38:18",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1189,7 +1189,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:14",
           "first_seen_at": "[redacted]T16:38:10",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1209,7 +1209,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:08",
           "first_seen_at": "[redacted]T16:38:04",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1229,7 +1229,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:01",
           "first_seen_at": "[redacted]T16:37:57",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1249,7 +1249,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:55",
           "first_seen_at": "[redacted]T16:37:51",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1269,7 +1269,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:48",
           "first_seen_at": "[redacted]T16:37:44",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1289,7 +1289,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:41",
           "first_seen_at": "[redacted]T16:37:37",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1309,7 +1309,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:34",
           "first_seen_at": "[redacted]T16:37:29",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2491,7 +2491,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T16:35:47",
-          "age_days": 68,
+          "age_days": 69,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2873,7 +2873,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T08:38:45",
           "first_seen_at": "[redacted]T16:41:45",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2893,7 +2893,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:47:03",
           "first_seen_at": "[redacted]T16:41:35",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2913,7 +2913,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:45",
           "first_seen_at": "[redacted]T16:37:51",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2933,7 +2933,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:39",
           "first_seen_at": "[redacted]T16:37:51",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2953,7 +2953,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:32",
           "first_seen_at": "[redacted]T16:37:44",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2973,7 +2973,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:46:26",
           "first_seen_at": "[redacted]T16:37:44",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2993,7 +2993,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:41:39",
           "first_seen_at": "[redacted]T16:41:35",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3013,7 +3013,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:41:32",
           "first_seen_at": "[redacted]T16:41:29",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3033,7 +3033,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:41:26",
           "first_seen_at": "[redacted]T16:41:22",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3053,7 +3053,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:35",
           "first_seen_at": "[redacted]T16:38:31",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3073,7 +3073,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:28",
           "first_seen_at": "[redacted]T16:38:25",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3093,7 +3093,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:22",
           "first_seen_at": "[redacted]T16:38:18",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3113,7 +3113,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:14",
           "first_seen_at": "[redacted]T16:38:10",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3133,7 +3133,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:08",
           "first_seen_at": "[redacted]T16:38:04",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3153,7 +3153,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:38:01",
           "first_seen_at": "[redacted]T16:37:57",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3173,7 +3173,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:55",
           "first_seen_at": "[redacted]T16:37:51",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3193,7 +3193,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:48",
           "first_seen_at": "[redacted]T16:37:44",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3213,7 +3213,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:41",
           "first_seen_at": "[redacted]T16:37:37",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3233,7 +3233,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:37:34",
           "first_seen_at": "[redacted]T16:37:29",
-          "age_days": 116,
+          "age_days": 117,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4026,8 +4026,8 @@
       },
       "mail": {
         "threads": 199,
-        "waiting": 9,
-        "followup_due": 159,
+        "waiting": 1,
+        "followup_due": 167,
         "replied": 21,
         "bounced": 10
       },
@@ -5649,7 +5649,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:32:07",
           "first_seen_at": "[redacted]T16:32:02",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7653,7 +7653,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T16:32:07",
           "first_seen_at": "[redacted]T16:32:02",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7680,6 +7680,86 @@
         }
       ],
       "threads": [
+        {
+          "status": "follow-up-due",
+          "company": "Codestone Group Ltd",
+          "title": "Senior SAP SAC Consultant \u2013 Contractor",
+          "sent_at": "[redacted]T04:13:03",
+          "last_activity": "[redacted]T16:28:50",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Avvaneo GmbH",
+          "title": "Junior SAP-Consultant (m/w/d) im KI-Umfeld",
+          "sent_at": "[redacted]T04:13:09",
+          "last_activity": "[redacted]T16:28:41",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
+        {
+          "status": "follow-up-due",
+          "company": "RHONDOS",
+          "title": "Software Engineer, SAP ABAP Development (m/f/d)",
+          "sent_at": "[redacted]T04:13:16",
+          "last_activity": "[redacted]T16:28:35",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Enfycon India Pvt Ltd",
+          "title": "Senior SAP SD Consultant",
+          "sent_at": "[redacted]T04:13:23",
+          "last_activity": "[redacted]T16:28:30",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
+        {
+          "status": "follow-up-due",
+          "company": "TWO95 International, Inc",
+          "title": "Integration Developer - SAP & Informatica MDM | Remote(India) | Contract",
+          "sent_at": "[redacted]T04:13:30",
+          "last_activity": "[redacted]T16:28:25",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
+        {
+          "status": "follow-up-due",
+          "company": "FalconSmartIT",
+          "title": "SAP Finance Architect",
+          "sent_at": "[redacted]T04:13:38",
+          "last_activity": "[redacted]T16:28:19",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
+        {
+          "status": "follow-up-due",
+          "company": "BV Teck",
+          "title": "SAP Fiori Consultant",
+          "sent_at": "[redacted]T04:13:45",
+          "last_activity": "[redacted]T16:28:15",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
+        {
+          "status": "follow-up-due",
+          "company": "Hydro",
+          "title": "SAP FICO Consultant",
+          "sent_at": "[redacted]T04:13:51",
+          "last_activity": "[redacted]T16:28:10",
+          "waiting_days": 3,
+          "replies": 0,
+          "followups": 1
+        },
         {
           "status": "follow-up-due",
           "company": "Unknown",
@@ -7997,86 +8077,6 @@
           "sent_at": "[redacted]T15:28:59",
           "last_activity": "[redacted]T11:52:33",
           "waiting_days": 10,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "US IT Jobs & C2C/W2/Full-Time/IT Client/Vendor Empanelment/ Staffing Vendor Oppo",
-          "title": "IntegrationArchitect #SolutionArchitect #ApplicationIntegration #EnterpriseArchitecture",
-          "sent_at": "[redacted]T15:28:49",
-          "last_activity": "[redacted]T11:52:22",
-          "waiting_days": 13,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "LinkedIn post",
-          "title": "SAP Security Lead Consultant",
-          "sent_at": "[redacted]T15:28:43",
-          "last_activity": "[redacted]T11:52:15",
-          "waiting_days": 10,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "teamative",
-          "title": "Senior Consultant ServiceNow ITOM / CMDB",
-          "sent_at": "[redacted]T04:18:35",
-          "last_activity": "[redacted]T11:52:09",
-          "waiting_days": 10,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Foundever",
-          "title": "Call Center Agent (m/w/d) Vodafone Glasfaser Onboarding",
-          "sent_at": "[redacted]T04:18:28",
-          "last_activity": "[redacted]T11:52:03",
-          "waiting_days": 10,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "EPI-USE",
-          "title": "Lead Consultant in Data Privacy",
-          "sent_at": "[redacted]T04:18:21",
-          "last_activity": "[redacted]T11:51:57",
-          "waiting_days": 10,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Flex",
-          "title": "Senior Software Development Engineer in Test (SDET)",
-          "sent_at": "[redacted]T19:09:28",
-          "last_activity": "[redacted]T07:22:04",
-          "waiting_days": 14,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "Astronomer",
-          "title": "Senior Software Engineer, Platform",
-          "sent_at": "[redacted]T19:09:22",
-          "last_activity": "[redacted]T07:22:00",
-          "waiting_days": 14,
-          "replies": 0,
-          "followups": 2
-        },
-        {
-          "status": "follow-up-due",
-          "company": "TriDevSofts",
-          "title": "Playwright Automation Test Lead",
-          "sent_at": "[redacted]T19:23:23",
-          "last_activity": "[redacted]T07:21:53",
-          "waiting_days": 14,
           "replies": 0,
           "followups": 2
         }
