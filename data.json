@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T17:01:44+00:00",
+  "updated_at": "[redacted]T17:36:45+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 284,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T16:57:38+00:00",
+        "last_cycle_at": "[redacted]T17:32:38+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1669,
-          "started_at": "[redacted]T16:57:38+00:00",
+          "id": 1670,
+          "started_at": "[redacted]T17:32:38+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1669,
+          "started_at": "[redacted]T16:57:38+00:00",
+          "finished_at": "[redacted]T17:01:52+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 128,
+          "applied": 0,
+          "queued": 291,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 254.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 508.0,
-          "google_429": 0
-        },
-        {
-          "id": 1630,
-          "started_at": "[redacted]T20:02:39+00:00",
-          "finished_at": "[redacted]T20:10:16+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 1,
-          "scanned": 128,
-          "applied": 0,
-          "queued": 288,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 457.0,
           "google_429": 0
         }
       ],
@@ -1751,7 +1751,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T17:31:44",
-          "age_days": 21,
+          "age_days": 22,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2331,7 +2331,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T17:26:07",
-          "age_days": 61,
+          "age_days": 62,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2351,7 +2351,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T17:26:05",
-          "age_days": 61,
+          "age_days": 62,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3656,7 +3656,7 @@
           "title": "ETL Developer",
           "sent_at": "[redacted]T05:23:29",
           "last_activity": "[redacted]T17:06:49",
-          "waiting_days": 97,
+          "waiting_days": 98,
           "replies": 0,
           "followups": 2
         },
