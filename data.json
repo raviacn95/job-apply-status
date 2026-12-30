@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T19:56:52+00:00",
+  "updated_at": "[redacted]T23:08:00+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1673,
           "started_at": "[redacted]T19:18:36+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T19:57:29+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 48,
           "applied": 0,
-          "queued": 0,
+          "queued": 291,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 2333.0,
           "google_429": 0
         },
         {
@@ -709,7 +709,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:25:30",
           "first_seen_at": "[redacted]T21:25:25",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -729,7 +729,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 91,
+          "age_days": 92,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -789,7 +789,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:08:37",
           "first_seen_at": "[redacted]T20:01:41",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -809,7 +809,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:01:38",
           "first_seen_at": "[redacted]T20:01:33",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1791,7 +1791,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:14:10",
-          "age_days": 0,
+          "age_days": 1,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1811,7 +1811,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:14:10",
-          "age_days": 0,
+          "age_days": 1,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1831,7 +1831,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:23:29",
-          "age_days": 1,
+          "age_days": 2,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1891,7 +1891,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T20:36:13",
-          "age_days": 19,
+          "age_days": 20,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1911,7 +1911,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:35:36",
-          "age_days": 27,
+          "age_days": 28,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2031,7 +2031,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:59:32",
-          "age_days": 40,
+          "age_days": 41,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2271,7 +2271,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:38:45",
-          "age_days": 56,
+          "age_days": 57,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2371,7 +2371,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T21:35:43",
-          "age_days": 64,
+          "age_days": 65,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2411,7 +2411,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T20:35:19",
-          "age_days": 67,
+          "age_days": 68,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2591,7 +2591,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T21:35:29",
-          "age_days": 74,
+          "age_days": 75,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2633,7 +2633,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:25:30",
           "first_seen_at": "[redacted]T21:25:25",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2653,7 +2653,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:34:59",
           "first_seen_at": "[redacted]T22:34:54",
-          "age_days": 91,
+          "age_days": 92,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2713,7 +2713,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:08:37",
           "first_seen_at": "[redacted]T20:01:41",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2733,7 +2733,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:01:38",
           "first_seen_at": "[redacted]T20:01:33",
-          "age_days": 100,
+          "age_days": 101,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3606,7 +3606,7 @@
           "title": "ETL (Extract Transform Load) Developer - Classified",
           "sent_at": "[redacted]T18:30:14",
           "last_activity": "[redacted]T21:08:38",
-          "waiting_days": 68,
+          "waiting_days": 69,
           "replies": 0,
           "followups": 2
         },
@@ -3696,7 +3696,7 @@
           "title": "Staff Software Engineer, Data Warehouse Foundation",
           "sent_at": "[redacted]T16:47:03",
           "last_activity": "[redacted]T21:04:14",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3706,7 +3706,7 @@
           "title": "Enterprise Data Warehouse (EDW) ETL/Data Engineer",
           "sent_at": "[redacted]T16:46:45",
           "last_activity": "[redacted]T21:04:10",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3716,7 +3716,7 @@
           "title": "Data Warehouse Integration Engineer",
           "sent_at": "[redacted]T16:46:39",
           "last_activity": "[redacted]T21:04:07",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3726,7 +3726,7 @@
           "title": "Hadoop Administrator / MAPR - Admin",
           "sent_at": "[redacted]T16:46:32",
           "last_activity": "[redacted]T21:04:03",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3736,7 +3736,7 @@
           "title": "Data Engineer / Senior Data Engineer (B)",
           "sent_at": "[redacted]T16:46:26",
           "last_activity": "[redacted]T21:04:00",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3746,7 +3746,7 @@
           "title": "Sr. Data Engineer",
           "sent_at": "[redacted]T16:41:39",
           "last_activity": "[redacted]T21:03:56",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3756,7 +3756,7 @@
           "title": "Remote BI ETL Consultant",
           "sent_at": "[redacted]T16:41:26",
           "last_activity": "[redacted]T20:29:09",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3766,7 +3766,7 @@
           "title": "Informatica Engineer",
           "sent_at": "[redacted]T16:38:28",
           "last_activity": "[redacted]T20:29:05",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3776,7 +3776,7 @@
           "title": "BigData/Hadoop Administrator",
           "sent_at": "[redacted]T16:38:22",
           "last_activity": "[redacted]T20:29:02",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3786,7 +3786,7 @@
           "title": "Lead/Sr. ETL Engineer",
           "sent_at": "[redacted]T16:38:14",
           "last_activity": "[redacted]T20:28:58",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3796,7 +3796,7 @@
           "title": "Informatica Developer",
           "sent_at": "[redacted]T16:38:08",
           "last_activity": "[redacted]T20:28:55",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3806,7 +3806,7 @@
           "title": "Hadoop Administrator / Big Data Platform Engineer",
           "sent_at": "[redacted]T16:38:01",
           "last_activity": "[redacted]T20:28:50",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3816,7 +3816,7 @@
           "title": "Integration Developer - SAP & Informatica MDM | Remote(India) | Contract",
           "sent_at": "[redacted]T16:37:41",
           "last_activity": "[redacted]T20:28:47",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3826,7 +3826,7 @@
           "title": "Teradata DBA",
           "sent_at": "[redacted]T16:37:34",
           "last_activity": "[redacted]T20:28:43",
-          "waiting_days": 110,
+          "waiting_days": 111,
           "replies": 0,
           "followups": 2
         },
@@ -3976,7 +3976,7 @@
           "title": "Team Manager Data Warehouse",
           "sent_at": "[redacted]T22:34:59",
           "last_activity": "[redacted]T12:27:19",
-          "waiting_days": 91,
+          "waiting_days": 92,
           "replies": 1,
           "followups": 0
         },
@@ -3986,7 +3986,7 @@
           "title": "Senior Informatica MDM Cloud Developer - India Remote",
           "sent_at": "[redacted]T14:31:09",
           "last_activity": "[redacted]T15:13:38",
-          "waiting_days": 100,
+          "waiting_days": 101,
           "replies": 1,
           "followups": 2
         },
@@ -3996,7 +3996,7 @@
           "title": "Sr Test Engineer -ETL",
           "sent_at": "[redacted]T20:08:37",
           "last_activity": "[redacted]T20:12:04",
-          "waiting_days": 100,
+          "waiting_days": 101,
           "replies": 1,
           "followups": 0
         }
@@ -4013,15 +4013,15 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1750,
-        "matched": 1552,
+        "jobs": 1751,
+        "matched": 1553,
         "applied": 198,
         "applied_this_week": 3,
-        "desk": 1552,
+        "desk": 1553,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T15:47:38+00:00",
+        "last_cycle_at": "[redacted]T22:52:57+00:00",
         "last_apply_at": "[redacted]T13:42:05"
       },
       "mail": {
@@ -4032,6 +4032,54 @@
         "bounced": 10
       },
       "runs": [
+        {
+          "id": 97,
+          "started_at": "[redacted]T22:52:57+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 96,
+          "started_at": "[redacted]T22:14:52+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 95,
+          "started_at": "[redacted]T20:32:46+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 94,
           "started_at": "[redacted]T15:47:38+00:00",
@@ -4623,54 +4671,6 @@
           "bounces": 0,
           "duration_sec": 256.0,
           "google_429": 10
-        },
-        {
-          "id": 57,
-          "started_at": "[redacted]T16:25:27+00:00",
-          "finished_at": "[redacted]T16:28:37+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 612,
-          "errors": 0,
-          "replies": 7,
-          "bounces": 0,
-          "duration_sec": 190.0,
-          "google_429": 0
-        },
-        {
-          "id": 56,
-          "started_at": "[redacted]T16:11:27+00:00",
-          "finished_at": "[redacted]T20:29:55+00:00",
-          "status": "error",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
-        },
-        {
-          "id": 55,
-          "started_at": "[redacted]T10:00:27+00:00",
-          "finished_at": "[redacted]T20:29:55+00:00",
-          "status": "error",
-          "live": true,
-          "ingested": 0,
-          "scanned": 0,
-          "applied": 0,
-          "queued": 0,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 0.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -4849,7 +4849,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:45:27",
           "first_seen_at": "[redacted]T22:42:51",
-          "age_days": 19,
+          "age_days": 20,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5009,7 +5009,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:30:36",
           "first_seen_at": "[redacted]T21:30:31",
-          "age_days": 28,
+          "age_days": 29,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5029,7 +5029,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:34:13",
           "first_seen_at": "[redacted]T20:32:49",
-          "age_days": 28,
+          "age_days": 29,
           "ctc": "166 LPA",
           "outcome": "",
           "on_track": true
@@ -5049,7 +5049,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:33:55",
           "first_seen_at": "[redacted]T20:32:46",
-          "age_days": 28,
+          "age_days": 29,
           "ctc": "122 LPA",
           "outcome": "",
           "on_track": true
@@ -5349,7 +5349,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:45:50",
           "first_seen_at": "[redacted]T21:45:38",
-          "age_days": 80,
+          "age_days": 81,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5369,7 +5369,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:28:58",
           "first_seen_at": "[redacted]T21:28:52",
-          "age_days": 80,
+          "age_days": 81,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5389,7 +5389,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:54:30",
           "first_seen_at": "[redacted]T20:54:25",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5409,7 +5409,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:32:51",
           "first_seen_at": "[redacted]T20:32:45",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5549,7 +5549,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:43:41",
           "first_seen_at": "[redacted]T20:43:01",
-          "age_days": 93,
+          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5569,7 +5569,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:43:22",
           "first_seen_at": "[redacted]T20:42:48",
-          "age_days": 93,
+          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5669,7 +5669,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:31:10",
           "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5751,7 +5751,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:25:52",
-          "age_days": 8,
+          "age_days": 9,
           "ctc": "129.5 LPA",
           "outcome": "",
           "on_track": true
@@ -6011,7 +6011,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:58:11",
-          "age_days": 0,
+          "age_days": 1,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6091,7 +6091,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "82.2 LPA",
           "outcome": "",
           "on_track": true
@@ -6211,7 +6211,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "69.7 LPA",
           "outcome": "",
           "on_track": true
@@ -6391,7 +6391,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T22:42:52",
-          "age_days": 19,
+          "age_days": 20,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6511,7 +6511,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "111.6 LPA",
           "outcome": "",
           "on_track": true
@@ -6551,7 +6551,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "78.8\u201398.8 LPA",
           "outcome": "",
           "on_track": true
@@ -6631,7 +6631,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T20:42:49",
-          "age_days": 93,
+          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6853,7 +6853,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T22:45:27",
           "first_seen_at": "[redacted]T22:42:51",
-          "age_days": 19,
+          "age_days": 20,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7013,7 +7013,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:30:36",
           "first_seen_at": "[redacted]T21:30:31",
-          "age_days": 28,
+          "age_days": 29,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7033,7 +7033,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:34:13",
           "first_seen_at": "[redacted]T20:32:49",
-          "age_days": 28,
+          "age_days": 29,
           "ctc": "166 LPA",
           "outcome": "",
           "on_track": true
@@ -7053,7 +7053,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:33:55",
           "first_seen_at": "[redacted]T20:32:46",
-          "age_days": 28,
+          "age_days": 29,
           "ctc": "122 LPA",
           "outcome": "",
           "on_track": true
@@ -7353,7 +7353,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:45:50",
           "first_seen_at": "[redacted]T21:45:38",
-          "age_days": 80,
+          "age_days": 81,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7373,7 +7373,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T21:28:58",
           "first_seen_at": "[redacted]T21:28:52",
-          "age_days": 80,
+          "age_days": 81,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7393,7 +7393,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:54:30",
           "first_seen_at": "[redacted]T20:54:25",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7413,7 +7413,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:32:51",
           "first_seen_at": "[redacted]T20:32:45",
-          "age_days": 82,
+          "age_days": 83,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7553,7 +7553,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:43:41",
           "first_seen_at": "[redacted]T20:43:01",
-          "age_days": 93,
+          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7573,7 +7573,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T20:43:22",
           "first_seen_at": "[redacted]T20:42:48",
-          "age_days": 93,
+          "age_days": 94,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7673,7 +7673,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T15:31:10",
           "first_seen_at": "[redacted]T21:02:44",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
