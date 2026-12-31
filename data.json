@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T18:44:55+00:00",
+  "updated_at": "[redacted]T19:20:40+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 287,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T18:02:39+00:00",
+        "last_cycle_at": "[redacted]T19:12:39+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -32,6 +32,22 @@
         "bounced": 1
       },
       "runs": [
+        {
+          "id": 1690,
+          "started_at": "[redacted]T19:12:39+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 1689,
           "started_at": "[redacted]T18:02:39+00:00",
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 393.0,
-          "google_429": 0
-        },
-        {
-          "id": 1650,
-          "started_at": "[redacted]T14:07:39+00:00",
-          "finished_at": "[redacted]T14:12:25+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 128,
-          "applied": 0,
-          "queued": 289,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 286.0,
           "google_429": 0
         }
       ],
@@ -1631,7 +1631,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:05:59",
-          "age_days": 121,
+          "age_days": 122,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1671,7 +1671,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:05:00",
-          "age_days": 121,
+          "age_days": 122,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -1871,7 +1871,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:20:33",
-          "age_days": 18,
+          "age_days": 19,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3553,7 +3553,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:05:59",
-          "age_days": 121,
+          "age_days": 122,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3593,7 +3593,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:05:00",
-          "age_days": 121,
+          "age_days": 122,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4035,17 +4035,17 @@
         {
           "id": 98,
           "started_at": "[redacted]T18:37:38+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T18:45:03+00:00",
+          "status": "error",
           "live": true,
-          "ingested": 0,
-          "scanned": 0,
+          "ingested": 2,
+          "scanned": 90,
           "applied": 0,
-          "queued": 0,
-          "errors": 0,
+          "queued": 423,
+          "errors": 10,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 445.0,
           "google_429": 0
         },
         {
@@ -5269,7 +5269,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T19:09:28",
           "first_seen_at": "[redacted]T19:08:03",
-          "age_days": 70,
+          "age_days": 71,
           "ctc": "112.9 LPA",
           "outcome": "",
           "on_track": true
@@ -5289,7 +5289,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T19:09:22",
           "first_seen_at": "[redacted]T19:08:03",
-          "age_days": 70,
+          "age_days": 71,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5309,7 +5309,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T19:09:16",
           "first_seen_at": "[redacted]T19:08:10",
-          "age_days": 70,
+          "age_days": 71,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6191,7 +6191,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:08:03",
-          "age_days": 70,
+          "age_days": 71,
           "ctc": "129.5\u2013145.7 LPA",
           "outcome": "",
           "on_track": true
@@ -6271,7 +6271,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:06:38",
-          "age_days": 125,
+          "age_days": 126,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6531,7 +6531,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T19:06:38",
-          "age_days": 125,
+          "age_days": 126,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7273,7 +7273,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T19:09:28",
           "first_seen_at": "[redacted]T19:08:03",
-          "age_days": 70,
+          "age_days": 71,
           "ctc": "112.9 LPA",
           "outcome": "",
           "on_track": true
@@ -7293,7 +7293,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T19:09:22",
           "first_seen_at": "[redacted]T19:08:03",
-          "age_days": 70,
+          "age_days": 71,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7313,7 +7313,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T19:09:16",
           "first_seen_at": "[redacted]T19:08:10",
-          "age_days": 70,
+          "age_days": 71,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
