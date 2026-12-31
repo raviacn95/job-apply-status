@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T12:55:10+00:00",
+  "updated_at": "[redacted]T13:28:39+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 287,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T12:47:38+00:00",
+        "last_cycle_at": "[redacted]T13:22:38+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -33,8 +33,8 @@
       },
       "runs": [
         {
-          "id": 1682,
-          "started_at": "[redacted]T12:47:38+00:00",
+          "id": 1683,
+          "started_at": "[redacted]T13:22:38+00:00",
           "finished_at": "",
           "status": "running",
           "live": true,
@@ -46,6 +46,22 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 0.0,
+          "google_429": 0
+        },
+        {
+          "id": 1682,
+          "started_at": "[redacted]T12:47:38+00:00",
+          "finished_at": "[redacted]T12:55:19+00:00",
+          "status": "ok",
+          "live": true,
+          "ingested": 0,
+          "scanned": 128,
+          "applied": 0,
+          "queued": 291,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 461.0,
           "google_429": 0
         },
         {
@@ -654,22 +670,6 @@
           "replies": 0,
           "bounces": 0,
           "duration_sec": 513.0,
-          "google_429": 0
-        },
-        {
-          "id": 1643,
-          "started_at": "[redacted]T10:02:39+00:00",
-          "finished_at": "[redacted]T10:10:27+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 128,
-          "applied": 0,
-          "queued": 289,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 468.0,
           "google_429": 0
         }
       ],
@@ -5731,7 +5731,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:47",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5831,7 +5831,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:34",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5871,7 +5871,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:40",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5911,7 +5911,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:33",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5991,7 +5991,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:41",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6031,7 +6031,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:56",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6051,7 +6051,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:40",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6111,7 +6111,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:57",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6131,7 +6131,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:56",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6151,7 +6151,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:43",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6571,7 +6571,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:38",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6591,7 +6591,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T12:59:55",
-          "age_days": 123,
+          "age_days": 124,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
