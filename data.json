@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T18:06:41+00:00",
+  "updated_at": "[redacted]T18:44:55+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -35,17 +35,17 @@
         {
           "id": 1689,
           "started_at": "[redacted]T18:02:39+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T18:06:49+00:00",
+          "status": "ok",
           "live": true,
           "ingested": 0,
-          "scanned": 0,
+          "scanned": 128,
           "applied": 0,
-          "queued": 0,
+          "queued": 291,
           "errors": 0,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 250.0,
           "google_429": 0
         },
         {
@@ -689,7 +689,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:30:14",
           "first_seen_at": "[redacted]T18:30:08",
-          "age_days": 75,
+          "age_days": 76,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -909,7 +909,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:28:56",
           "first_seen_at": "[redacted]T18:28:51",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2131,7 +2131,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:37:24",
-          "age_days": 44,
+          "age_days": 45,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2291,7 +2291,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:38:54",
-          "age_days": 57,
+          "age_days": 58,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2311,7 +2311,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T18:38:53",
-          "age_days": 57,
+          "age_days": 58,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2613,7 +2613,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:30:14",
           "first_seen_at": "[redacted]T18:30:08",
-          "age_days": 75,
+          "age_days": 76,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2833,7 +2833,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:28:56",
           "first_seen_at": "[redacted]T18:28:51",
-          "age_days": 111,
+          "age_days": 112,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3616,7 +3616,7 @@
           "title": "Data Warehouse Analyst",
           "sent_at": "[redacted]T21:25:30",
           "last_activity": "[redacted]T18:29:17",
-          "waiting_days": 76,
+          "waiting_days": 77,
           "replies": 0,
           "followups": 2
         },
@@ -4013,15 +4013,15 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1754,
-        "matched": 1556,
+        "jobs": 1755,
+        "matched": 1557,
         "applied": 198,
         "applied_this_week": 3,
-        "desk": 1556,
+        "desk": 1557,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T22:52:57+00:00",
+        "last_cycle_at": "[redacted]T18:37:38+00:00",
         "last_apply_at": "[redacted]T13:42:05"
       },
       "mail": {
@@ -4032,6 +4032,22 @@
         "bounced": 10
       },
       "runs": [
+        {
+          "id": 98,
+          "started_at": "[redacted]T18:37:38+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 97,
           "started_at": "[redacted]T22:52:57+00:00",
@@ -4655,22 +4671,6 @@
           "bounces": 0,
           "duration_sec": 528.0,
           "google_429": 0
-        },
-        {
-          "id": 58,
-          "started_at": "[redacted]T21:02:37+00:00",
-          "finished_at": "[redacted]T21:06:53+00:00",
-          "status": "ok",
-          "live": false,
-          "ingested": 16,
-          "scanned": 23,
-          "applied": 0,
-          "queued": 710,
-          "errors": 0,
-          "replies": 3,
-          "bounces": 0,
-          "duration_sec": 256.0,
-          "google_429": 10
         }
       ],
       "applied_jobs": [
@@ -5249,7 +5249,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:38:43",
           "first_seen_at": "[redacted]T18:38:36",
-          "age_days": 68,
+          "age_days": 69,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7253,7 +7253,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T18:38:43",
           "first_seen_at": "[redacted]T18:38:36",
-          "age_days": 68,
+          "age_days": 69,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
