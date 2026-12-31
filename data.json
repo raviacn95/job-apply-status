@@ -1,5 +1,5 @@
 {
-  "updated_at": "[redacted]T23:08:00+00:00",
+  "updated_at": "[redacted]T06:28:20+00:00",
   "pages_url": "https://raviacn95.github.io/job-apply-status/",
   "users": [
     {
@@ -21,7 +21,7 @@
         "hidden_other_track": 284,
         "daily_remaining": 50,
         "daily_limit": 50,
-        "last_cycle_at": "[redacted]T19:18:36+00:00",
+        "last_cycle_at": "[redacted]T23:22:38+00:00",
         "last_apply_at": "[redacted]T18:30:14"
       },
       "mail": {
@@ -32,6 +32,22 @@
         "bounced": 1
       },
       "runs": [
+        {
+          "id": 1674,
+          "started_at": "[redacted]T23:22:38+00:00",
+          "finished_at": "",
+          "status": "running",
+          "live": true,
+          "ingested": 0,
+          "scanned": 0,
+          "applied": 0,
+          "queued": 0,
+          "errors": 0,
+          "replies": 0,
+          "bounces": 0,
+          "duration_sec": 0.0,
+          "google_429": 0
+        },
         {
           "id": 1673,
           "started_at": "[redacted]T19:18:36+00:00",
@@ -655,22 +671,6 @@
           "bounces": 0,
           "duration_sec": 1660.0,
           "google_429": 0
-        },
-        {
-          "id": 1634,
-          "started_at": "[redacted]T23:32:39+00:00",
-          "finished_at": "[redacted]T23:39:27+00:00",
-          "status": "ok",
-          "live": true,
-          "ingested": 0,
-          "scanned": 128,
-          "applied": 0,
-          "queued": 289,
-          "errors": 0,
-          "replies": 0,
-          "bounces": 0,
-          "duration_sec": 408.0,
-          "google_429": 0
         }
       ],
       "applied_jobs": [
@@ -769,7 +769,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T06:21:23",
           "first_seen_at": "[redacted]T06:21:17",
-          "age_days": 99,
+          "age_days": 100,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -829,7 +829,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:29",
           "first_seen_at": "[redacted]T05:23:25",
-          "age_days": 105,
+          "age_days": 106,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -849,7 +849,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:22",
           "first_seen_at": "[redacted]T05:23:18",
-          "age_days": 105,
+          "age_days": 106,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2693,7 +2693,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T06:21:23",
           "first_seen_at": "[redacted]T06:21:17",
-          "age_days": 99,
+          "age_days": 100,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2753,7 +2753,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:29",
           "first_seen_at": "[redacted]T05:23:25",
-          "age_days": 105,
+          "age_days": 106,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -2773,7 +2773,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T05:23:22",
           "first_seen_at": "[redacted]T05:23:18",
-          "age_days": 105,
+          "age_days": 106,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -3646,7 +3646,7 @@
           "title": "Senior Informatica Developer",
           "sent_at": "[redacted]T20:01:38",
           "last_activity": "[redacted]T06:12:46",
-          "waiting_days": 94,
+          "waiting_days": 95,
           "replies": 0,
           "followups": 2
         },
@@ -3836,7 +3836,7 @@
           "title": "Siddu gupta",
           "sent_at": "[redacted]T19:43:57",
           "last_activity": "[redacted]T03:26:29",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3846,7 +3846,7 @@
           "title": "Dhanshree Hiwase",
           "sent_at": "[redacted]T19:43:53",
           "last_activity": "[redacted]T03:26:26",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3856,7 +3856,7 @@
           "title": "Tamer Omar, MBA, PMP",
           "sent_at": "[redacted]T19:43:49",
           "last_activity": "[redacted]T03:26:22",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3866,7 +3866,7 @@
           "title": "experienced Teradata Administrator to join our team",
           "sent_at": "[redacted]T19:43:45",
           "last_activity": "[redacted]T03:26:19",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3876,7 +3876,7 @@
           "title": "Katari Jahnavi",
           "sent_at": "[redacted]T19:41:06",
           "last_activity": "[redacted]T03:26:16",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3886,7 +3886,7 @@
           "title": "Ukesh B",
           "sent_at": "[redacted]T19:41:01",
           "last_activity": "[redacted]T03:26:12",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3896,7 +3896,7 @@
           "title": "Sasikumar pudi",
           "sent_at": "[redacted]T19:40:50",
           "last_activity": "[redacted]T02:53:45",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3906,7 +3906,7 @@
           "title": "Sai Krishna Gvs",
           "sent_at": "[redacted]T19:40:45",
           "last_activity": "[redacted]T02:53:41",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3916,7 +3916,7 @@
           "title": "Kanha Dwivedi",
           "sent_at": "[redacted]T19:40:41",
           "last_activity": "[redacted]T02:53:38",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3926,7 +3926,7 @@
           "title": "Manjusha Noone",
           "sent_at": "[redacted]T19:40:37",
           "last_activity": "[redacted]T02:53:34",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3936,7 +3936,7 @@
           "title": "Sarthak Kahar",
           "sent_at": "[redacted]T19:40:27",
           "last_activity": "[redacted]T02:53:30",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3946,7 +3946,7 @@
           "title": "Ajay Nigam",
           "sent_at": "[redacted]T19:40:22",
           "last_activity": "[redacted]T02:53:27",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3956,7 +3956,7 @@
           "title": "Brown Henry",
           "sent_at": "[redacted]T19:40:18",
           "last_activity": "[redacted]T02:53:23",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -3966,7 +3966,7 @@
           "title": "PURNA CHANDER RACHA \ud83c\uddee\ud83c\uddf3",
           "sent_at": "[redacted]T19:40:14",
           "last_activity": "[redacted]T02:53:19",
-          "waiting_days": 114,
+          "waiting_days": 115,
           "replies": 0,
           "followups": 2
         },
@@ -4013,11 +4013,11 @@
         "Tosca / SAP / Playwright Automation"
       ],
       "stats": {
-        "jobs": 1751,
-        "matched": 1553,
+        "jobs": 1753,
+        "matched": 1555,
         "applied": 198,
         "applied_this_week": 3,
-        "desk": 1553,
+        "desk": 1555,
         "hidden_other_track": 2,
         "daily_remaining": 50,
         "daily_limit": 50,
@@ -4035,17 +4035,17 @@
         {
           "id": 97,
           "started_at": "[redacted]T22:52:57+00:00",
-          "finished_at": "",
-          "status": "running",
+          "finished_at": "[redacted]T23:08:23+00:00",
+          "status": "error",
           "live": true,
-          "ingested": 0,
-          "scanned": 0,
+          "ingested": 1,
+          "scanned": 67,
           "applied": 0,
-          "queued": 0,
-          "errors": 0,
+          "queued": 423,
+          "errors": 10,
           "replies": 0,
           "bounces": 0,
-          "duration_sec": 0.0,
+          "duration_sec": 926.0,
           "google_429": 0
         },
         {
@@ -4709,7 +4709,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:21:28",
           "first_seen_at": "[redacted]T00:17:56",
-          "age_days": 3,
+          "age_days": 4,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4729,7 +4729,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:18:39",
           "first_seen_at": "[redacted]T00:17:46",
-          "age_days": 3,
+          "age_days": 4,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4769,7 +4769,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T06:12:18",
           "first_seen_at": "[redacted]T06:12:11",
-          "age_days": 13,
+          "age_days": 14,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4809,7 +4809,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:02:18",
           "first_seen_at": "[redacted]T23:48:33",
-          "age_days": 15,
+          "age_days": 16,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -4969,7 +4969,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T23:54:46",
           "first_seen_at": "[redacted]T23:52:46",
-          "age_days": 26,
+          "age_days": 27,
           "ctc": "62.2\u2013124.5 LPA",
           "outcome": "",
           "on_track": true
@@ -5229,7 +5229,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:33",
           "first_seen_at": "[redacted]T03:30:27",
-          "age_days": 65,
+          "age_days": 66,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5629,7 +5629,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T06:21:08",
           "first_seen_at": "[redacted]T06:21:02",
-          "age_days": 99,
+          "age_days": 100,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -5891,7 +5891,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:49:37",
-          "age_days": 15,
+          "age_days": 16,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6331,7 +6331,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T02:12:05",
-          "age_days": 13,
+          "age_days": 14,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6451,7 +6451,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T23:52:50",
-          "age_days": 26,
+          "age_days": 27,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6651,7 +6651,7 @@
           "applied_via": "",
           "applied_at": "",
           "first_seen_at": "[redacted]T04:53:10",
-          "age_days": 122,
+          "age_days": 123,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6713,7 +6713,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:21:28",
           "first_seen_at": "[redacted]T00:17:56",
-          "age_days": 3,
+          "age_days": 4,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6733,7 +6733,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:18:39",
           "first_seen_at": "[redacted]T00:17:46",
-          "age_days": 3,
+          "age_days": 4,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6773,7 +6773,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T06:12:18",
           "first_seen_at": "[redacted]T06:12:11",
-          "age_days": 13,
+          "age_days": 14,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6813,7 +6813,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T00:02:18",
           "first_seen_at": "[redacted]T23:48:33",
-          "age_days": 15,
+          "age_days": 16,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -6973,7 +6973,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T23:54:46",
           "first_seen_at": "[redacted]T23:52:46",
-          "age_days": 26,
+          "age_days": 27,
           "ctc": "62.2\u2013124.5 LPA",
           "outcome": "",
           "on_track": true
@@ -7233,7 +7233,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T03:30:33",
           "first_seen_at": "[redacted]T03:30:27",
-          "age_days": 65,
+          "age_days": 66,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7633,7 +7633,7 @@
           "applied_via": "email",
           "applied_at": "[redacted]T06:21:08",
           "first_seen_at": "[redacted]T06:21:02",
-          "age_days": 99,
+          "age_days": 100,
           "ctc": "unlisted",
           "outcome": "",
           "on_track": true
@@ -7826,7 +7826,7 @@
           "title": "Referent (w/m/d) SAP S/4HANA Finanzprozesse",
           "sent_at": "[redacted]T04:15:10",
           "last_activity": "[redacted]T05:16:33",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7836,7 +7836,7 @@
           "title": "(Junior) Consultant (m/w/d) SAP Basis",
           "sent_at": "[redacted]T04:15:17",
           "last_activity": "[redacted]T05:16:27",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7846,7 +7846,7 @@
           "title": "SAP CS / PM Consultant (m/w/d)",
           "sent_at": "[redacted]T04:15:24",
           "last_activity": "[redacted]T05:16:22",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7856,7 +7856,7 @@
           "title": "SAP Consultant (FI/CO & S/4HANA) (m/w/d)",
           "sent_at": "[redacted]T04:15:31",
           "last_activity": "[redacted]T05:16:18",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7866,7 +7866,7 @@
           "title": "SAP FICO (CAPEX, FI-AA) Consultant",
           "sent_at": "[redacted]T04:15:38",
           "last_activity": "[redacted]T05:16:15",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 1
         },
@@ -7876,7 +7876,7 @@
           "title": "Lead SDET",
           "sent_at": "[redacted]T06:12:18",
           "last_activity": "[redacted]T05:16:11",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7886,7 +7886,7 @@
           "title": "Software Engineer PHP - React (v/m/x)",
           "sent_at": "[redacted]T07:07:25",
           "last_activity": "[redacted]T05:16:07",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7896,7 +7896,7 @@
           "title": "SAP Engineer III",
           "sent_at": "[redacted]T04:18:02",
           "last_activity": "[redacted]T05:16:03",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7906,7 +7906,7 @@
           "title": "Finance Systems Integration Manager (SAP B1), any UK",
           "sent_at": "[redacted]T04:17:55",
           "last_activity": "[redacted]T00:28:12",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7916,7 +7916,7 @@
           "title": "SAP Tosca test automation application.",
           "sent_at": "[redacted]T04:17:48",
           "last_activity": "[redacted]T00:28:09",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7926,7 +7926,7 @@
           "title": "SAP CPI - Software Engineer",
           "sent_at": "[redacted]T04:17:41",
           "last_activity": "[redacted]T00:28:05",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7936,7 +7936,7 @@
           "title": "Lead Business Consultant \u2013 SAP IBP Response & Supply (all genders)",
           "sent_at": "[redacted]T04:17:35",
           "last_activity": "[redacted]T00:28:01",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7946,7 +7946,7 @@
           "title": "SAP Senior HCM Entwickler/Berater (w/m/d) ohne Reiset\u00e4tigkeiten",
           "sent_at": "[redacted]T04:17:28",
           "last_activity": "[redacted]T00:27:57",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7956,7 +7956,7 @@
           "title": "EV232 - Inhouse Consultant SAP HCM PA/PY Betrieb (w/m/d)",
           "sent_at": "[redacted]T04:17:15",
           "last_activity": "[redacted]T00:27:54",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7966,7 +7966,7 @@
           "title": "Senior Consultant / Architect \u2013 SAP Integration (m/w/d)",
           "sent_at": "[redacted]T04:16:47",
           "last_activity": "[redacted]T00:27:45",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 2
         },
@@ -7976,7 +7976,7 @@
           "title": "Principal Software Engineer",
           "sent_at": "[redacted]T00:21:28",
           "last_activity": "[redacted]T00:21:28",
-          "waiting_days": 3,
+          "waiting_days": 4,
           "replies": 0,
           "followups": 0
         },
